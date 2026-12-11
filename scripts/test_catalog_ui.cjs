@@ -105,6 +105,16 @@ const noChain = meta.dicts.networks.find(n => !data.nonalcoholic_only_networks.i
       await fits();
       await load({id:'reply-kkz-dagestan-13'});
       assert.equal(await page.locator('.source a[href^="kizlyar-brandy-factory.html"]').count(), 1);
+      // Narrow cards must fit without breaking a one-word field label across lines.
+      const labels = page.locator('#card-view dl.kv dt');
+      await page.evaluate(() => document.fonts.ready);
+      assert.ok(await labels.count());
+      assert.deepEqual(await labels.evaluateAll(nodes => nodes.filter(dt => {
+        const range = document.createRange();
+        range.selectNodeContents(dt);
+        return !/\s/.test(dt.textContent.trim()) && range.getClientRects().length > 1;
+      }).map(dt => dt.textContent)), []);
+      await fits();
       await load({id:'7eacf7fe73'}, 'nonalcoholic.html');
       assert.match(await page.innerText('.card-status .price-band'), /330/);
       await fits();

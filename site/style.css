@@ -373,7 +373,8 @@ dl.kv dt:first-of-type, dl.kv dt:first-of-type + dd { border-top: 0; }
   .sort { gap: 4px; }
   .count .word, .sort select { font-size: var(--fs-s); }
   .row .body { padding-top: 4px; }
-  dl.kv { grid-template-columns: minmax(96px, 38%) minmax(0, 1fr); }
+  dl.kv { grid-template-columns: minmax(min-content, 38%) minmax(0, 1fr); }
+  dl.kv dt { overflow-wrap: normal; }
   .statuses li { grid-template-columns: minmax(0, 1fr); gap: 4px; }
   .tagline { display: none; }
   .masthead .wrap { padding-block: 11px 8px; gap: 6px; }
