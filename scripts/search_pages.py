@@ -49,13 +49,17 @@ def write_search_pages(out):
         for rid in re.findall(r'href="\./\?id=([^"&]+)', source_html):
             reply_pages.setdefault(rid, []).append(BASE + path.name)
 
+    # Write generated pages once, after adding the canonical URL and schema.
+    generated = {}
+    reply_summaries = {}
+
     def save(name, title, description, body):
         html = re.sub(r"<title>.*?</title>", lambda _: f"<title>{escape(title)}</title>", template, count=1, flags=re.S)
         html = re.sub(r'<meta name="description" content="[^"]*">', lambda _: f'<meta name="description" content="{escape(description, quote=True)}">', html, count=1)
         html = re.sub(r'<main\b.*?</main>', lambda _: f'<main class="wrap" id="main"><article class="prose search-page">{body}</article></main>', html, count=1, flags=re.S)
         # method.html has page-specific scripts after main; keep only the shared assets.
         html = re.sub(r"<script\b(?![^>]*\bsrc=)[^>]*>.*?</script>", "", html, flags=re.S)
-        (out / name).write_text(html, encoding="utf-8")
+        generated[out / name] = html
 
     def lookup(key, i):
         return dicts[key][i] if i >= 0 else None
@@ -68,6 +72,9 @@ def write_search_pages(out):
         refs = [{"type": ref["type"], "url": urljoin(BASE, ref["url"])} for ref in a.get("refs", [])]
         if not refs:
             refs = [{"type": "producer_reply", "url": u} for u in reply_pages.get(r[0], [])]
+            # An already published summary is not a link to the original letter.
+            if refs:
+                reply_summaries[r[0]] = [ref["url"].removeprefix(BASE) for ref in refs]
         facts = {
             "Бренд": lookup("brands", r[4]), "Производитель": lookup("producers", r[5]),
             "Страна": lookup("countries", r[6]), "Вид": lookup("categories", r[8]),
@@ -76,8 +83,11 @@ def write_search_pages(out):
         }
         if r[18]:
             facts["Вид"] = "Игристое вино"
+        maximum = data.get("nonalcoholic", {}).get(r[0], {}).get("abv_max")
         if r[0] in data.get("nonalcoholic", {}):
             facts["Безалкогольный аналог"] = "Да"
+            if maximum is not None:
+                facts["Крепость, %"] = f"до {maximum:g}".replace(".", ",")
         desc = f'{r[3]} — {status.lower()}. {a.get("rationale") or "Основание и область действия решения — в карточке."}'
         is_na = r[0] in data.get("nonalcoholic", {})
         catalog = 'nonalcoholic-catalog.html' if is_na else 'catalog.html'
@@ -105,7 +115,8 @@ def write_search_pages(out):
             "brand": facts["Бренд"], "producer": facts["Производитель"],
             "country": facts["Страна"], "category": facts["Вид"],
             "volume_ml": r[9], "abv": r[11], "vintage": r[12],
-            "nonalcoholic": r[0] in data.get("nonalcoholic", {}),
+            "nonalcoholic": is_na,
+            **({"abv_max": maximum} if maximum is not None else {}),
             "assessment": {k: a[k] for k in ("rationale", "scope", "identity", "packaging", "caveats", "evidence_date", "evidence_date_precision", "reviewed_at") if k in a},
             "sources": refs,
             "retail_observations": {"networks": [lookup("networks", n) for n in r[2]], "checked_at": r[13]},
@@ -152,13 +163,15 @@ def write_search_pages(out):
         "description": DESCRIPTION, "records": public,
     }, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
+    meta["reply_summaries"] = reply_summaries
+    (out / "data/meta.json").write_text(json.dumps(meta, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     public_by_url = {x["url"]: x for x in public}
     allowed = {SCHEMA, NS, BASE + "#website", BASE + "#organization"}
-    pages = sorted(out.glob("*.html"))
+    pages = sorted(set(out.glob("*.html")) | generated.keys())
     for path in pages:
         url = BASE + ("" if path.name == "index.html" else path.name)
         allowed.add(url)
-        html = path.read_text(encoding="utf-8")
+        html = generated.pop(path) if path in generated else path.read_text(encoding="utf-8")
         title = unescape(re.search(r"<title>(.*?)</title>", html, re.S).group(1))
         match = re.search(r'<meta name="description" content="([^"]*)">', html)
         description = unescape(match.group(1)) if match else title + ". Веганский статус, опубликованные подтверждения и область действия решений в справочнике Оклейка."

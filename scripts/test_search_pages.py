@@ -10,6 +10,8 @@ OUT = Path(__file__).resolve().parents[1] / "_site"
 data = json.loads((OUT / "data/verified.json").read_text(encoding="utf-8"))
 export = json.loads((OUT / "data/catalog.json").read_text(encoding="utf-8"))
 records = {r[0]: r for r in data["records"]}
+summaries = json.loads((OUT / "data/meta.json").read_text(encoding="utf-8"))["reply_summaries"]
+assert summaries.keys() <= records.keys()
 assert {r["id"] for r in export["records"]} == records.keys()
 sitemap = ET.parse(OUT / "sitemap.xml")
 urls = [el.text for el in sitemap.findall(".//{*}loc")]
@@ -28,7 +30,10 @@ for item in export["records"]:
     row = records[item["id"]]
     a = data["assessments"][row[15]]
     assert item["status"] == a["status"]
-    if not a["refs"]:
+    if a["refs"]:
+        assert row[0] not in summaries
+    else:
+        assert summaries.get(row[0], []) == [ref["url"].removeprefix(BASE) for ref in item["sources"]]
         for ref in item["sources"]:
             assert ref["url"].startswith(BASE)
             evidence = (OUT / ref["url"].removeprefix(BASE)).read_text(encoding="utf-8")
@@ -37,6 +42,11 @@ for item in export["records"]:
     html = (OUT / page_name(row[0])).read_text(encoding="utf-8")
     visible = unescape(re.sub(r"<script\b.*?</script>", "", html, flags=re.S))
     assert row[3] in visible
+    maximum = data['nonalcoholic'].get(row[0], {}).get('abv_max')
+    if maximum is not None:
+        assert item["abv_max"] == maximum
+        assert f"до {maximum:g}".replace(".", ",") in visible
+    assert item["abv"] == row[11]
     directory = 'nonalcoholic.html' if row[0] in data['nonalcoholic'] else './'
     assert f'href="{directory}?id={row[0]}"' in html
     if not item["sources"]:

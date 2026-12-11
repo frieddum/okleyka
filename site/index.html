@@ -7,6 +7,7 @@
 <title>Оклейка — веганский статус алкоголя в российских сетях</title>
 <meta name="description" content="Независимый справочник: веганский и невеганский алкоголь в каталогах российских сетей. Решения с датой, областью действия и источником.">
 <meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#121317">
 <meta name="referrer" content="no-referrer">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/golos-text-normal-400-700-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
@@ -18,7 +19,7 @@
 <script src="age.js"></script>
 </head>
 <body>
-<a class="skip" href="#results">К результатам</a>
+<a class="skip" href="#count">К результатам</a>
 
 <header class="masthead">
   <div class="wrap">
@@ -40,43 +41,55 @@
       <label for="q" class="visually-hidden">Поиск по названию, бренду или производителю</label>
       <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg>
       <input id="q" name="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search"
-             placeholder="Название, бренд или производитель">
+             placeholder="Поиск напитка…" aria-keyshortcuts="/">
+      <kbd class="search-key" aria-hidden="true">/</kbd>
       <button type="button" class="clear-q" id="clear-q" aria-label="Очистить поиск" hidden>×</button>
     </form>
+    <button id="open-filters" type="button" aria-label="Все фильтры" aria-haspopup="dialog" aria-controls="filters-dialog" disabled>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M3 7h4m6 0h8M3 17h8m6 0h4"/><circle cx="10" cy="7" r="3"/><circle cx="14" cy="17" r="3"/></svg>
+      <span class="badge" hidden></span>
+    </button>
   </div>
 </div>
+<dialog id="filters-dialog" aria-labelledby="filters-title"></dialog>
 
 <main class="wrap" id="main">
   <div class="layout" id="list-view">
     <aside class="filters" id="filters" aria-label="Фильтры">
       <div class="filters-head">
-        <h2>Фильтры</h2>
+        <h2 id="filters-title">Фильтры</h2>
         <button type="button" id="close-filters" aria-label="Закрыть фильтры">×</button>
       </div>
       <div class="filters-body" id="filters-body"></div>
       <div class="filters-foot">
-        <button type="button" class="reset-all" id="reset-mobile">Сбросить</button>
+        <button type="button" class="reset-all" id="reset-mobile">Сбросить фильтры</button>
         <button type="button" class="show" id="show-results">Показать</button>
       </div>
     </aside>
 
     <section aria-labelledby="count" id="results-col">
+      <div class="kinds" id="quick-kind" role="group" aria-label="Вид напитка" hidden></div>
       <div class="quick" id="quick">
         <div class="quick-row" id="quick-status" role="group" aria-label="Статус"></div>
-        <div class="quick-row" id="quick-net" role="group" aria-label="Сеть"></div>
+        <button type="button" id="find-chain" class="chip" aria-haspopup="dialog" aria-controls="filters-dialog">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M3 10v11h18V10M2 10l2-7h16l2 7a3 3 0 0 1-5 2 3 3 0 0 1-5 0 3 3 0 0 1-5 0 3 3 0 0 1-5-2ZM9 21v-5h6v5"/></svg>
+          Сеть
+        </button>
       </div>
       <div class="results-head">
         <h2 class="count" id="count" tabindex="-1" aria-live="polite">…</h2>
         <a class="archive-link" id="archive-link" href="?archive=1">Архив</a>
-        <label class="sort" for="sort">Порядок
-          <select id="sort">
-            <option value="rel">Сначала точные совпадения</option>
+        <label class="sort" for="sort">
+          <svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 17V3L1 7m14-4v14l4-4"/></svg>
+          <span class="visually-hidden">Порядок</span>
+          <select id="sort" name="sort">
+            <option value="rel">По совпадению</option>
             <option value="name">По названию</option>
           </select>
         </label>
       </div>
       <p class="global-count" id="global-count"></p>
-      <div class="applied" id="applied" aria-label="Выбранные фильтры"></div>
+      <div class="applied" role="group" id="applied" aria-label="Выбранные фильтры"></div>
       <p class="notice archive-notice" id="archive-notice" hidden>Нет в наличии в проверенных сетях</p>
       <div id="notices"></div>
       <ol class="list" id="results"></ol>
@@ -84,7 +97,7 @@
     </section>
   </div>
 
-  <article class="card" id="card-view" hidden></article>
+  <article class="card" id="card-view" tabindex="-1" hidden></article>
 </main>
 
 

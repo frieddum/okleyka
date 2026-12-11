@@ -28,7 +28,13 @@
     document.body.appendChild(box);
     window.I18N.apply(box);
     var yes = box.querySelector('.age-yes');
-    yes.focus();
+    if (box.scrollHeight > box.clientHeight) {
+      const title = box.querySelector('#age-title');
+      title.tabIndex = -1;
+      title.focus({preventScroll: true});
+    } else {
+      yes.focus();
+    }
     yes.addEventListener('click', function () {
       try { localStorage.setItem(KEY, '1'); } catch (e) {}
       root.classList.remove('age-locked');
@@ -36,12 +42,16 @@
     });
     box.querySelector('.age-no').addEventListener('click', function () {
       box.querySelector('.age-actions').hidden = true;
-      box.querySelector('.age-refused').hidden = false;
+      var refusal = box.querySelector('.age-refused');
+      refusal.hidden = false;
+      refusal.tabIndex = -1;
+      refusal.focus();
     });
     box.addEventListener('keydown', function (e) {
       if (e.key === 'Tab') {
         var items = Array.from(box.querySelectorAll('select, button')).filter(el => !el.closest('[hidden]'));
         var i = items.indexOf(document.activeElement);
+        if (i < 0 && e.shiftKey) i = 0;
         e.preventDefault(); items[(i + (e.shiftKey ? -1 : 1) + items.length) % items.length].focus();
       }
     });
