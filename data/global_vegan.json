@@ -17171,6 +17171,1947 @@
       "chains": [],
       "scope_reviewed": true,
       "barnivore_url": "https://www.barnivore.com/cider/4900/honeywood-winery"
+    },
+    {
+      "id": "g-brass-castle-sour-lips-strawberry-lime-sour",
+      "name": "Brass Castle Sour Lips Strawberry & Lime Sour",
+      "company": "Brass Castle Brewery",
+      "country": "Великобритания",
+      "category": "Пиво",
+      "abv": 4.1,
+      "volume_ml": 440,
+      "status": "vegan",
+      "rationale": "Brass Castle варит веганское пиво. Пивоварня не использует рыбий клей и лактозу, а для брожения берёт фермент, подходящий веганам.",
+      "scope": [
+        "Этот сорт варят в Молтоне, Англия."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.brasscastle.co.uk/shop/p/sourlips"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://www.brasscastle.co.uk/about"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-brass-castle-beowulf-helles-lager",
+      "name": "Brass Castle Beowulf Helles Lager",
+      "company": "Brass Castle Brewery",
+      "country": "Великобритания",
+      "category": "Пиво",
+      "abv": 4.2,
+      "volume_ml": 440,
+      "status": "vegan",
+      "rationale": "Brass Castle варит веганское пиво. Пивоварня не использует рыбий клей и лактозу, а для брожения берёт фермент, подходящий веганам.",
+      "scope": [
+        "Этот сорт варят в Молтоне, Англия."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.brasscastle.co.uk/shop/p/beowulf-42-helles-lager"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://www.brasscastle.co.uk/about"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-brass-castle-hoptical-illusion-pale-ale",
+      "name": "Brass Castle Hoptical Illusion Pale Ale",
+      "company": "Brass Castle Brewery",
+      "country": "Великобритания",
+      "category": "Пиво",
+      "abv": 4.3,
+      "volume_ml": 440,
+      "status": "vegan",
+      "rationale": "Brass Castle варит веганское пиво. Пивоварня не использует рыбий клей и лактозу, а для брожения берёт фермент, подходящий веганам.",
+      "scope": [
+        "Этот сорт варят в Молтоне, Англия."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.brasscastle.co.uk/shop/p/hoptical-illusion-43-pale-ale-x2lk3"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://www.brasscastle.co.uk/about"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-brass-castle-snow-eater-chinook-pale",
+      "name": "Brass Castle Snow Eater Chinook Pale",
+      "company": "Brass Castle Brewery",
+      "country": "Великобритания",
+      "category": "Пиво",
+      "abv": 4.8,
+      "volume_ml": 440,
+      "status": "vegan",
+      "rationale": "Brass Castle варит веганское пиво. Пивоварня не использует рыбий клей и лактозу, а для брожения берёт фермент, подходящий веганам.",
+      "scope": [
+        "Этот сорт варят в Молтоне, Англия."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.brasscastle.co.uk/shop/p/snoweater-48-chinook-pale"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://www.brasscastle.co.uk/about"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-brass-castle-bad-kitty-vanilla-porter",
+      "name": "Brass Castle Bad Kitty Vanilla Porter",
+      "company": "Brass Castle Brewery",
+      "country": "Великобритания",
+      "category": "Пиво",
+      "abv": 5.5,
+      "volume_ml": 440,
+      "status": "vegan",
+      "rationale": "Brass Castle варит веганское пиво. Пивоварня не использует рыбий клей и лактозу, а для брожения берёт фермент, подходящий веганам.",
+      "scope": [
+        "Этот сорт варят в Молтоне, Англия."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.brasscastle.co.uk/shop/p/bad-kitty-vanilla-porter"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://www.brasscastle.co.uk/about"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-brass-castle-christmas-kitty-festive-vanilla-porter",
+      "name": "Brass Castle Christmas Kitty Festive Vanilla Porter",
+      "company": "Brass Castle Brewery",
+      "country": "Великобритания",
+      "category": "Пиво",
+      "abv": 5.5,
+      "volume_ml": 440,
+      "status": "vegan",
+      "rationale": "Brass Castle варит веганское пиво. Пивоварня не использует рыбий клей и лактозу, а для брожения берёт фермент, подходящий веганам.",
+      "scope": [
+        "Этот сорт варят в Молтоне, Англия."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.brasscastle.co.uk/shop/p/christmas-kitty"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://www.brasscastle.co.uk/about"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-brass-castle-sunshine-ipa",
+      "name": "Brass Castle Sunshine IPA",
+      "company": "Brass Castle Brewery",
+      "country": "Великобритания",
+      "category": "Пиво",
+      "abv": 6,
+      "volume_ml": 440,
+      "status": "vegan",
+      "rationale": "Brass Castle варит веганское пиво. Пивоварня не использует рыбий клей и лактозу, а для брожения берёт фермент, подходящий веганам.",
+      "scope": [
+        "Этот сорт варят в Молтоне, Англия."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.brasscastle.co.uk/shop/p/sunshine-6-ipa"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://www.brasscastle.co.uk/about"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-brass-castle-pirate-democracy-new-england-style-ipa",
+      "name": "Brass Castle Pirate Democracy New England-Style IPA",
+      "company": "Brass Castle Brewery",
+      "country": "Великобритания",
+      "category": "Пиво",
+      "abv": 7,
+      "volume_ml": 440,
+      "status": "vegan",
+      "rationale": "Brass Castle варит веганское пиво. Пивоварня не использует рыбий клей и лактозу, а для брожения берёт фермент, подходящий веганам.",
+      "scope": [
+        "Этот сорт варят в Молтоне, Англия."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.brasscastle.co.uk/shop/p/pirate-democracy-7-neipa"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://www.brasscastle.co.uk/about"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-brass-castle-disruptor-new-england-style-ipa",
+      "name": "Brass Castle Disruptor New England-Style IPA",
+      "company": "Brass Castle Brewery",
+      "country": "Великобритания",
+      "category": "Пиво",
+      "abv": 7.4,
+      "volume_ml": 440,
+      "status": "vegan",
+      "rationale": "Brass Castle варит веганское пиво. Пивоварня не использует рыбий клей и лактозу, а для брожения берёт фермент, подходящий веганам.",
+      "scope": [
+        "Этот сорт варят в Молтоне, Англия."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.brasscastle.co.uk/shop/p/disruptor-74-new-england-style-ipa"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://www.brasscastle.co.uk/about"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-brass-castle-night-of-the-lotus-eaters-imperial-biscoff-porter",
+      "name": "Brass Castle Night of the Lotus Eaters Imperial Biscoff Porter",
+      "company": "Brass Castle Brewery",
+      "country": "Великобритания",
+      "category": "Пиво",
+      "abv": 8,
+      "volume_ml": 440,
+      "status": "vegan",
+      "rationale": "Brass Castle варит веганское пиво. Пивоварня не использует рыбий клей и лактозу, а для брожения берёт фермент, подходящий веганам.",
+      "scope": [
+        "Этот сорт варят в Молтоне, Англия."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.brasscastle.co.uk/shop/p/night-of-the-lotus-eaters-8-imperial-biscoff-porter"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://www.brasscastle.co.uk/about"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-brass-castle-very-bad-kitty-imperial-vanilla-porter",
+      "name": "Brass Castle Very Bad Kitty Imperial Vanilla Porter",
+      "company": "Brass Castle Brewery",
+      "country": "Великобритания",
+      "category": "Пиво",
+      "abv": 8.4,
+      "volume_ml": 440,
+      "status": "vegan",
+      "rationale": "Brass Castle варит веганское пиво. Пивоварня не использует рыбий клей и лактозу, а для брожения берёт фермент, подходящий веганам.",
+      "scope": [
+        "Этот сорт варят в Молтоне, Англия."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.brasscastle.co.uk/shop/p/very-bad-kitty-84-imperial-vanilla-porter"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://www.brasscastle.co.uk/about"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-brass-castle-wallop-yorkshire-stingo",
+      "name": "Brass Castle Wallop Yorkshire Stingo",
+      "company": "Brass Castle Brewery",
+      "country": "Великобритания",
+      "category": "Пиво",
+      "abv": 8.4,
+      "volume_ml": 750,
+      "status": "vegan",
+      "rationale": "Brass Castle варит веганское пиво. Пивоварня не использует рыбий клей и лактозу, а для брожения берёт фермент, подходящий веганам.",
+      "scope": [
+        "Версия крепостью 8,4% с выдержкой в бочках из-под бурбона."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.brasscastle.co.uk/shop/p/wallop-stingo"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://www.brasscastle.co.uk/about"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-dorset-nectar-old-harry-rocks-vintage-dry",
+      "name": "Dorset Nectar Old Harry Rocks Vintage Dry",
+      "company": "Dorset Nectar Organic Cider",
+      "country": "Великобритания",
+      "category": "Сидр",
+      "abv": 6,
+      "status": "vegan",
+      "rationale": "По данным Dorset Nectar, этот сидр подходит веганам.",
+      "scope": [
+        "Исключение в линейке — Hunny Bubble (Hunnybubble). В него добавляют мёд."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://dorsetnectar.co.uk/pages/cider-to-the-trade"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://dorsetnectar.co.uk/collections/artisan-ciders"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-dorset-nectar-dabinett-traditional",
+      "name": "Dorset Nectar Dabinett Traditional",
+      "company": "Dorset Nectar Organic Cider",
+      "country": "Великобритания",
+      "category": "Сидр",
+      "abv": 5,
+      "status": "vegan",
+      "rationale": "По данным Dorset Nectar, этот сидр подходит веганам.",
+      "scope": [
+        "Исключение в линейке — Hunny Bubble (Hunnybubble). В него добавляют мёд."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://dorsetnectar.co.uk/pages/cider-to-the-trade"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://dorsetnectar.co.uk/collections/artisan-ciders"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-dorset-nectar-top-o-the-hill",
+      "name": "Dorset Nectar Top O' the Hill",
+      "company": "Dorset Nectar Organic Cider",
+      "country": "Великобритания",
+      "category": "Сидр",
+      "abv": 4.8,
+      "status": "vegan",
+      "rationale": "По данным Dorset Nectar, этот сидр подходит веганам.",
+      "scope": [
+        "Исключение в линейке — Hunny Bubble (Hunnybubble). В него добавляют мёд."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://dorsetnectar.co.uk/pages/cider-to-the-trade"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://dorsetnectar.co.uk/collections/artisan-ciders"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-dorset-nectar-wildcat-legend-of-dorset",
+      "name": "Dorset Nectar Wildcat, Legend of Dorset",
+      "company": "Dorset Nectar Organic Cider",
+      "country": "Великобритания",
+      "category": "Сидр",
+      "abv": 4.5,
+      "status": "vegan",
+      "rationale": "По данным Dorset Nectar, этот сидр подходит веганам.",
+      "scope": [
+        "Исключение в линейке — Hunny Bubble (Hunnybubble). В него добавляют мёд."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://dorsetnectar.co.uk/pages/cider-to-the-trade"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://dorsetnectar.co.uk/collections/artisan-ciders"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-dorset-nectar-sweet-maiden",
+      "name": "Dorset Nectar Sweet Maiden",
+      "company": "Dorset Nectar Organic Cider",
+      "country": "Великобритания",
+      "category": "Сидр",
+      "abv": 4.2,
+      "status": "vegan",
+      "rationale": "По данным Dorset Nectar, этот сидр подходит веганам.",
+      "scope": [
+        "Исключение в линейке — Hunny Bubble (Hunnybubble). В него добавляют мёд."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://dorsetnectar.co.uk/pages/cider-to-the-trade"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://dorsetnectar.co.uk/collections/artisan-ciders"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-dorset-nectar-jurassic-skyline",
+      "name": "Dorset Nectar Jurassic Skyline",
+      "company": "Dorset Nectar Organic Cider",
+      "country": "Великобритания",
+      "category": "Сидр",
+      "abv": 4,
+      "status": "vegan",
+      "rationale": "По данным Dorset Nectar, этот сидр подходит веганам.",
+      "scope": [
+        "Исключение в линейке — Hunny Bubble (Hunnybubble). В него добавляют мёд."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://dorsetnectar.co.uk/pages/cider-to-the-trade"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://dorsetnectar.co.uk/collections/artisan-ciders"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-dorset-nectar-foxy-ginger",
+      "name": "Dorset Nectar Foxy Ginger",
+      "company": "Dorset Nectar Organic Cider",
+      "country": "Великобритания",
+      "category": "Сидр",
+      "abv": 3.4,
+      "status": "vegan",
+      "rationale": "По данным Dorset Nectar, этот сидр подходит веганам.",
+      "scope": [
+        "Исключение в линейке — Hunny Bubble (Hunnybubble). В него добавляют мёд."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://dorsetnectar.co.uk/pages/cider-to-the-trade"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://dorsetnectar.co.uk/collections/fruit-and-flavoured-ciders/products/foxy-ginger-sparkling-ginger-cider-12-bottle-case-1"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-kniveton-never-mind-the-hillocks",
+      "name": "Kniveton Never Mind the Hillocks",
+      "company": "Kniveton Cider Company",
+      "country": "Великобритания",
+      "category": "Сидр",
+      "abv": 6.1,
+      "status": "vegan",
+      "rationale": "Kniveton Cider Company подтверждает, что все её сидры подходят веганам. Сидр отстаивается несколько месяцев и осветляется естественным путём без желатина и рыбьего клея.",
+      "scope": [],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://knivetoncider.co.uk/about.html"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-kniveton-wynnsum",
+      "name": "Kniveton Wynnsum",
+      "company": "Kniveton Cider Company",
+      "country": "Великобритания",
+      "category": "Сидр",
+      "abv": 6.1,
+      "status": "vegan",
+      "rationale": "Kniveton Cider Company подтверждает, что все её сидры подходят веганам. Сидр отстаивается несколько месяцев и осветляется естественным путём без желатина и рыбьего клея.",
+      "scope": [],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://knivetoncider.co.uk/about.html"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-kniveton-four-in-a-corner",
+      "name": "Kniveton Four in a Corner",
+      "company": "Kniveton Cider Company",
+      "country": "Великобритания",
+      "category": "Сидр",
+      "abv": 6,
+      "status": "vegan",
+      "rationale": "Kniveton Cider Company подтверждает, что все её сидры подходят веганам. Сидр отстаивается несколько месяцев и осветляется естественным путём без желатина и рыбьего клея.",
+      "scope": [],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://knivetoncider.co.uk/about.html"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-licor-43-original",
+      "name": "Licor 43 Original",
+      "company": "Zamora Company",
+      "country": "Испания",
+      "category": "Ликёр",
+      "abv": 31,
+      "status": "vegan",
+      "rationale": "Производитель прямо указывает, что Licor 43 Original подходит веганам.",
+      "scope": [
+        "Подтверждение относится к классическому ликёру Original крепостью 31%."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://licor43.com/faqs/"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://licor43.com/licor-43-original/"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-licor-43-horchata",
+      "name": "Licor 43 Horchata",
+      "company": "Zamora Company",
+      "country": "Испания",
+      "category": "Ликёр",
+      "abv": 16,
+      "status": "vegan",
+      "rationale": "В новой рецептуре Licor 43 Horchata производитель заменил молочный белок и другие животные ингредиенты. Он подтверждает, что ликёр подходит веганам.",
+      "scope": [
+        "Проверьте название на бутылке. На веганской версии написано Horchata. В прежней Orochata есть молочный белок."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://licor43.com/faqs/"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://licor43.com/licor-43-horchata/"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-mr-black-cold-brew-coffee-liqueur",
+      "name": "Mr Black Cold Brew Coffee Liqueur",
+      "company": "Mr Black",
+      "country": "Австралия",
+      "category": "Ликёр",
+      "abv": 21,
+      "volume_ml": 700,
+      "status": "vegan",
+      "rationale": "Mr Black подтверждает, что при производстве кофейного ликёра не использует продукты животного происхождения.",
+      "scope": [
+        "Версия для Великобритании крепостью 21%, в бутылке 700 мл."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.mrblack.co/en-gb/faqs"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://www.mrblack.co/en-gb/products/coffee-liqueur"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-four-pillars-rare-dry-gin",
+      "name": "Four Pillars Rare Dry Gin",
+      "company": "Four Pillars Distillery",
+      "country": "Австралия",
+      "category": "Джин",
+      "volume_ml": 700,
+      "status": "vegan",
+      "rationale": "Four Pillars подтверждает, что джины основной линейки подходят веганам.",
+      "scope": [
+        "У лимитированных выпусков есть исключения, в том числе Croissant Gin, Sticky Carpet Gin 2025 года и Afloat Pink Gin."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://fourpillarsgin.com/pages/faqs"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://fourpillarsgin.com/collections/our-gins/products/rare-dry-gin"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-four-pillars-bloody-shiraz-gin",
+      "name": "Four Pillars Bloody Shiraz Gin",
+      "company": "Four Pillars Distillery",
+      "country": "Австралия",
+      "category": "Джин",
+      "status": "vegan",
+      "rationale": "Four Pillars подтверждает, что джины основной линейки подходят веганам.",
+      "scope": [
+        "У лимитированных выпусков есть исключения, в том числе Croissant Gin, Sticky Carpet Gin 2025 года и Afloat Pink Gin."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://fourpillarsgin.com/pages/faqs"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://fourpillarsgin.com/collections/our-gins/products/bloody-shiraz-gin"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-four-pillars-olive-leaf-gin",
+      "name": "Four Pillars Olive Leaf Gin",
+      "company": "Four Pillars Distillery",
+      "country": "Австралия",
+      "category": "Джин",
+      "volume_ml": 700,
+      "status": "vegan",
+      "rationale": "Four Pillars подтверждает, что джины основной линейки подходят веганам.",
+      "scope": [
+        "У лимитированных выпусков есть исключения, в том числе Croissant Gin, Sticky Carpet Gin 2025 года и Afloat Pink Gin."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://fourpillarsgin.com/pages/faqs"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://fourpillarsgin.com/collections/our-gins/products/olive-leaf-gin"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-four-pillars-fresh-yuzu-gin",
+      "name": "Four Pillars Fresh Yuzu Gin",
+      "company": "Four Pillars Distillery",
+      "country": "Австралия",
+      "category": "Джин",
+      "status": "vegan",
+      "rationale": "Four Pillars подтверждает, что джины основной линейки подходят веганам.",
+      "scope": [
+        "У лимитированных выпусков есть исключения, в том числе Croissant Gin, Sticky Carpet Gin 2025 года и Afloat Pink Gin."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://fourpillarsgin.com/pages/faqs"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://fourpillarsgin.com/collections/our-gins/products/fresh-yuzu-gin"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-four-pillars-spiced-negroni-gin",
+      "name": "Four Pillars Spiced Negroni Gin",
+      "company": "Four Pillars Distillery",
+      "country": "Австралия",
+      "category": "Джин",
+      "volume_ml": 700,
+      "status": "vegan",
+      "rationale": "Four Pillars подтверждает, что джины основной линейки подходят веганам.",
+      "scope": [
+        "У лимитированных выпусков есть исключения, в том числе Croissant Gin, Sticky Carpet Gin 2025 года и Afloat Pink Gin."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://fourpillarsgin.com/pages/faqs"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://fourpillarsgin.com/collections/our-gins/products/spiced-negroni-gin"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-four-pillars-navy-strength-gin",
+      "name": "Four Pillars Navy Strength Gin",
+      "company": "Four Pillars Distillery",
+      "country": "Австралия",
+      "category": "Джин",
+      "abv": 58.8,
+      "volume_ml": 700,
+      "status": "vegan",
+      "rationale": "Four Pillars подтверждает, что джины основной линейки подходят веганам.",
+      "scope": [
+        "У лимитированных выпусков есть исключения, в том числе Croissant Gin, Sticky Carpet Gin 2025 года и Afloat Pink Gin."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://fourpillarsgin.com/pages/faqs"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://fourpillarsgin.com/collections/our-gins/products/navy-strength-gin"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-four-pillars-modern-australian-gin",
+      "name": "Four Pillars Modern Australian Gin",
+      "company": "Four Pillars Distillery",
+      "country": "Австралия",
+      "category": "Джин",
+      "volume_ml": 700,
+      "status": "vegan",
+      "rationale": "Four Pillars подтверждает, что джины основной линейки подходят веганам.",
+      "scope": [
+        "У лимитированных выпусков есть исключения, в том числе Croissant Gin, Sticky Carpet Gin 2025 года и Afloat Pink Gin."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://fourpillarsgin.com/pages/faqs"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://fourpillarsgin.com/collections/our-gins/products/modern-australian-gin"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-koskenkorva-vodka-original",
+      "name": "Koskenkorva Vodka Original",
+      "company": "Koskenkorva Distillery",
+      "country": "Финляндия",
+      "category": "Водка",
+      "status": "vegan",
+      "rationale": "На странице Koskenkorva Vodka Original производитель отмечает, что водка подходит веганам.",
+      "scope": [],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://koskenkorva.com/en/koskenkorva-vodka-original"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-berliner-luft-die-originale",
+      "name": "Berliner Luft Die Originale",
+      "company": "SCHILKIN GmbH & Co. KG Berlin",
+      "country": "Германия",
+      "category": "Ликёр",
+      "abv": 18,
+      "status": "vegan",
+      "rationale": "На странице этого напитка производитель SCHILKIN указывает, что он подходит веганам.",
+      "scope": [],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.schilkin.de/berlinerluft"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-vodka-schilkin",
+      "name": "Vodka SCHILKIN",
+      "company": "SCHILKIN GmbH & Co. KG Berlin",
+      "country": "Германия",
+      "category": "Водка",
+      "abv": 37.5,
+      "status": "vegan",
+      "rationale": "На странице этого напитка производитель SCHILKIN указывает, что он подходит веганам.",
+      "scope": [],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.schilkin.de/vodkaschilkin"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-kleiner-feigling-cookie-vanilla",
+      "name": "Kleiner Feigling Cookie Vanilla",
+      "company": "Waldemar Behn GmbH",
+      "country": "Германия",
+      "category": "Ликёр",
+      "abv": 15,
+      "status": "vegan",
+      "rationale": "Производитель подтверждает, что рецептура ликёра Cookie Vanilla полностью веганская.",
+      "scope": [],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.kleinerfeigling.de/en/varieties/cookie-vanilla/"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-dead-mans-fingers-spiced-rum",
+      "name": "Dead Man's Fingers Spiced Rum",
+      "company": "Dead Man's Fingers",
+      "country": null,
+      "category": "Ром",
+      "status": "vegan",
+      "rationale": "На странице этого рома Dead Man’s Fingers прямо указывает, что он подходит веганам.",
+      "scope": [
+        "Подтверждение относится только к рому с указанным названием."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://deadmansfingers.com/product/spiced-rum/"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-dead-mans-fingers-coconut-rum",
+      "name": "Dead Man's Fingers Coconut Rum",
+      "company": "Dead Man's Fingers",
+      "country": null,
+      "category": "Ром",
+      "status": "vegan",
+      "rationale": "На странице этого рома Dead Man’s Fingers прямо указывает, что он подходит веганам.",
+      "scope": [
+        "Подтверждение относится только к рому с указанным названием."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://deadmansfingers.com/product/coconut/"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-emiliana-novas-gran-reserva-viognier-2022",
+      "name": "Emiliana Novas Gran Reserva Viognier 2022",
+      "company": "Emiliana Organic Vineyards",
+      "country": "Чили",
+      "category": "Вино",
+      "abv": 13.5,
+      "vintage": 2022,
+      "status": "vegan",
+      "rationale": "В техническом листе этого урожая Emiliana поставила знак Vegan. Он находится внизу страницы справа.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.emiliana.cl/cms/wp-content/uploads/2023/06/NOVAS-VG-2022-ING.pdf"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-emiliana-novas-gran-reserva-riesling-2024",
+      "name": "Emiliana Novas Gran Reserva Riesling 2024",
+      "company": "Emiliana Organic Vineyards",
+      "country": "Чили",
+      "category": "Вино",
+      "abv": 13.5,
+      "vintage": 2024,
+      "status": "vegan",
+      "rationale": "В техническом листе этого урожая Emiliana поставила знак Vegan. Он находится внизу страницы справа.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.emiliana.cl/cms/wp-content/uploads/2025/09/NOVAS-RL-2024-ENG-1-1.pdf"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-emiliana-novas-gran-reserva-chardonnay-2022",
+      "name": "Emiliana Novas Gran Reserva Chardonnay 2022",
+      "company": "Emiliana Organic Vineyards",
+      "country": "Чили",
+      "category": "Вино",
+      "abv": 14,
+      "vintage": 2022,
+      "status": "vegan",
+      "rationale": "В техническом листе этого урожая Emiliana поставила знак Vegan. Он находится внизу страницы справа.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.emiliana.cl/cms/wp-content/uploads/2023/06/NOVAS-CH-2022-ESP.pdf"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-emiliana-novas-gran-reserva-sauvignon-blanc-2021",
+      "name": "Emiliana Novas Gran Reserva Sauvignon Blanc 2021",
+      "company": "Emiliana Organic Vineyards",
+      "country": "Чили",
+      "category": "Вино",
+      "abv": 13,
+      "vintage": 2021,
+      "status": "vegan",
+      "rationale": "В техническом листе этого урожая Emiliana поставила знак Vegan. Он находится внизу страницы справа.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.emiliana.cl/cms/wp-content/uploads/2022/09/NOVAS-SB-2021-ESP.pdf"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-emiliana-novas-gran-reserva-carmenere-2024",
+      "name": "Emiliana Novas Gran Reserva Carmenere 2024",
+      "company": "Emiliana Organic Vineyards",
+      "country": "Чили",
+      "category": "Вино",
+      "abv": 13.5,
+      "vintage": 2024,
+      "status": "vegan",
+      "rationale": "В техническом листе этого урожая Emiliana поставила знак Vegan. Он находится внизу страницы справа.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.emiliana.cl/cms/wp-content/uploads/2025/09/NOVAS-CR-2024-ESP-1.pdf"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-emiliana-adobe-reserva-viognier-2024",
+      "name": "Emiliana Adobe Reserva Viognier 2024",
+      "company": "Emiliana Organic Vineyards",
+      "country": "Чили",
+      "category": "Вино",
+      "abv": 12.8,
+      "vintage": 2024,
+      "status": "vegan",
+      "rationale": "В техническом листе этого урожая Emiliana поставила знак Vegan. Он находится внизу страницы справа.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.emiliana.cl/cms/wp-content/uploads/2025/06/ADOBE-VI-2024-ENG-1.pdf"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-emiliana-adobe-reserva-syrah-2021",
+      "name": "Emiliana Adobe Reserva Syrah 2021",
+      "company": "Emiliana Organic Vineyards",
+      "country": "Чили",
+      "category": "Вино",
+      "abv": 13.5,
+      "vintage": 2021,
+      "status": "vegan",
+      "rationale": "В техническом листе этого урожая Emiliana поставила знак Vegan. Он находится внизу страницы справа.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.emiliana.cl/cms/wp-content/uploads/2022/09/ADOBE-SY-2021-ING.pdf"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-emiliana-adobe-reserva-gewurztraminer-2022",
+      "name": "Emiliana Adobe Reserva Gewürztraminer 2022",
+      "company": "Emiliana Organic Vineyards",
+      "country": "Чили",
+      "category": "Вино",
+      "abv": 13.5,
+      "vintage": 2022,
+      "status": "vegan",
+      "rationale": "В техническом листе этого урожая Emiliana поставила знак Vegan. Он находится внизу страницы справа.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.emiliana.cl/cms/wp-content/uploads/2023/06/ADOBE-GW-2022-ING.pdf"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-emiliana-adobe-reserva-pinot-noir-2020",
+      "name": "Emiliana Adobe Reserva Pinot Noir 2020",
+      "company": "Emiliana Organic Vineyards",
+      "country": "Чили",
+      "category": "Вино",
+      "abv": 13.5,
+      "vintage": 2020,
+      "status": "vegan",
+      "rationale": "В техническом листе этого урожая Emiliana поставила знак Vegan. Он находится внизу страницы справа.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.emiliana.cl/cms/wp-content/uploads/2021/08/ADOBE-PN-2020-ESP.pdf"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-yealands-sauvignon-blanc-2024",
+      "name": "Yealands Sauvignon Blanc 2024",
+      "company": "Yealands Wines",
+      "country": "Новая Зеландия",
+      "category": "Вино",
+      "abv": 12.5,
+      "vintage": 2024,
+      "status": "vegan",
+      "rationale": "В описании этого урожая Yealands прямо указывает, что вино подходит веганам.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.yealands.co.nz/app/uploads/2020/06/YEAL-SAB-24-1.pdf"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-yealands-estate-single-vineyard-sauvignon-blanc-2025",
+      "name": "Yealands Estate Single Vineyard Sauvignon Blanc 2025",
+      "company": "Yealands Wines",
+      "country": "Новая Зеландия",
+      "category": "Вино",
+      "abv": 12.5,
+      "vintage": 2025,
+      "status": "vegan",
+      "rationale": "В описании этого урожая Yealands прямо указывает, что вино подходит веганам.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.yealands.co.nz/app/uploads/2020/06/YESV-SAB-25.pdf"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-yealands-chardonnay-2024",
+      "name": "Yealands Chardonnay 2024",
+      "company": "Yealands Wines",
+      "country": "Новая Зеландия",
+      "category": "Вино",
+      "abv": 12.5,
+      "vintage": 2024,
+      "status": "vegan",
+      "rationale": "В описании этого урожая Yealands прямо указывает, что вино подходит веганам.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.yealands.co.nz/app/uploads/2020/06/YEAL-CHR-24-1.pdf"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-yealands-reserve-sauvignon-blanc-2025",
+      "name": "Yealands Reserve Sauvignon Blanc 2025",
+      "company": "Yealands Wines",
+      "country": "Новая Зеландия",
+      "category": "Вино",
+      "abv": 12.5,
+      "vintage": 2025,
+      "status": "vegan",
+      "rationale": "В описании этого урожая Yealands прямо указывает, что вино подходит веганам.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.yealands.co.nz/app/uploads/2020/06/YERE-SAB-25.pdf"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-yealands-reserve-pinot-gris-2024",
+      "name": "Yealands Reserve Pinot Gris 2024",
+      "company": "Yealands Wines",
+      "country": "Новая Зеландия",
+      "category": "Вино",
+      "abv": 13,
+      "vintage": 2024,
+      "status": "vegan",
+      "rationale": "В описании этого урожая Yealands прямо указывает, что вино подходит веганам.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.yealands.co.nz/app/uploads/2020/06/YERE-PIG-24.pdf"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-yealands-estate-single-vineyard-tempranillo-2024",
+      "name": "Yealands Estate Single Vineyard Tempranillo 2024",
+      "company": "Yealands Wines",
+      "country": "Новая Зеландия",
+      "category": "Вино",
+      "abv": 13,
+      "vintage": 2024,
+      "status": "vegan",
+      "rationale": "В описании этого урожая Yealands прямо указывает, что вино подходит веганам.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.yealands.co.nz/app/uploads/2025/08/YESV-TEMP-24-1.pdf"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-yealands-estate-single-block-l5-sauvignon-blanc-2024",
+      "name": "Yealands Estate Single Block L5 Sauvignon Blanc 2024",
+      "company": "Yealands Wines",
+      "country": "Новая Зеландия",
+      "category": "Вино",
+      "abv": 13,
+      "vintage": 2024,
+      "status": "vegan",
+      "rationale": "В описании этого урожая Yealands прямо указывает, что вино подходит веганам.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.yealands.co.nz/app/uploads/2020/06/YESB-SAB-L5-24.pdf"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-yealands-estate-single-vineyard-p-g-r-pinot-gris-gewurztraminer-riesling-2025",
+      "name": "Yealands Estate Single Vineyard P.G.R. (Pinot Gris, Gewürztraminer, Riesling) 2025",
+      "company": "Yealands Wines",
+      "country": "Новая Зеландия",
+      "category": "Вино",
+      "abv": 13,
+      "vintage": 2025,
+      "status": "vegan",
+      "rationale": "В описании этого урожая Yealands прямо указывает, что вино подходит веганам.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.yealands.co.nz/app/uploads/2020/06/YESV-PGR-25.pdf"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-yealands-estate-single-vineyard-albarino-2025",
+      "name": "Yealands Estate Single Vineyard Albariño 2025",
+      "company": "Yealands Wines",
+      "country": "Новая Зеландия",
+      "category": "Вино",
+      "abv": 12.5,
+      "vintage": 2025,
+      "status": "vegan",
+      "rationale": "В описании этого урожая Yealands прямо указывает, что вино подходит веганам.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.yealands.co.nz/app/uploads/2023/02/YESV-ALB-25.pdf"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-yealands-lighter-sauvignon-blanc-2025",
+      "name": "Yealands Lighter Sauvignon Blanc 2025",
+      "company": "Yealands Wines",
+      "country": "Новая Зеландия",
+      "category": "Вино",
+      "abv": 8,
+      "vintage": 2025,
+      "status": "vegan",
+      "rationale": "В описании этого урожая Yealands прямо указывает, что вино подходит веганам.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.yealands.co.nz/app/uploads/2020/06/YEAL-LIA-25.pdf"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-yealands-estate-single-vineyard-chardonnay-2024",
+      "name": "Yealands Estate Single Vineyard Chardonnay 2024",
+      "company": "Yealands Wines",
+      "country": "Новая Зеландия",
+      "category": "Вино",
+      "abv": 12.5,
+      "vintage": 2024,
+      "status": "vegan",
+      "rationale": "В описании этого урожая Yealands прямо указывает, что вино подходит веганам.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.yealands.co.nz/app/uploads/2025/07/YESV-CHR-24-1.pdf"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-oxford-landing-merlot-2025",
+      "name": "Oxford Landing Merlot 2025",
+      "company": "Oxford Landing",
+      "country": "Австралия",
+      "category": "Вино",
+      "abv": 13.5,
+      "volume_ml": 750,
+      "vintage": 2025,
+      "status": "vegan",
+      "rationale": "Винодельня Oxford Landing подтверждает, что при производстве вин не использует продукты животного происхождения.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/merlot-2025/OXFMER256.html"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-oxford-landing-shiraz-2025",
+      "name": "Oxford Landing Shiraz 2025",
+      "company": "Oxford Landing",
+      "country": "Австралия",
+      "category": "Вино",
+      "abv": 13.5,
+      "volume_ml": 750,
+      "vintage": 2025,
+      "status": "vegan",
+      "rationale": "Винодельня Oxford Landing подтверждает, что при производстве вин не использует продукты животного происхождения.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/shiraz-2025/OXFSHR256.html"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-oxford-landing-regenerate-cabernet-sauvignon-2024",
+      "name": "Oxford Landing Regenerate Cabernet Sauvignon 2024",
+      "company": "Oxford Landing",
+      "country": "Австралия",
+      "category": "Вино",
+      "abv": 13.5,
+      "volume_ml": 750,
+      "vintage": 2024,
+      "status": "vegan",
+      "rationale": "Винодельня Oxford Landing подтверждает, что при производстве вин не использует продукты животного происхождения.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/regenerate-cabernet-sauvignon-2024/OXFGCA246.html"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-oxford-landing-juicy-red-2024",
+      "name": "Oxford Landing Juicy Red 2024",
+      "company": "Oxford Landing",
+      "country": "Австралия",
+      "category": "Вино",
+      "abv": 12.5,
+      "volume_ml": 750,
+      "vintage": 2024,
+      "status": "vegan",
+      "rationale": "Винодельня Oxford Landing подтверждает, что при производстве вин не использует продукты животного происхождения.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/juicy-red-2024/OXFOJR246.html"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-oxford-landing-cabernet-sauvignon-2024",
+      "name": "Oxford Landing Cabernet Sauvignon 2024",
+      "company": "Oxford Landing",
+      "country": "Австралия",
+      "category": "Вино",
+      "volume_ml": 750,
+      "vintage": 2024,
+      "status": "vegan",
+      "rationale": "Винодельня Oxford Landing подтверждает, что при производстве вин не использует продукты животного происхождения.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/cabernet-sauvignon-2024/OTOCAB246.html"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-oxford-landing-regenerate-shiraz-2023",
+      "name": "Oxford Landing Regenerate Shiraz 2023",
+      "company": "Oxford Landing",
+      "country": "Австралия",
+      "category": "Вино",
+      "abv": 13.5,
+      "volume_ml": 750,
+      "vintage": 2023,
+      "status": "vegan",
+      "rationale": "Винодельня Oxford Landing подтверждает, что при производстве вин не использует продукты животного происхождения.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/regenerate-shiraz-2023/OXFGSH236.html"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-oxford-landing-one-to-one-rose-2023",
+      "name": "Oxford Landing One to One Rosé 2023",
+      "company": "Oxford Landing",
+      "country": "Австралия",
+      "category": "Вино",
+      "abv": 11.5,
+      "volume_ml": 750,
+      "vintage": 2023,
+      "status": "vegan",
+      "rationale": "Винодельня Oxford Landing подтверждает, что при производстве вин не использует продукты животного происхождения.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/rose-2023/OTOROS236.html"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-oxford-landing-one-to-one-brut-cuvee-nv",
+      "name": "Oxford Landing One to One Brut Cuvée NV",
+      "company": "Oxford Landing",
+      "country": "Австралия",
+      "category": "Игристое вино",
+      "abv": 11.5,
+      "volume_ml": 750,
+      "status": "vegan",
+      "rationale": "Винодельня Oxford Landing подтверждает, что при производстве вин не использует продукты животного происхождения.",
+      "scope": [
+        "Игристое вино One to One Brut Cuvée без указания года урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/brut-cuvee-nv/OTOBRUNV6.html"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-oxford-landing-moscato-2026",
+      "name": "Oxford Landing Moscato 2026",
+      "company": "Oxford Landing",
+      "country": "Австралия",
+      "category": "Вино",
+      "abv": 8,
+      "volume_ml": 750,
+      "vintage": 2026,
+      "status": "vegan",
+      "rationale": "Винодельня Oxford Landing подтверждает, что при производстве вин не использует продукты животного происхождения.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/moscato-2026/OXFMOS266.html"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-oxford-landing-regenerate-pinot-grigio-2024",
+      "name": "Oxford Landing Regenerate Pinot Grigio 2024",
+      "company": "Oxford Landing",
+      "country": "Австралия",
+      "category": "Вино",
+      "abv": 10.5,
+      "volume_ml": 750,
+      "vintage": 2024,
+      "status": "vegan",
+      "rationale": "Винодельня Oxford Landing подтверждает, что при производстве вин не использует продукты животного происхождения.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/regenerate-pinot-grigio-2024/OXFGPI246.html"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-oxford-landing-regenerate-chardonnay-2024",
+      "name": "Oxford Landing Regenerate Chardonnay 2024",
+      "company": "Oxford Landing",
+      "country": "Австралия",
+      "category": "Вино",
+      "abv": 13,
+      "volume_ml": 750,
+      "vintage": 2024,
+      "status": "vegan",
+      "rationale": "Винодельня Oxford Landing подтверждает, что при производстве вин не использует продукты животного происхождения.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/regenerate-chardonnay-2024/OXFGCH246.html"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-oxford-landing-rose-2026",
+      "name": "Oxford Landing Rosé 2026",
+      "company": "Oxford Landing",
+      "country": "Австралия",
+      "category": "Вино",
+      "abv": 10.5,
+      "volume_ml": 750,
+      "vintage": 2026,
+      "status": "vegan",
+      "rationale": "Винодельня Oxford Landing подтверждает, что при производстве вин не использует продукты животного происхождения.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/rose-2026/OXFROS266.html"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-oxford-landing-cabernet-sauvignon-shiraz-2025",
+      "name": "Oxford Landing Cabernet Sauvignon Shiraz 2025",
+      "company": "Oxford Landing",
+      "country": "Австралия",
+      "category": "Вино",
+      "abv": 13.5,
+      "volume_ml": 750,
+      "vintage": 2025,
+      "status": "vegan",
+      "rationale": "Винодельня Oxford Landing подтверждает, что при производстве вин не использует продукты животного происхождения.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/cabernet-sauvignon-shiraz-2025/OXFCAS256.html"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
+    },
+    {
+      "id": "g-oxford-landing-chardonnay-2026",
+      "name": "Oxford Landing Chardonnay 2026",
+      "company": "Oxford Landing",
+      "country": "Австралия",
+      "category": "Вино",
+      "abv": 10.5,
+      "volume_ml": 750,
+      "vintage": 2026,
+      "status": "vegan",
+      "rationale": "Винодельня Oxford Landing подтверждает, что при производстве вин не использует продукты животного происхождения.",
+      "scope": [
+        "Подтверждение относится к указанной линейке и году урожая."
+      ],
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://www.oxfordlanding.com/en/chardonnay-2026/OXFCHA266.html"
+        }
+      ],
+      "evidence_date": null,
+      "evidence_date_precision": "undated",
+      "reviewed_at": "2026-12-12",
+      "chains": [],
+      "scope_reviewed": true
     }
   ]
 }
