@@ -17,11 +17,12 @@ import re
 import shutil
 import sys
 import unicodedata
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import wine_attrs as wa  # noqa: E402
-from producer_rules import RULES, color_key  # noqa: E402
+from producer_rules import RULES, RULE_ALIASES, color_key  # noqa: E402
 import merge_cards  # noqa: E402
 from producer_replies import load_replies  # noqa: E402
 from producer_directory import write_pages  # noqa: E402
@@ -503,7 +504,8 @@ def main():
                 if rec[i] is None and len(other.get(f, ())) == 1:
                     rec[i] = next(iter(other[f]))
                     filled_from_other += 1
-        rule = RULES.get(prods.items[rec[5]] if rec[5] >= 0 else None)
+        company = prods.items[rec[5]] if rec[5] >= 0 else None
+        rule = RULES.get(RULE_ALIASES.get(company, company))
         if not rule:
             continue
         status = {"v": "vegan", "n": "nonvegan"}[rec[1]]
@@ -536,7 +538,7 @@ def main():
             assessments.append(pub)
         rec[15] = assess_index[k]
         rec[1] = STATUS_CODE[new]
-    unknown_rules = set(RULES) - set(prods.items)
+    unknown_rules = set(RULES) - {RULE_ALIASES.get(name, name) for name in prods.items}
     if unknown_rules:
         print("Внимание: правила для компаний, которых нет в данных:", ", ".join(sorted(unknown_rules)))
 
@@ -849,9 +851,10 @@ def main():
     allowed |= search_urls
     allowed.add("https://t.me/okleikawin")  # Project channel supplied by the owner.
     allowed_files = {".html", ".js", ".css", ".json", ".woff2", ".svg", ".webp", ".txt", ".xml", ""}
-    for f in OUT.rglob("*"):
+
+    def check_file(f):
         if f.is_dir():
-            continue
+            return
         if f.suffix not in allowed_files:
             fail(f"неожиданный файл в публикации: {f.relative_to(OUT)}")
         if f.suffix in {".json", ".html", ".js", ".css", ".svg", ".txt", ".xml"}:
@@ -859,6 +862,11 @@ def main():
             for url in re.findall(r"https?://[^\s\"'<>)`]+", text):
                 if url not in allowed and not url.startswith("https://github.com/"):
                     fail(f"{f.name}: неожиданная ссылка {url}")
+
+    # Check every finished file on disk. Overlap the many small reads on Windows.
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        for _ in pool.map(check_file, OUT.rglob("*")):
+            pass
 
     print(f"Снимок {meta['as_of']}: решений {len(data['verified'])} -> {len(verified)} записей; "
           f"сетей с решениями {len(nets.items)}; российское производство исключено: {skipped_ru}; "

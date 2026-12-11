@@ -13,10 +13,12 @@
 
 V, N = "vegan", "nonvegan"
 
+# Two names for the same scope rule, depending on the language of the source.
+RULE_ALIASES = {"Green Mark": "Зелёная марка"}
+
 RULES = {
     # December 2014 answer explicitly covers vodka, not fruit tinctures.
     "Зелёная марка": dict(only=r"^(?!.*настойк).*$"),
-    "Green Mark": dict(only=r"^(?!.*настойк).*$"),
     # Wild Berries spirits are not Celtic Marches cider.
     "Celtic Marches Beverages Limited": dict(only=r"^(?!.*настойк).*$"),
     # Ответ различает цвета

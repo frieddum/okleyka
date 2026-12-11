@@ -18,6 +18,12 @@ assert.equal(format({level: 3, scale: 'wine', volume_ml: 750}, 'ru').symbols, '$
 assert.equal(format({level: 3, scale: 'wine', volume_ml: 375, estimated_for_ml: 750}, 'ru').symbols, '$$$ · ≈ 750 мл');
 assert.equal(format({level: 3, scale: 'wine', volume_ml: 1500, estimated_for_ml: 750}, 'en').symbols, '$$$ · ≈ 750 ml');
 assert.equal(format({level: 4, scale: 'wine', volume_ml: 750, gift_set: true}, 'ru').symbols, '$$$$ · набор');
+const otherSize = {level: 2, scale: 'beer', volume_ml: 330};
+assert.equal(format(otherSize, 'ru', 500).symbols, '$$ · 330 мл');
+assert.equal(format(otherSize, 'en', 500).label, 'Price level 2 of 5 · 330 ml');
+assert.equal(format(otherSize, 'en', 330).symbols, '$$');
+assert.equal(format({...otherSize, estimated_for_ml: 500}, 'ru', 750).symbols, '$$ · ≈ 500 мл');
+assert.equal(format({...otherSize, gift_set: true}, 'en', 500).symbols, '$$ · gift set');
 const app = fs.readFileSync(require('node:path').join(__dirname, '../site/app.js'), 'utf8');
 assert.ok(!app.includes('r.price.note'));
 assert.ok(!app.includes('price-details'));

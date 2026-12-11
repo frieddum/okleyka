@@ -439,9 +439,10 @@
   },
   "eb88569786": {
     "expected_name": "Вино Carl Jung Merllot красное полусухое безалкогольное 750мл",
+    "name": "Вино Carl Jung Merlot красное полусухое безалкогольное 750мл",
     "producer": "Carl Jung GmbH",
     "country": "Германия",
-    "reason": "Carl Jung confirms production in Ruedesheim, Germany: https://www.carl-jung.de/haeufig_gestellte_fragen/ . JungWines is the Canadian distributor, not the manufacturing country."
+    "reason": "Carl Jung spells the variety Merlot at https://www.carl-jung.de/rotweine/ . Carl Jung confirms production in Ruedesheim, Germany: https://www.carl-jung.de/haeufig_gestellte_fragen/ . JungWines is the Canadian distributor, not the manufacturing country."
   },
   "edba5ca165": {
     "expected_name": "Вино Carl Jung Riesling белое безалкогольное 750мл",

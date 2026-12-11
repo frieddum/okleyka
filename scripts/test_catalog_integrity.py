@@ -6,6 +6,9 @@ from urllib.parse import urlsplit,parse_qs,unquote
 root=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(root/'scripts'))
 import merge_cards
+from producer_rules import RULES, RULE_ALIASES
+assert set(RULE_ALIASES.values()) <= RULES.keys()
+assert not re.search(RULES[RULE_ALIASES['Green Mark']]['only'], 'Настойка Green Mark', re.I)
 from wine_attrs import volume_from_name,abv_from_name
 read=lambda p:json.loads((root/p).read_text(encoding='utf-8'))
 data=read('_site/data/verified.json')

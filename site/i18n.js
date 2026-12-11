@@ -7,6 +7,23 @@
   try { localStorage.setItem('okleyka-language', lang); } catch (_) {}
   document.documentElement.lang = lang;
   const words = {
+    'Поиск напитка…':'Find a drink…', 'По совпадению':'Best match', 'Все виды':'All types',
+    'Найти сеть…':'Find a retailer…', 'Найти страну…':'Find a country…', 'Нет совпадений':'No matches',
+    'Все статусы':'All statuses',
+    'Есть в другом разделе':'Found in another section',
+    'Посмотреть безалкогольные напитки':'See alcohol-free drinks',
+    'Искать в основном справочнике':'Search the main directory',
+    'Для этого запроса есть совпадения в разделе «Безалкогольное».':'This search matches entries in the alcohol-free section.',
+    'Для этого запроса есть совпадения в основном справочнике.':'This search matches entries in the main directory.',
+    'Совпадения скрыты фильтром':'Hidden by the status filter',
+    'По этим фильтрам совпадений нет':'No matches for these filters',
+    'Уберите одно или несколько условий, чтобы расширить поиск.':'Remove one or more filters to see more results.',
+    'Попробуйте ввести только бренд или часть названия. Если напитка нет в справочнике, его веганский статус неизвестен.':'Try just the brand or part of the name. A missing entry tells you nothing about a drink’s vegan status.',
+    'по выбранным условиям':'matching your filters',
+    'Пересказ ответа производителя':'Producer reply summary',
+    'Повторить загрузку':'Try again',
+    'Страницы каталога':'Catalogue pages', 'Да':'Yes',
+    'Дата подтверждения источника':'Source date',
     "Публичная ссылка на исходный ответ отсутствует.":"No public link to the original response is available.",
     "Оклейка — справочник веганского статуса алкоголя":"Okleika \u2014 vegan status of alcoholic drinks",
     "Постоянная ссылка с источниками":"Permanent link with sources",
@@ -14,7 +31,6 @@
     "Все напитки":"All drinks",
     "Идентичность напитка":"Drink identity",
     "Ограничения":"Limitations",
-    "Дата подтверждения источника":"Date of source evidence",
     "Дата проверки записи":"Record review date",
     "Дата проверки каталога магазина":"Retail catalogue check date",
     "Источники":"Sources",
@@ -142,7 +158,9 @@
       .replace(/Показать ([\d\s ]+) (запись|записи|записей)/g, 'Show $1 entries')
       .replace(/([\d\s ]+) (запись|записи|записей)/g, '$1 entries')
       .replace(/^(\d[\d\s ]*–[\d\s ]+) из /, '$1 of ')
-      .replace(/^Страница (\d+)$/, 'Page $1')
+      .replace(/^Страница (\d+)( \/ \d+)?$/, 'Page $1$2')
+      .replace(/^до (\d+(?:,\d+)?)$/, (_, v) => 'up to ' + v.replace(',', '.'))
+      .replace(/^(\s*—\s*)(Веганское|Невеганское)$/, (_, sep, v) => sep + english(v))
       .replace(/^урожай (\d+)$/, 'vintage $1')
       .replace(/^Тип: (.+)$/, (_, v) => 'Type: ' + (words[v[0].toUpperCase()+v.slice(1)] || v))
       .replace(/^Найти в списке «(.+)»$/, (_, v) => 'Search ' + english(v))
@@ -176,7 +194,7 @@
       button.type = 'button'; button.className = 'language-flag';
       button.title = name; button.setAttribute('aria-label', name);
       button.setAttribute('aria-pressed', String(lang === code));
-      button.textContent = code === 'ru' ? 'рус' : 'eng';
+      button.lang = code; button.textContent = name;
       button.addEventListener('click', () => {
         if (lang === code) return;
         const url = new URL(location.href); url.searchParams.set('lang', code); location.assign(url);
@@ -197,7 +215,6 @@
       url.searchParams.set('lang', lang);
       a.setAttribute('href', url.pathname + url.search + url.hash);
     });
-    const gate = document.querySelector('.age-card'); if (gate) gate.prepend(selector());
     apply();
     document.querySelectorAll('[data-producer-index]').forEach(list => {
       const collator = new Intl.Collator(lang, { sensitivity: 'base', numeric: true });

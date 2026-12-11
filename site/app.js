@@ -41,7 +41,7 @@
     { key: 'st', title: 'Статус', get: r => r.st,
       label: v => STATUS[v].group, order: 'fixed',
       hint: 'Здесь только позиции с сохранённым решением. Позиции каталогов без проверки не публикуются.' },
-    { key: 'net', title: 'Сеть', get: r => r.nets, order: 'network' },
+    { key: 'net', title: 'Сеть', get: r => r.nets, order: 'network', limit: 6, search: true },
     { key: 'price', title: 'Ценовой уровень', get: r => r.priceLevel, order: 'fixed',
       list: ['1', '2', '3', '4', '5', NONE],
       label: v => v === NONE ? 'Без цены' : '$'.repeat(Number(v)),
@@ -64,7 +64,8 @@
 
   const $ = s => document.querySelector(s);
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const fmtInt = n => n.toLocaleString('ru-RU');
+  const lang = window.I18N.lang;
+  const fmtInt = n => n.toLocaleString(lang);
   const plural = (n, one, few, many) => {
     const a = Math.abs(n) % 100, b = a % 10;
     if (a > 10 && a < 20) return many;
@@ -73,13 +74,18 @@
     return many;
   };
   const records_word = n => plural(n, 'запись', 'записи', 'записей');
-  const fmtShort = s => {
-    const m = /^(\d{2})(\d{2})-(\d{2})-(\d{2})/.exec(s || '');
-    return m ? `${m[4]}.${m[3]}.${m[2]}` : s;
+  // Source dates can be precise to the year or month only.
+  const dateLabel = s => {
+    if (!/^\d{4}-\d\d(-\d\d)?$/.test(s)) return s;
+    const day = s.length === 10 ? 'numeric' : undefined;
+    return new Date(s).toLocaleDateString(lang, { year: 'numeric', month: 'long', day, timeZone: 'UTC' });
   };
   const fmtVolume = r => {
-    if (r.volMl != null) return r.volMl >= 1000 ? `${(r.volMl / 1000).toLocaleString('ru-RU', { maximumFractionDigits: 3 })}\u00a0л` : `${fmtInt(r.volMl)}\u00a0мл`;
-    return null;
+    if (r.volMl == null) return null;
+    const litres = r.volMl >= 1000;
+    const value = litres ? r.volMl / 1000 : r.volMl;
+    const unit = lang === 'en' ? (litres ? 'L' : 'ml') : (litres ? 'л' : 'мл');
+    return `${value.toLocaleString(lang, {maximumFractionDigits: 3})}\u00a0${unit}`;
   };
   const fmtAbv = r => r.abvMax != null ? `${tr('до')} ${r.abvMax.toLocaleString(window.I18N.lang)}\u202f%`
     : r.abv == null ? null : `${r.abv.toLocaleString(window.I18N.lang)}\u202f%`;
@@ -160,9 +166,9 @@
     for (let i = lo; i < keys.length && keys[i].startsWith(p); i++) out.push(keys[i]);
     return out;
   }
-  function search(qstr) {
+  function search(qstr, index = INDEX) {
     const qtokens = [...new Set(tokenize(qstr))];
-    if (!qtokens.length || !INDEX) return null;
+    if (!qtokens.length || !index) return null;
     const fuzzy = [];
     let acc = null;
     for (const qt of qtokens) {
@@ -174,23 +180,23 @@
         }
       };
       const isNum = /^\d+$/.test(qt);
-      for (const k of prefixRange(INDEX.vocabKeys, qt)) put(INDEX.vocab.get(k), k === qt ? 10 : 7);
+      for (const k of prefixRange(index.vocabKeys, qt)) put(index.vocab.get(k), k === qt ? 10 : 7);
       if (!isNum && qt.length >= 4) {
-        for (const k of INDEX.vocabKeys) if (k.length > qt.length && !k.startsWith(qt) && k.includes(qt)) put(INDEX.vocab.get(k), 4);
+        for (const k of index.vocabKeys) if (k.length > qt.length && !k.startsWith(qt) && k.includes(qt)) put(index.vocab.get(k), 4);
       }
       if (!isNum) {
         const qs = skeleton(qt);
-        for (const k of prefixRange(INDEX.skelKeys, qs)) put(INDEX.skel.get(k), k === qs ? 6 : 5);
+        for (const k of prefixRange(index.skelKeys, qs)) put(index.skel.get(k), k === qs ? 6 : 5);
         if (!hits.size && qs.length >= 3) {
           const max = qs.length >= 7 ? 2 : 1;
           const found = [];
-          for (const k of INDEX.skelKeys) {
+          for (const k of index.skelKeys) {
             if (k.length < qs.length - max) continue;
             const d = editDistance(qs, k, max);
             const dp = k.length > qs.length ? editDistance(qs, k.slice(0, qs.length), max) : max + 1;
-            if (d <= max || dp <= max) { put(INDEX.skel.get(k), 2); found.push(k); }
+            if (d <= max || dp <= max) { put(index.skel.get(k), 2); found.push(k); }
           }
-          if (found.length) fuzzy.push({ q: qt, as: [...new Set(found.map(k => INDEX.skelRep.get(k)))].slice(0, 4) });
+          if (found.length) fuzzy.push({ q: qt, as: [...new Set(found.map(k => index.skelRep.get(k)))].slice(0, 4) });
         }
       }
       if (!acc) acc = hits;
@@ -208,13 +214,16 @@
   let META = null, RECS = [], BY_ID = new Map(), INDEX = null, ASSESS = [], PRICE_LEVELS = {}, NONALCOHOLIC = {}, NONALCOHOLIC_ONLY_NETWORKS = [];
   const NONALCOHOLIC_PAGE = document.body.dataset.section === 'nonalcoholic';
   let groupTotals = {};
+  let otherSection = [], otherIndex = null;
   const collator = new Intl.Collator(window.I18N.lang, { sensitivity: 'base', numeric: true, ignorePunctuation: true });
 
   function unpack(arr) {
     const d = META.dicts;
     const at = (list, i) => i < 0 ? null : list[i];
     const networks = arr[2].map(i => d.networks[i]).filter(n => NONALCOHOLIC_PAGE || !NONALCOHOLIC_ONLY_NETWORKS.includes(n));
-    const price = networks.length ? window.formatPriceBand(PRICE_LEVELS[arr[0]], window.I18N.lang) : null;
+    const attributes = window.splitDrinkName.attributes(arr[3]);
+    const volMl = arr[9] ?? attributes.volumeMl;
+    const price = networks.length ? window.formatPriceBand(PRICE_LEVELS[arr[0]], window.I18N.lang, volMl) : null;
     return {
       price,
       nonalcoholic: Object.hasOwn(NONALCOHOLIC, arr[0]),
@@ -222,8 +231,7 @@
       priceLevel: price ? String(PRICE_LEVELS[arr[0]].level) : NONE,
       id: arr[0], st: arr[1], nets: networks, name: arr[3], brand: at(d.brands, arr[4]),
       producer: at(d.producers, arr[5]), country: at(d.countries, arr[6]), origin: arr[7], cat: at(d.categories, arr[8]),
-      volMl: arr[9] ?? window.splitDrinkName.attributes(arr[3]).volumeMl,
-      volRaw: arr[10], abv: arr[11] ?? window.splitDrinkName.attributes(arr[3]).abv,
+      volMl, volRaw: arr[10], abv: arr[11] ?? attributes.abv,
       vin: arr[12], checked: arr[13], merged: arr[14],
       a: arr[15] >= 0 ? ASSESS[arr[15]] : null, color: arr[16], sugar: arr[17], sp: !!arr[18],
       sub: subtype(at(d.categories, arr[8]), arr[3]),
@@ -244,6 +252,8 @@
     RECS.forEach((r, i) => { r.rank = i; r.nameKey = tokenize(r.name).join(' '); r.brandKey = r.brand ? tokenize(r.brand).join(' ') : null; });
     BY_ID = new Map(RECS.map(r => [r.id, r]));
     INDEX = buildIndex(RECS);
+    // Keep the sections separate. Only consult the other one on a failed search.
+    otherSection = list.filter(row => Object.hasOwn(NONALCOHOLIC, row[0]) !== NONALCOHOLIC_PAGE);
     groupTotals = {};
     for (const g of GROUPS) {
       const m = new Map();
@@ -311,8 +321,8 @@
     const sres = state.q.trim() ? search(state.q) : null;
     const base = sres ? [...sres.hits.keys()].map(i => RECS[i]) : RECS;
     const active = GROUPS.filter(g => state.f[g.key].size);
-    const counts = {};
-    GROUPS.forEach(g => counts[g.key] = new Map());
+    const counts = {}, recover = {};
+    GROUPS.forEach(g => { counts[g.key] = new Map(); recover[g.key] = 0; });
     const out = [];
     for (const r of base) {
       let failed = null, nfail = 0;
@@ -324,6 +334,8 @@
         out.push(r);
         for (const g of GROUPS) bump(counts[g.key], g, r);
       } else {
+        // A drink may have several retailers or beer styles. Count it once.
+        recover[failed.key]++;
         bump(counts[failed.key], failed, r);
       }
     }
@@ -337,7 +349,7 @@
       if (!a.nets.length || state.sort === 'name') return a.rank - b.rank;
       return (score(b) - score(a)) || stIdx(a) - stIdx(b) || a.rank - b.rank;
     });
-    lastResult = { out, counts, sres };
+    lastResult = { out, counts, sres, recover };
     return lastResult;
   }
 
@@ -361,7 +373,9 @@
     const body = $('#filters-body');
     body.innerHTML = '';
     let wineBox = null;
-    for (const g of GROUPS) {
+    // Keep URL order stable while bringing common choices within reach.
+    for (const key of ['st', 'kind', 'sub', 'net', 'price', 'coverage', 'country', 'beer', 'color', 'sugar', 'sp', 'vin']) {
+      const g = GROUP[key];
       if (state.archive && g.key === 'price') continue;
       const fs = document.createElement('fieldset');
       fs.className = 'fgroup';
@@ -381,7 +395,7 @@
         fs.innerHTML = `<legend>${esc(g.title)}</legend>`;
       }
       if (g.search) {
-        fs.insertAdjacentHTML('beforeend', `<label class="visually-hidden" for="find-${g.key}">Найти в списке «${esc(g.title)}»</label><input class="inner-search" id="find-${g.key}" type="search" placeholder="Найти страну" autocomplete="off">`);
+        fs.insertAdjacentHTML('beforeend', `<label class="visually-hidden" for="find-${g.key}">Найти в списке «${esc(g.title)}»</label><input class="inner-search" id="find-${g.key}" name="find-${g.key}" type="search" placeholder="${g.key === 'net' ? 'Найти сеть…' : 'Найти страну…'}" autocomplete="off" spellcheck="false">`);
       }
       const list = document.createElement('div');
       list.className = 'opts';
@@ -393,10 +407,11 @@
         lab.className = 'opt';
         lab.htmlFor = id;
         const sw = g.key === 'st' ? `<span class="swatch st-${v}" aria-hidden="true"></span>` : '';
-        lab.innerHTML = `<input type="checkbox" id="${id}" value="${esc(v)}"${g.ariaLabel ? ` aria-label="${esc(g.ariaLabel(v))}"` : ''}>${sw}<span class="lab">${esc(g.label ? g.label(v) : v)}</span><span class="n"></span>`;
+        lab.innerHTML = `<input type="checkbox" name="${g.key}" id="${id}" value="${esc(v)}"${g.ariaLabel ? ` aria-label="${esc(g.ariaLabel(v))}"` : ''}>${sw}<span class="lab">${esc(g.label ? g.label(v) : v)}</span><span class="n"></span>`;
         list.appendChild(lab);
         items.set(v, lab);
       }
+      if (g.search) fs.insertAdjacentHTML('beforeend', '<p hidden class="no-option hint" role="status">Нет совпадений</p>');
       if (g.limit && items.size > g.limit) {
         fs.insertAdjacentHTML('beforeend', `<button type="button" class="more-btn" data-more="${g.key}"></button>`);
       }
@@ -405,7 +420,7 @@
       groupEls[g.key] = { fs, items, more: fs.querySelector('.more-btn'), find: fs.querySelector('.inner-search') };
     }
     if (wineBox) wineBox.insertAdjacentHTML('beforeend', '<p class="hint">Цвет и сахар — по карточке сети, названию или сорту винограда. Вина без этих сведений в фильтрах не участвуют.</p>');
-    body.insertAdjacentHTML('beforeend', '<div class="fgroup"><button type="button" class="reset-all" id="reset-all">Сбросить фильтры</button></div>');
+    body.insertAdjacentHTML('afterbegin', '<div class="filters-title"><h2>Фильтры</h2><button type="button" class="reset-all" id="reset-all">Сбросить фильтры</button></div>');
   }
 
   function updateFilters(counts) {
@@ -425,23 +440,29 @@
         const nEl = lab.querySelector('.n');
         nEl.textContent = fmtInt(n);
         let visible = true;
-        if (findText) visible = tokenize(window.I18N.t(g.label ? g.label(v) : v)).join(' ').includes(findText);
-        else if (g.wine || g.solo || g.limit) visible = n > 0 || sel.has(v);
+        if (findText) {
+          const label = g.label ? g.label(v) : v;
+          visible = [label, window.I18N.en(label)].some(s => tokenize(s).join(' ').includes(findText));
+        } else if (g.wine || g.solo || (g.limit && g.key !== 'net')) visible = n > 0 || sel.has(v);
         if (visible && g.limit && !isOpen && !sel.has(v)) {
           if (shown >= g.limit) { visible = false; hiddenByLimit++; }
         }
         lab.hidden = !visible;
         if (visible) shown++;
       }
+      if (el.find) el.fs.querySelector('.no-option').hidden = !findText || !!shown;
       if (el.more) {
-        el.more.hidden = !!findText || (!expanded.has(g.key) && hiddenByLimit === 0);
-        el.more.textContent = expanded.has(g.key) ? 'Свернуть' : `Показать все (${el.items.size})`;
+        const open = expanded.has(g.key);
+        el.more.hidden = !!findText || (open ? shown <= g.limit : !hiddenByLimit);
+        el.more.setAttribute('aria-expanded', String(open));
+        el.more.textContent = tr(open ? 'Свернуть' : `Показать все (${shown + hiddenByLimit})`);
       }
+      if (g.key === 'beer') el.fs.hidden = !shown;
       if (g.wine) el.fs.hidden = shown === 0;
       if (g.solo) {
         const kinds = [...state.f.kind];
         el.fs.hidden = !(kinds.length === 1 && SUBTYPES[kinds[0]] && shown > 0) && !sel.size;
-        el.fs.querySelector('legend').textContent = kinds.length === 1 ? `Тип: ${kinds[0].toLowerCase()}` : 'Тип';
+        el.fs.querySelector('legend').textContent = tr(kinds.length === 1 ? `Тип: ${kinds[0].toLowerCase()}` : 'Тип');
       }
     }
     const wineBox = $('#wine-box');
@@ -451,7 +472,7 @@
   /* ---------- Быстрые ряды (телефон) ---------- */
   function activeFilterCount() {
     let n = 0;
-    for (const g of GROUPS) if (g.key !== 'st' && g.key !== 'net') n += state.f[g.key].size;
+    for (const g of GROUPS) if (g.key !== 'st') n += state.f[g.key].size;
     return n;
   }
   function renderQuick(counts) {
@@ -460,22 +481,44 @@
       const n = fmtInt(counts.st.get(c) || 0);
       return `<button type="button" class="chip" data-quick="st" data-v="${c}" aria-pressed="${st.has(c)}"><span class="swatch st-${c}" style="width:9px;height:9px;border-radius:2px" aria-hidden="true"></span>${esc(STATUS[c].label)} <span class="n">${n}</span></button>`;
     }).join('');
-    const nets = optionValues(GROUP.net);
     const extra = activeFilterCount();
-    $('#quick-net').innerHTML =
-      `<button type="button" class="chip filters-btn" id="open-filters" aria-haspopup="dialog">Все фильтры${extra ? ` <span class="badge">${extra}</span>` : ''}</button>` +
-      `<button type="button" class="chip" data-quick="net" data-v="" aria-pressed="${state.f.net.size === 0}">Все сети</button>` +
-      nets.map(v => `<button type="button" class="chip" data-quick="net" data-v="${esc(v)}" aria-pressed="${state.f.net.has(v)}">${esc(v)} <span class="n">${fmtInt(counts.net.get(v) || 0)}</span></button>`).join('');
+    const badge = $('#open-filters .badge');
+    badge.hidden = !extra;
+    badge.textContent = String(extra);
+    $('#open-filters').setAttribute('aria-label', tr('Все фильтры') + (extra ? ` (${extra})` : ''));
+    $('#find-chain').classList.toggle('has-selection', !!state.f.net.size);
+    $('#quick-kind').hidden = !!state.q.trim() || !groupTotals.kind.size;
+    for (const button of document.querySelectorAll('#quick-kind [data-quick]')) {
+      button.setAttribute('aria-pressed', String(state.f.kind.has(button.dataset.v)));
+    }
+  }
+
+  // The silhouettes describe categories only. Individual drinks have no stock imagery.
+  function buildShortcuts() {
+    const icons = {
+      'Вино': ['#fa8195', 'M6 4h16l1 9a9 9 0 0 1-18 0ZM14 22v8m-6 0h12', 'M7 12q4-2 7 0t7 0v1a7 7 0 0 1-14 0Z'],
+      'Пиво': ['#ffc566', 'M4 10v17q0 2 2 2h13q2 0 2-2V10M21 13h3q2 0 2 2v6q0 2-2 2h-3M5 11a4 4 0 0 1 1-8q3-1 5 1a5 5 0 0 1 8 1 3 3 0 1 1 2 6Z', 'M6 13h3v13H6Zm5 0h3v13h-3Zm5 0h3v13h-3Z'],
+      'Виски': ['#eea465', 'M3 9h22l-2 19H5ZM5 25h18M12 14l2-4 5 2-2 4Z', 'M6 16l6 1 5 2 5-2-.7 6H6.7Z'],
+      'Коньяк': ['#ef8d5e', 'M7 7h14c0 3 3 6 3 10a10 7 0 0 1-20 0c0-4 3-7 3-10ZM14 24v5m-6 0h12', 'M6 16q5-2 9 0t7 0v1a8 5 0 0 1-16 0Z'],
+      'Ликёр': ['#dea2ff', 'M5 6h18l-3 10q-1 4-6 4t-6-4ZM14 20v10m-5 0h10', 'M9 12h10l-1 4q-1 2-4 2t-4-2Z'],
+      'Джин': ['#89dcd4', 'M5 5h18l-1 23H6ZM9 11l3-3 4 3-3 3Zm7 4 3-2 2 3-3 2Z', 'M8 16q4-2 6 1t6 2v7H8Z'],
+    };
+    const shortcuts = Object.entries(icons).filter(([name]) => groupTotals.kind.has(name));
+    const shelf = $('#quick-kind');
+    shelf.innerHTML = shortcuts.map(([name, [color, outline, inside]]) =>
+      `<button type="button" data-quick="kind" data-v="${name}"><svg width="28" height="32" viewBox="0 0 28 32" aria-hidden="true"><path fill="${color}" d="${inside}"/><path fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" d="${outline}"/></svg>${name}</button>`).join('');
+    if (shortcuts.length < groupTotals.kind.size || shortcuts.length > 4) {
+      shelf.insertAdjacentHTML('beforeend', '<button type="button" id="all-kinds"><svg width="28" height="32" viewBox="0 0 28 32" fill="currentColor" aria-hidden="true"><circle cx="6" cy="16" r="2"/><circle cx="14" cy="16" r="2"/><circle cx="22" cy="16" r="2"/></svg>Все виды</button>');
+    }
   }
 
   /* ---------- Выдача ---------- */
   function highlight(text, tokens) {
-    let html = esc(text);
-    if (!tokens || !tokens.length) return html;
+    if (!tokens || !tokens.length) return esc(text);
     const parts = tokens.filter(t => t.length > 1).map(t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/е/g, '[её]'));
-    if (!parts.length) return html;
+    if (!parts.length) return esc(text);
     const re = new RegExp(`(${parts.join('|')})`, 'giu');
-    return esc(text).replace(re, '<mark>$1</mark>');
+    return text.split(re).map((part, i) => i % 2 ? `<mark>${esc(part)}</mark>` : esc(part)).join('');
   }
   function pill(st) { return `<span class="pill st st-${st}">${esc(STATUS[st].label)}</span>`; }
   function factsHTML(r) {
@@ -509,55 +552,76 @@
   function tagFor(g, v) {
     const label = g.key === 'st' ? STATUS[v].label : (g.label ? g.label(v) : v);
     const accessibleLabel = g.ariaLabel ? g.ariaLabel(v) : label;
-    const name = g.wine ? g.title.toLowerCase() : g.title.toLowerCase();
+    const name = g.title.toLowerCase();
     return `<button type="button" class="tag" data-remove="${g.key}" data-v="${esc(v)}" aria-label="Убрать фильтр ${esc(name)}: ${esc(accessibleLabel)}">${esc(label)}<span class="x" aria-hidden="true">×</span></button>`;
   }
   function renderApplied() {
     const tags = [];
-    if (state.q.trim()) tags.push(`<button type="button" class="tag" data-remove="q" aria-label="Очистить поиск">«${esc(state.q.trim())}»<span class="x" aria-hidden="true">×</span></button>`);
-    for (const g of GROUPS) for (const v of state.f[g.key]) tags.push(tagFor(g, v));
-    const nonDefault = state.q.trim() || GROUPS.some(g => g.key === 'st'
-      ? ST_ORDER.filter(c => state.f.st.has(c)).join('') !== DEFAULT_ST.join('')
-      : state.f[g.key].size);
-    if (nonDefault) tags.push('<button type="button" class="tag clear" data-remove="all">Сбросить всё</button>');
+    // The query already has its own persistent clear button in the search bar.
+    for (const g of GROUPS) {
+      if (g.key === 'st' && state.f.st.size === 1 && state.f.st.has('v')) continue;
+      for (const v of state.f[g.key]) tags.push(tagFor(g, v));
+    }
+    if (!state.f.st.size) tags.unshift('<span class="all-statuses">Все статусы</span>');
+    if (tags.length) tags.push('<button type="button" class="tag clear" data-remove="all">Сбросить всё</button>');
     $('#applied').innerHTML = tags.join('');
   }
-  function sumMap(m) { let s = 0; for (const v of m.values()) s += v; return s; }
   function renderNotices(res) {
     const notes = [];
-    if (res.sres && res.sres.fuzzy.length) {
+    if (res.out.length && res.sres?.fuzzy.length) {
       const parts = res.sres.fuzzy.map(f => `«${esc(f.q)}» → ${f.as.map(a => `<b>${esc(a)}</b>`).join(', ')}`);
       notes.push(`<div class="notice">Точного совпадения нет, показаны похожие написания: ${parts.join('; ')}. Похожее написание не означает, что это тот же напиток.</div>`);
     }
-    if (res.sres) {
-      const hidden = ST_ORDER.filter(c => !state.f.st.has(c) && (res.counts.st.get(c) || 0) > 0);
-      if (state.f.st.size && hidden.length) {
-        const n = hidden.reduce((s, c) => s + res.counts.st.get(c), 0);
-        const det = hidden.map(c => `${STATUS[c].label.toLowerCase()}: ${fmtInt(res.counts.st.get(c))}`).join(', ');
-        notes.push(`<div class="notice">Ещё ${fmtInt(n)} ${plural(n, 'совпадение', 'совпадения', 'совпадений')} с другими статусами (${det}). <button type="button" data-action="all-statuses">Показать все статусы</button></div>`);
-      }
+    if (res.out.length && res.sres && res.recover.st) {
+      const status = ST_ORDER.find(c => !state.f.st.has(c));
+      notes.push(`<div class="notice">${tr(STATUS[status].label)} · ${entryCount(res.recover.st)}. <button type="button" data-action="all-statuses">Показать все статусы</button></div>`);
     }
     $('#notices').innerHTML = notes.join('');
   }
+  function entryCount(n) {
+    return fmtInt(n) + ' ' + (lang === 'en' ? (n === 1 ? 'entry' : 'entries') : records_word(n));
+  }
   function renderEmpty(res) {
     const tips = [];
-    if (state.q.trim()) tips.push(`<li><button type="button" data-remove="q">Очистить поиск</button></li>`);
-    for (const g of GROUPS) {
-      if (!state.f[g.key].size) continue;
-      const n = sumMap(res.counts[g.key]);
-      if (g.key === 'st') {
-        if (n > 0) tips.push(`<li><button type="button" data-action="all-statuses">Показать все статусы</button>: ${fmtInt(n)} ${records_word(n)}</li>`);
-      } else if (n > 0) {
-        tips.push(`<li><button type="button" data-remove="${g.key}" data-v="*">Убрать фильтр «${esc(g.title)}»</button>: ${fmtInt(n)} ${records_word(n)}</li>`);
+    const hidden = res.recover.st;
+    const matches = res.sres ? res.sres.hits.size : RECS.length;
+    let title = 'Ничего не нашлось';
+    let detail = 'Попробуйте ввести только бренд или часть названия. Если напитка нет в справочнике, его веганский статус неизвестен.';
+    if (!matches && res.sres && otherSection.length && !state.archive) {
+      otherIndex ??= buildIndex(otherSection.map(unpack));
+      const other = search(state.q, otherIndex);
+      if (other.hits.size && !other.fuzzy.length) {
+        const link = NONALCOHOLIC_PAGE ? './' : 'nonalcoholic.html';
+        const params = new URLSearchParams({lang, q:state.q});
+        const action = NONALCOHOLIC_PAGE ? 'Искать в основном справочнике' : 'Посмотреть безалкогольные напитки';
+        title = 'Есть в другом разделе';
+        detail = NONALCOHOLIC_PAGE ? 'Для этого запроса есть совпадения в основном справочнике.' : 'Для этого запроса есть совпадения в разделе «Безалкогольное».';
+        tips.push(`<li><a class="other-section" href="${link}?${esc(params)}">${tr(action)}</a></li>`);
       }
+    } else if (hidden) {
+      title = 'Совпадения скрыты фильтром';
+      const other = ST_ORDER.find(c => !state.f.st.has(c));
+      detail = `${tr(STATUS[other].label)} · ${entryCount(hidden)}`;
+      tips.push('<li><button type="button" data-action="all-statuses">Показать все статусы</button></li>');
+    } else if (matches) {
+      title = 'По этим фильтрам совпадений нет';
+      detail = 'Уберите одно или несколько условий, чтобы расширить поиск.';
     }
-    return `<li class="empty empty-with-fish"><img class="fish-puzzled" src="images/fish-mascot.webp" width="320" height="320" alt="" decoding="async"><div><h2>Ничего не нашлось</h2>
-      <p>По этому запросу и фильтрам записей нет. В справочнике только позиции с проверенным решением, поэтому отсутствие напитка ничего не говорит о его статусе.</p>
-      ${tips.length ? `<ul>${tips.join('')}</ul>` : ''}</div></li>`;
+    for (const g of GROUPS) {
+      const n = res.recover[g.key];
+      if (g.key === 'st' || !n) continue;
+      tips.push(`<li><button type="button" data-remove="${g.key}" data-v="*">Убрать фильтр «${esc(g.title)}»</button> · ${entryCount(n)}</li>`);
+    }
+    if (!tips.length && activeFilterCount()) {
+      tips.push('<li><button type="button" data-action="clear-filters">Сбросить фильтры</button></li>');
+    }
+    if (state.q.trim() && !hidden) tips.push('<li><button type="button" data-remove="q">Очистить поиск</button></li>');
+    return `<li class="empty empty-with-fish"><img class="fish-puzzled" src="images/fish-mascot.webp" width="320" height="320" alt="" decoding="async"><div><h2>${esc(title)}</h2>
+      <p>${esc(detail)}</p>${tips.length ? `<ul>${tips.join('')}</ul>` : ''}</div></li>`;
   }
   function pageLinks(total) {
     const pages = Math.max(1, Math.ceil(total / PAGE));
-    if (state.p > pages) state.p = pages;
+    if (state.p > pages) { state.p = pages; writeURL(false); }
     const from = total ? (state.p - 1) * PAGE + 1 : 0, to = Math.min(total, state.p * PAGE);
     let html = `<span class="range">${fmtInt(from)}–${fmtInt(to)} из ${fmtInt(total)}</span>`;
     if (pages <= 1) return total ? html : '';
@@ -580,7 +644,9 @@
     const res = compute();
     const total = res.out.length;
     const retail = res.out.filter(r => r.nets.length).length, global = total - retail;
-    $('#count').innerHTML = `${fmtInt(retail || global)} <span class="word">${esc(tr(retail || !global ? 'в каталогах сетей' : 'без привязки к сетям'))}</span>`;
+    const label = !total ? 'по выбранным условиям' : retail ? 'в каталогах сетей' : 'без привязки к сетям';
+    $('#count').innerHTML = `${fmtInt(retail || global)} <span class="word">${esc(tr(label))}</span>`;
+    $('.sort').hidden = total < 2;
     $('#global-count').innerHTML = global && retail ? `<a href="${esc(urlFor({f: {...state.f, coverage: new Set(['global'])}, p: 1}))}">${fmtInt(global)} ${esc(tr('без привязки к сетям'))}</a>` : '';
     $('#sort').value = state.sort;
     $('#pager').innerHTML = pageLinks(total);
@@ -595,18 +661,13 @@
     renderQuick(res.counts);
     renderApplied();
     renderNotices(res);
-    $('#show-results').textContent = `Показать ${fmtInt(total)} ${records_word(total)}`;
+    $('#show-results').textContent = `${tr('Показать')} ${entryCount(total)}`;
   }
 
   /* ---------- Карточка ---------- */
   function kv(label, value, note) {
     if (value == null || value === '') return '';
     return `<dt>${esc(label)}</dt><dd>${esc(value)}${note ? `<span class="note">${esc(note)}</span>` : ''}</dd>`;
-  }
-  function refHTML(ref) {
-    const short = ref.url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
-    const label = ref.type === 'Barnivore' ? 'Страница на Barnivore' : ref.type === 'VeganRussian' ? 'VeganRussian' : ref.type === 'producer_reply' ? 'Ответ производителя' : ref.type === 'retailer' ? 'Описание товара в магазине' : 'Сайт производителя';
-    return `<li>${label}: <a href="${esc(ref.url)}" rel="noopener nofollow" target="_blank">${esc(short)}</a></li>`;
   }
   function renderCard() {
     const view = $('#card-view');
@@ -626,37 +687,45 @@
     let html = `${navigation}${archiveNotice}
       <div class="card-status">${pill(r.st)}${!state.archive && r.price ? ` <span class="price-band" aria-label="${esc(r.price.label)}">${r.price.symbols}</span>` : ''}</div>
       <h1>${esc(r.displayName)}</h1>
-      ${r.nets.length ? `<p class="sub">${esc(r.nets.map(tr).join(', '))}${r.checked ? ` ${fmtShort(r.checked)}` : ''}</p>` : ''}
-      <div class="label-box"><dl class="kv">
+      ${r.nets.length ? `<p class="sub"><span>Замечен в продаже</span> · ${esc(r.nets.map(tr).join(', '))}</p>` : ''}`;
+    const facts = `<div class="label-box"><dl class="kv">
         ${kv('Описание', r.nameDetails)}
         ${kv('Бренд', r.brand)}
         ${kv('Производитель', r.producer)}
         ${kv('Страна', r.country)}
-        ${kv('Вид', r.cat)}
+        ${kv('Вид', r.sp && r.cat === 'Вино' ? 'Игристое вино' : r.cat)}
         ${kv('Объём', vol)}
         ${kv('Крепость', fmtAbv(r))}
         ${kv('Урожай', r.vin)}
         ${kv('Цвет', r.color)}
         ${kv('Сахар', r.sugar)}
+        ${r.nets.length && r.checked ? kv('Дата проверки каталога магазина', dateLabel(r.checked)) : ''}
       </dl></div>`;
     if (a) {
       const was = { vegan: 'Веганское', nonvegan: 'Невеганское', unclear: 'Неясно', conflict: 'Противоречие' }[a.revised_from];
       const revised = was ? `<p class="note">Решение пересмотрено, раньше было «${was}».</p>` : '';
       if (a.rationale) html += `<section class="section"><h2>Почему</h2><p class="rationale">${esc(a.rationale)}</p>${revised}</section>`;
-      if (a.scope.length) html += `<section class="section"><h2>Область действия</h2><ul>${a.scope.map(s => `<li>${esc(s)}</li>`).join('')}</ul></section>`;
-      if (a.packaging && !/^Упаковка отдельно не проверена\.?$/.test(a.packaging)) html += `<section class="section"><h2>Упаковка</h2><p>${esc(a.packaging)}</p></section>`;
       const src = [];
       for (const ref of a.refs) {
         if (ref.type === 'producer_reply') {
-          src.push(`<a href="${esc(ref.url)}?lang=${window.I18N.lang}">${esc('Ответ производителя')}</a>`);
-          continue;
+          src.push(`<a href="${esc(ref.url)}?lang=${lang}">Ответ производителя</a>`);
+        } else {
+          const short = ref.url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
+          src.push(`<a href="${esc(ref.url)}" rel="noopener nofollow" target="_blank">${esc(short)}</a>`);
         }
-        const short = ref.url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
-        const date = ref.type === 'Barnivore' && a.reviewed_at ? ` <span class="src-date" title="Дата копирования">${fmtShort(a.reviewed_at)}</span>` : '';
-        src.push(`<a href="${esc(ref.url)}" rel="noopener nofollow" target="_blank">${esc(short)}</a>${date}`);
       }
-      if (src.length) html += `<p class="source">Источник: ${src.join(', ')}</p>`;
+      for (const path of META.reply_summaries?.[r.id] || []) {
+        src.push(`<a href="${esc(path)}?lang=${lang}">Пересказ ответа производителя</a>`);
+      }
+      const dates = [['Дата подтверждения источника', a.evidence_date], ['Дата проверки записи', a.reviewed_at]]
+        .filter(([, value]) => value)
+        .map(([label, value]) => `<span>${tr(label)} · <time datetime="${esc(value)}">${esc(dateLabel(value))}</time></span>`);
+      html += `<div class="source">${src.length ? `<div><span>Источник:</span> ${src.join(', ')}</div>` : '<div>Публичная ссылка на исходный ответ отсутствует.</div>'}
+        <div class="evidence-dates">${dates.join('')}</div></div>`;
+      if (a.scope.length) html += `<section class="section"><h2>Область действия</h2><ul>${a.scope.map(s => `<li>${esc(s)}</li>`).join('')}</ul></section>`;
+      if (a.packaging && !/^Упаковка отдельно не проверена\.?$/.test(a.packaging)) html += `<section class="section"><h2>Упаковка</h2><p>${esc(a.packaging)}</p></section>`;
     }
+    html += facts;
     const same = RECS.filter(x => x !== r && x.nameKey === r.nameKey && x.nets.some(n => r.nets.includes(n)));
     if (same.length) {
       html += `<section class="section"><h2>То же название в этой сети</h2>
@@ -684,6 +753,8 @@
       ? new URL('drink-' + encodeURIComponent(BY_ID.get(state.id).id) + '.html', location.href).href
       : new URL(NONALCOHOLIC_PAGE ? 'nonalcoholic.html' : './', location.href).href;
     $('#list-view').hidden = inCard;
+    $('#open-filters').hidden = inCard;
+    $('.skip').href = inCard ? '#card-view' : '#count';
     $('#card-view').hidden = !inCard;
     if (inCard) renderCard();
     else {
@@ -692,16 +763,26 @@
       renderList();
     }
     window.I18N.apply();
-    if ($('#q').value !== state.q && document.activeElement !== $('#q')) $('#q').value = state.q;
+    if ($('#q').value !== state.q && !typingTimer) $('#q').value = state.q;
     $('#clear-q').hidden = !state.q;
   }
   function update({ push = false, resetPage = true } = {}) {
     if (resetPage) state.p = 1;
     writeURL(push);
+    if (!INDEX) return;
     render();
+    if (resetPage && !$('#filters-dialog').open) showStart();
+  }
+  function showStart() {
+    // When searching from deep in a list, leave the sticky search field in view.
+    if ($('#results-col').getBoundingClientRect().top < $('#searchbar').getBoundingClientRect().bottom) {
+      $('#results-col').scrollIntoView({block: 'start'});
+    }
   }
   function openCard(id) {
+    cancelTyping();
     cameFromList = !state.id;
+    if (cameFromList) lastScroll = window.scrollY;
     state.id = id;
     writeURL(true);
     render();
@@ -714,6 +795,7 @@
     state.id = null;
     writeURL(true);
     render();
+    $('#count').focus();
   }
 
   /* ---------- События ---------- */
@@ -722,31 +804,40 @@
     if (on === undefined) on = !set.has(v);
     if (on) set.add(v); else set.delete(v);
   }
+  const mobile = matchMedia('(max-width: 900px)');
   let typingTimer = null;
+  let lastScroll = null;
+  function cancelTyping() {
+    clearTimeout(typingTimer);
+    typingTimer = null;
+  }
+  function runSearch(value, push = false) {
+    cancelTyping();
+    state.q = value;
+    state.id = null;
+    cameFromList = false;
+    update({ push });
+  }
   function bind() {
     const q = $('#q');
     q.addEventListener('input', () => {
-      clearTimeout(typingTimer);
+      cancelTyping();
       $('#clear-q').hidden = !q.value;
-      typingTimer = setTimeout(() => {
-        state.q = q.value;
-        if (state.id) state.id = null;
-        update();
-      }, 140);
+      typingTimer = setTimeout(() => runSearch(q.value), 140);
     });
     $('#search-form').addEventListener('submit', e => {
       e.preventDefault();
-      clearTimeout(typingTimer);
-      state.q = q.value; state.id = null;
-      update({ push: true });
-      if (matchMedia('(max-width: 900px)').matches) q.blur();
+      runSearch(q.value, true);
+      if (mobile.matches) q.blur();
     });
-    $('#clear-q').addEventListener('click', () => { q.value = ''; state.q = ''; update(); q.focus(); });
+    $('#clear-q').addEventListener('click', () => { q.value = ''; runSearch(''); q.focus(); });
     document.addEventListener('keydown', e => {
+      if ($('#filters-dialog').open || document.querySelector('.age-gate') || e.isComposing || e.ctrlKey || e.metaKey || e.altKey) return;
       if (e.key === '/' && !/^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement.tagName)) { e.preventDefault(); q.focus(); q.select(); }
-      if (e.key === 'Escape') {
-        if ($('#filters').classList.contains('open')) closeFilters();
-        else if (document.activeElement === q && q.value) { q.value = ''; state.q = ''; update(); }
+      if (e.key === 'Escape' && document.activeElement === q && q.value) {
+        e.preventDefault();
+        q.value = '';
+        runSearch('');
       }
     });
     $('#filters-body').addEventListener('change', e => {
@@ -766,9 +857,9 @@
         if (expanded.has(k)) expanded.delete(k); else expanded.add(k);
         updateFilters(lastResult.counts);
       }
-      if (e.target.id === 'reset-all') resetAll();
+      if (e.target.id === 'reset-all') resetFilters();
     });
-    $('#reset-mobile').addEventListener('click', resetAll);
+    $('#reset-mobile').addEventListener('click', () => resetFilters());
     $('#sort').addEventListener('change', e => { state.sort = e.target.value; update(); });
     document.addEventListener('click', e => {
       const a = e.target.closest('a[data-id]');
@@ -787,62 +878,96 @@
       const rm = e.target.closest('[data-remove]');
       if (rm) {
         const k = rm.dataset.remove;
-        if (k === 'q') { state.q = ''; $('#q').value = ''; }
-        else if (k === 'all') { resetAll(); return; }
+        if (k === 'q') { runSearch(''); q.focus(); return; }
+        if (k === 'all') { resetFilters(true); $('#count').focus({preventScroll: true}); return; }
         else if (rm.dataset.v === '*') state.f[k].clear();
         else toggle(k, rm.dataset.v, false);
         update();
+        $('#count').focus({preventScroll: true});
         return;
       }
+      if (e.target.closest('[data-action="clear-filters"]')) { resetFilters(); $('#count').focus({preventScroll: true}); return; }
       const act = e.target.closest('[data-action="all-statuses"]');
-      if (act) { state.f.st = new Set(ST_ORDER); update(); return; }
+      if (act) { state.f.st = new Set(ST_ORDER); update(); $('#count').focus({preventScroll: true}); return; }
       const qk = e.target.closest('[data-quick]');
       if (qk) {
         const k = qk.dataset.quick, v = qk.dataset.v;
-        if (k === 'net' && !v) state.f.net.clear();
-        else toggle(k, v);
+        toggle(k, v);
         update();
         const again = document.querySelector(`[data-quick="${k}"][data-v="${CSS.escape(v)}"]`);
         if (again) again.focus({ preventScroll: true });
         return;
       }
-      if (e.target.closest('#open-filters')) { openFilters(); return; }
+      if (e.target.closest('#open-filters')) openFilters();
+      if (e.target.closest('#find-chain')) openFilters('net');
+      if (e.target.closest('#all-kinds')) openFilters('kind');
     });
     $('#close-filters').addEventListener('click', closeFilters);
-    $('#show-results').addEventListener('click', () => { closeFilters(); window.scrollTo(0, 0); });
+    $('#show-results').addEventListener('click', () => {
+      closeFilters();
+      showStart();
+      $('#count').focus({preventScroll: true});
+    });
+    const dialog = $('#filters-dialog');
+    dialog.addEventListener('cancel', e => { e.preventDefault(); closeFilters(); });
+    // Cycle between the two persistent controls even when the browser would focus its toolbar.
+    dialog.addEventListener('keydown', e => {
+      if (e.key !== 'Tab' || e.ctrlKey || e.altKey || e.metaKey) return;
+      const first = $('#close-filters'), last = $('#show-results');
+      if (e.target === (e.shiftKey ? first : last)) {
+        e.preventDefault();
+        (e.shiftKey ? last : first).focus({preventScroll: true});
+      }
+    });
+    mobile.addEventListener('change', () => closeFilters());
     window.addEventListener('popstate', () => {
-      const wasCard = !!state.id;
+      cancelTyping();
+      closeFilters();
+      const previousId = state.id;
       readURL();
       cameFromList = false;
+      if (!INDEX) return;
       render();
-      if (wasCard && !state.id && lastScroll != null) window.scrollTo(0, lastScroll);
+      if (previousId && !state.id) {
+        const previous = document.querySelector(`#results a[data-id="${CSS.escape(previousId)}"]`);
+        (previous || $('#count')).focus({ preventScroll: true });
+        if (lastScroll != null) window.scrollTo(0, lastScroll);
+      }
     });
   }
-  let lastScroll = null;
-  window.addEventListener('scroll', () => { if (!state.id) lastScroll = window.scrollY; }, { passive: true });
 
-  function resetAll() {
-    state.q = ''; $('#q').value = '';
+  function resetFilters(clearQuery = false) {
+    if (clearQuery) { cancelTyping(); state.q = ''; $('#q').value = ''; state.sort = 'rel'; }
     for (const g of GROUPS) state.f[g.key] = new Set(g.key === 'st' ? DEFAULT_ST : []);
+    for (const field of document.querySelectorAll('.inner-search')) field.value = '';
     expanded.clear();
     update();
+    $('#filters-body').scrollTop = 0;
+    $('#filters').scrollTop = 0;
   }
-  let filtersOpener = null;
-  function openFilters() {
-    filtersOpener = document.activeElement;
-    $('#filters').classList.add('open');
-    $('#filters').setAttribute('role', 'dialog');
-    $('#filters').setAttribute('aria-modal', 'true');
-    document.body.style.overflow = 'hidden';
-    $('#close-filters').focus();
+  function openFilters(group) {
+    if (typingTimer) runSearch($('#q').value);
+    const dialog = $('#filters-dialog');
+    if (mobile.matches) {
+      dialog.append($('#filters'));
+      dialog.showModal();
+      $('#filters-body').scrollTop = 0;
+      $('#close-filters').focus({preventScroll: true});
+    }
+    if (!group) return;
+    expanded.add(group);
+    updateFilters(lastResult.counts);
+    const el = groupEls[group];
+    const scroller = mobile.matches ? $('#filters-body') : $('#filters');
+    scroller.scrollTop += el.fs.getBoundingClientRect().top - scroller.getBoundingClientRect().top - 8;
+    (el.find || el.fs.querySelector('label:not([hidden]) input') || el.more)?.focus({preventScroll: true});
   }
   function closeFilters() {
-    $('#filters').classList.remove('open');
-    $('#filters').removeAttribute('role');
-    $('#filters').removeAttribute('aria-modal');
-    document.body.style.overflow = '';
-    const opener = document.getElementById('open-filters') || filtersOpener;
-    if (opener) opener.focus({ preventScroll: true });
+    const dialog = $('#filters-dialog');
+    if (!dialog.open) return;
+    dialog.close();
+    $('#list-view').prepend($('#filters'));
+    if (!mobile.matches) $('#q').focus({preventScroll: true});
   }
 
   /* ---------- Запуск ---------- */
@@ -891,10 +1016,15 @@
         }
       }
       buildFilters();
+      buildShortcuts();
+      $('#open-filters').disabled = false;
       render();
     } catch (err) {
+      $('#q').disabled = true;
+      $('#open-filters').disabled = true;
       $('#count').textContent = 'Не удалось загрузить данные';
-      $('#results').innerHTML = '<li class="empty"><p>Файлы справочника не загрузились. Проверьте соединение и обновите страницу.</p></li>';
+      $('#results').innerHTML = '<li class="empty"><p>Файлы справочника не загрузились. Проверьте соединение и обновите страницу.</p><button type="button" id="retry">Повторить загрузку</button></li>';
+      $('#retry').addEventListener('click', () => location.reload());
     }
     window.I18N.apply();
   }

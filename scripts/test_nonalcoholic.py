@@ -26,6 +26,8 @@ for rid in ['eb88569786', 'edba5ca165', cab]:
     assert meta['dicts']['countries'][rows[rid][6]] == 'Германия'
     assert meta['dicts']['producers'][rows[rid][5]] == 'Carl Jung GmbH'
 
+assert 'Carl Jung Merlot ' in rows['eb88569786'][3]
+
 # Original/Classic is one product across volumes and stores; old links survive.
 original = '0bfedfa5c6'
 for alias in ['2608d4481b', 'rfa-69c5f44b5e98']:
