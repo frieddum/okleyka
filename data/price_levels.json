@@ -21448,5 +21448,59 @@
     "scale": "beer",
     "volume_ml": 500,
     "observed_at": "2026-11-18"
+  },
+  "g-dead-mans-fingers-coconut-rum": {
+    "level": 3,
+    "scale": "rum",
+    "volume_ml": 700,
+    "observed_at": "2026-12-12"
+  },
+  "g-dead-mans-fingers-spiced-rum": {
+    "level": 3,
+    "scale": "rum",
+    "volume_ml": 700,
+    "observed_at": "2026-12-12"
+  },
+  "g-four-pillars-bloody-shiraz-gin": {
+    "level": 5,
+    "scale": "gin",
+    "volume_ml": 700,
+    "observed_at": "2026-12-12"
+  },
+  "g-four-pillars-fresh-yuzu-gin": {
+    "level": 5,
+    "scale": "gin",
+    "volume_ml": 700,
+    "observed_at": "2026-12-12"
+  },
+  "g-four-pillars-olive-leaf-gin": {
+    "level": 5,
+    "scale": "gin",
+    "volume_ml": 700,
+    "observed_at": "2026-12-12"
+  },
+  "g-four-pillars-spiced-negroni-gin": {
+    "level": 5,
+    "scale": "gin",
+    "volume_ml": 700,
+    "observed_at": "2026-12-12"
+  },
+  "g-koskenkorva-vodka-original": {
+    "level": 5,
+    "scale": "vodka",
+    "volume_ml": 700,
+    "observed_at": "2026-12-12"
+  },
+  "g-licor-43-horchata": {
+    "level": 5,
+    "scale": "liqueur",
+    "volume_ml": 700,
+    "observed_at": "2026-12-12"
+  },
+  "g-licor-43-original": {
+    "level": 5,
+    "scale": "liqueur",
+    "volume_ml": 700,
+    "observed_at": "2026-12-12"
   }
 }
