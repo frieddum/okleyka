@@ -88,5 +88,9 @@
   },
   "alk-na-6634": {
     "abv_max": 0.5
-  }
+  },
+  "na-abrau-light-zero-white": {
+    "abv_max": 0.5
+  },
+  "na-abrau-light-zero-rose": {}
 }
