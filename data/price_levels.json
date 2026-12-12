@@ -21502,5 +21502,24 @@
     "scale": "liqueur",
     "volume_ml": 700,
     "observed_at": "2026-12-12"
+  },
+  "santo-stefano-aperini-spritz-6": {
+    "level": 2,
+    "scale": "cider",
+    "volume_ml": 750,
+    "observed_at": "2026-12-12",
+    "estimated_for_ml": 500
+  },
+  "santo-stefano-rosato-185": {
+    "level": 1,
+    "scale": "aperitif",
+    "volume_ml": 750,
+    "observed_at": "2026-12-12"
+  },
+  "na-abrau-light-zero-white": {
+    "level": 1,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-12"
   }
 }

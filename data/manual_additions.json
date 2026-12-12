@@ -25238,6 +25238,167 @@
      "checked_at": "2026-11-18"
     }
    ]
+  },
+  {
+   "id": "santo-stefano-aperini-spritz-6",
+   "name": "Santo Stefano Аперини Шприц — сидр 6%",
+   "company": "АО «Евразийская алкогольная группа»",
+   "category": "Сидр",
+   "country": "Россия",
+   "status": "nonvegan",
+   "rationale": "В составе сидра указан кармин (Е120). Этот краситель получают из насекомых. О кармине в Aperini Spritz также предупреждает Vegan Russian.",
+   "scope": [
+    "Фруктовый сидр на яблочном сусле крепостью 6%. В списке ингредиентов вместе с кармином указан концентрат чёрной моркови."
+   ],
+   "ref_type": "VeganRussian",
+   "ref_url": "https://veganrussian.ru/santo-stefano/",
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-12",
+   "volume_ml": 750,
+   "abv": 6,
+   "chains": [
+    {
+     "network": "Магнит",
+     "checked_at": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "santo-stefano-aperini-spritz-8",
+   "name": "Santo Stefano Аперини Шприц — полусладкий напиток 8%",
+   "company": "АО «Евразийская алкогольная группа»",
+   "category": "Напитки",
+   "country": "Россия",
+   "status": "nonvegan",
+   "rationale": "В составе этой версии Aperini Spritz указан «кармин оранжевый». Кармин (Е120) получают из насекомых.",
+   "scope": [
+    "Полусладкий газированный напиток крепостью 8% со вкусом сицилийского апельсина и тоника. У безалкогольного Rosso Zero другой состав."
+   ],
+   "ref_type": "VeganRussian",
+   "ref_url": "https://veganrussian.ru/santo-stefano/",
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-12",
+   "volume_ml": 750,
+   "abv": 8,
+   "chains": [],
+   "retail_optional": true
+  },
+  {
+   "id": "santo-stefano-rosato-185",
+   "name": "Santo Stefano Rosato — аперитив 18,5%",
+   "company": "АО «Евразийская алкогольная группа»",
+   "category": "Аперитив",
+   "country": "Россия",
+   "status": "nonvegan",
+   "rationale": "В составе розового аперитива указан краситель «Биокол кармин». Кармин (Е120) получают из насекомых.",
+   "scope": [
+    "Только аперитив Rosato крепостью 18,5%. У игристых напитков Rosé и Rosé Zero отдельные рецептуры."
+   ],
+   "ref_type": "retailer",
+   "ref_url": "https://vliga.com/catalog/alkogol_vino_pivo/1663574-aperitiv_santo_stefano_rosato_rozovyy_18_19_0_75l/",
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-12",
+   "volume_ml": 750,
+   "abv": 18.5,
+   "chains": [
+    {
+     "network": "Лента",
+     "checked_at": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "santo-stefano-aperini-135",
+   "name": "Santo Stefano Aperini — плодовый напиток 13,5%",
+   "company": "НПО «Агросервис»",
+   "category": "Напитки",
+   "country": "Россия",
+   "status": "nonvegan",
+   "rationale": "В составе плодового Aperini вместе с антоцианом указан оранжевый кармин (Е120), краситель из насекомых.",
+   "scope": [
+    "Сладкий напиток на сброженной яблочной основе крепостью 13,5% в литровой бутылке. У аперитива Aperini крепостью 18,5% другой состав."
+   ],
+   "ref_type": "retailer",
+   "ref_url": "https://online.metro-cc.ru/products/1l-vermut-santo-stefano-aperini-210203",
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-12",
+   "volume_ml": 1000,
+   "abv": 13.5,
+   "chains": [],
+   "retail_optional": true
+  },
+  {
+   "id": "na-abrau-light-zero-white",
+   "name": "Абрау Лайт Зеро — белое полусладкое",
+   "company": "ООО «Лоза» (Абрау-Дюрсо)",
+   "category": "Игристое вино",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "Vegan Russian включил этот напиток в раздел веганских вин. Редакция сообщает, что проверяет технологию производства, в том числе осветление и фильтрацию.",
+   "scope": [
+    "Только белый полусладкий Abrau Light Zero. В составе указаны виноградное сусло и сухое белое вино."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/bezalkogolnye-napitki-abrau-light-zero-abrau-dyurso/"
+    },
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/tag/wine/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://abrau.ru/collection/bezalkogolnye-napitki/abrau-light-zero/abrau-light-zero-belyy-polusladkiy/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://abraudurso.ru/news/abrau-light-zero-bezalkogolnaya-novinka-v-iskristoy-lineyke"
+    }
+   ],
+   "evidence_date": "2024-12",
+   "evidence_date_precision": "month",
+   "reviewed_at": "2026-12-12",
+   "chains": [
+    {
+     "network": "Магнит",
+     "checked_at": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "na-abrau-light-zero-rose",
+   "name": "Абрау Лайт Зеро — розовое полусладкое",
+   "company": "ООО «Лоза» (Абрау-Дюрсо)",
+   "category": "Игристое вино",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "Vegan Russian включил этот напиток в раздел веганских вин. Редакция сообщает, что проверяет технологию производства, в том числе осветление и фильтрацию.",
+   "scope": [
+    "Только розовый полусладкий Abrau Light Zero. В составе указаны сухое белое вино, виноградное сусло, сок чёрной моркови и экстракт сафлора."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/bezalkogolnye-napitki-abrau-light-zero-abrau-dyurso/"
+    },
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/tag/wine/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://abrau.ru/collection/bezalkogolnye-napitki/abrau-light-zero/abrau-light-zero-rozovyy-polusladkiy/"
+    }
+   ],
+   "evidence_date": "2024-12",
+   "evidence_date_precision": "month",
+   "reviewed_at": "2026-12-12",
+   "chains": []
   }
  ]
 }
