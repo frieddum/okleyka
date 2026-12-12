@@ -475,5 +475,20 @@
       ]
     },
     "reason": "Replace 2018 blanket white-wine verdict with the 2026 certificate, limited to the explicitly certified 2022–2026 vintages. Keep the existing product ID."
+  },
+  "prk-0624fcd31f": {
+    "expected_name": "Ром Dead Mans Fingers тёмный 40%, 700мл",
+    "exclude": true,
+    "reason": "This expression is absent from the January 2022 list published by Barnivore for Bristol & Bath Rum Distillery. Hold for product-specific confirmation."
+  },
+  "vr3-5b735bb388": {
+    "expected_name": "Ром Dead Man's Fingers White Rum",
+    "exclude": true,
+    "reason": "This expression is absent from the January 2022 list published by Barnivore for Bristol & Bath Rum Distillery. Distributor Enotria lists a Dominican Republic product. The UK version needs its own evidence."
+  },
+  "vr3-96b5a9b44a": {
+    "expected_name": "Ром Dead Man's Fingers Black Rum",
+    "exclude": true,
+    "reason": "This expression is absent from the January 2022 list published by Barnivore for Bristol & Bath Rum Distillery. Hold for product-specific confirmation."
   }
 }

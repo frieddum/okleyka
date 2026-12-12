@@ -2343,36 +2343,44 @@
    "name": "Спиртной напиток Dead Man`s Fingers Passion Fruit Rum на основе рома со вкусом маракуйи 37.5%, 700мл",
    "company": "Bristol & Bath Rum Distillery",
    "category": "Крепкие напитки",
-   "country": null,
+   "country": "Великобритания",
    "status": "vegan",
-   "rationale": "Производитель (2022): по таблице аллергенов все ромы Dead Man's Fingers веганские (кроме сливочного ликёра).",
-   "scope": [],
-   "evidence_date": null,
+   "rationale": "В январе 2022 года производитель прислал Barnivore таблицу аллергенов. Этот вкус входит в опубликованный список веганских ромов.",
+   "scope": [
+    "Проверьте страну производства на этикетке. Подтверждение относится к британскому рому с этим вкусом. Российский розлив и сливочные ликёры в него не входят."
+   ],
+   "evidence_date": "2022-01",
    "barnivore_url": "https://www.barnivore.com/liquor/8752/bristol-bath-rum-distillery",
    "chains": [
     {
      "network": "Перекрёсток",
      "checked_at": "2026-10-25"
     }
-   ]
+   ],
+   "evidence_date_precision": "month",
+   "reviewed_at": "2026-12-12"
   },
   {
    "id": "prk-ce6595295f",
    "name": "Напиток спиртной Dead Man's Fingers на основе рома со вкусом манго 37.5%, 700мл",
    "company": "Bristol & Bath Rum Distillery",
    "category": "Крепкие напитки",
-   "country": null,
+   "country": "Великобритания",
    "status": "vegan",
-   "rationale": "Производитель (2022): по таблице аллергенов все ромы Dead Man's Fingers веганские (кроме сливочного ликёра).",
-   "scope": [],
-   "evidence_date": null,
+   "rationale": "В январе 2022 года производитель прислал Barnivore таблицу аллергенов. Этот вкус входит в опубликованный список веганских ромов.",
+   "scope": [
+    "Проверьте страну производства на этикетке. Подтверждение относится к британскому рому с этим вкусом. Российский розлив и сливочные ликёры в него не входят."
+   ],
+   "evidence_date": "2022-01",
    "barnivore_url": "https://www.barnivore.com/liquor/8752/bristol-bath-rum-distillery",
    "chains": [
     {
      "network": "Перекрёсток",
      "checked_at": "2026-10-25"
     }
-   ]
+   ],
+   "evidence_date_precision": "month",
+   "reviewed_at": "2026-12-12"
   },
   {
    "id": "prk-606c05b090",
@@ -7881,16 +7889,20 @@
    "category": "Крепкие напитки",
    "country": "Великобритания",
    "status": "vegan",
-   "rationale": "Производитель (2022): по таблице аллергенов все ромы Dead Man's Fingers веганские; не веганский только сливочный ликёр.",
-   "scope": [],
-   "evidence_date": null,
+   "rationale": "В январе 2022 года производитель прислал Barnivore таблицу аллергенов. Этот вкус входит в опубликованный список веганских ромов.",
+   "scope": [
+    "Проверьте страну производства на этикетке. Подтверждение относится к британскому рому с этим вкусом. Российский розлив и сливочные ликёры в него не входят."
+   ],
+   "evidence_date": "2022-01",
    "barnivore_url": "https://www.barnivore.com/liquor/8752/bristol-bath-rum-distillery",
    "chains": [
     {
      "network": "Decanter",
      "checked_at": "2026-10-24"
     }
-   ]
+   ],
+   "evidence_date_precision": "month",
+   "reviewed_at": "2026-12-12"
   },
   {
    "id": "vr3-08b51b58a2",
@@ -7899,16 +7911,20 @@
    "category": "Крепкие напитки",
    "country": "Великобритания",
    "status": "vegan",
-   "rationale": "Производитель (2022): по таблице аллергенов все ромы Dead Man's Fingers веганские; не веганский только сливочный ликёр.",
-   "scope": [],
-   "evidence_date": null,
+   "rationale": "В январе 2022 года производитель прислал Barnivore таблицу аллергенов. Этот вкус входит в опубликованный список веганских ромов.",
+   "scope": [
+    "Проверьте страну производства на этикетке. Подтверждение относится к британскому рому с этим вкусом. Российский розлив и сливочные ликёры в него не входят."
+   ],
+   "evidence_date": "2022-01",
    "barnivore_url": "https://www.barnivore.com/liquor/8752/bristol-bath-rum-distillery",
    "chains": [
     {
      "network": "Decanter",
      "checked_at": "2026-10-24"
     }
-   ]
+   ],
+   "evidence_date_precision": "month",
+   "reviewed_at": "2026-12-12"
   },
   {
    "id": "vr3-3ec7eec177",
@@ -7917,16 +7933,20 @@
    "category": "Крепкие напитки",
    "country": "Великобритания",
    "status": "vegan",
-   "rationale": "Производитель (2022): по таблице аллергенов все ромы Dead Man's Fingers веганские; не веганский только сливочный ликёр.",
-   "scope": [],
-   "evidence_date": null,
+   "rationale": "В январе 2022 года производитель прислал Barnivore таблицу аллергенов. Этот вкус входит в опубликованный список веганских ромов.",
+   "scope": [
+    "Проверьте страну производства на этикетке. Подтверждение относится к британскому рому с этим вкусом. Российский розлив и сливочные ликёры в него не входят."
+   ],
+   "evidence_date": "2022-01",
    "barnivore_url": "https://www.barnivore.com/liquor/8752/bristol-bath-rum-distillery",
    "chains": [
     {
      "network": "Decanter",
      "checked_at": "2026-10-24"
     }
-   ]
+   ],
+   "evidence_date_precision": "month",
+   "reviewed_at": "2026-12-12"
   },
   {
    "id": "vr3-5b735bb388",
@@ -22915,16 +22935,20 @@
    "volume_ml": null,
    "abv": null,
    "status": "vegan",
-   "rationale": "Производитель (2022): по таблице аллергенов все ромы Dead Man's Fingers веганские; не веганский только сливочный ликёр.",
-   "scope": [],
-   "evidence_date": null,
+   "rationale": "В январе 2022 года производитель прислал Barnivore таблицу аллергенов. Этот вкус входит в опубликованный список веганских ромов.",
+   "scope": [
+    "Проверьте страну производства на этикетке. Подтверждение относится к британскому рому с этим вкусом. Российский розлив и сливочные ликёры в него не входят."
+   ],
+   "evidence_date": "2022-01",
    "chains": [
     {
      "network": "METRO",
      "checked_at": "2026-10-25"
     }
    ],
-   "barnivore_url": "https://www.barnivore.com/liquor/8752/bristol-bath-rum-distillery"
+   "barnivore_url": "https://www.barnivore.com/liquor/8752/bristol-bath-rum-distillery",
+   "evidence_date_precision": "month",
+   "reviewed_at": "2026-12-12"
   },
   {
    "id": "mt-5f31c6f389",

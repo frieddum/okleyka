@@ -2706,12 +2706,6 @@
     "checked_at": "2026-10-29"
   },
   {
-    "record_id": "vr3-5b735bb388",
-    "expected_name": "Ром Dead Man's Fingers White Rum",
-    "network": "МАГНУМ-Винотека",
-    "checked_at": "2026-10-29"
-  },
-  {
     "record_id": "vr3-800b690521",
     "expected_name": "Текила Espolon Blanco",
     "network": "МАГНУМ-Винотека",
@@ -2720,12 +2714,6 @@
   {
     "record_id": "vr3-811570aa24",
     "expected_name": "Бренди Torres 10 Gran Reserva",
-    "network": "МАГНУМ-Винотека",
-    "checked_at": "2026-10-29"
-  },
-  {
-    "record_id": "vr3-96b5a9b44a",
-    "expected_name": "Ром Dead Man's Fingers Black Rum",
     "network": "МАГНУМ-Винотека",
     "checked_at": "2026-10-29"
   },
@@ -4340,12 +4328,6 @@
   {
     "record_id": "g-dead-mans-fingers-coconut-rum",
     "expected_name": "Dead Man's Fingers Coconut Rum",
-    "network": "Decanter",
-    "checked_at": "2026-12-12"
-  },
-  {
-    "record_id": "g-dead-mans-fingers-coconut-rum",
-    "expected_name": "Dead Man's Fingers Coconut Rum",
     "network": "alco.moscow",
     "checked_at": "2026-12-12"
   },
@@ -4364,19 +4346,7 @@
   {
     "record_id": "g-dead-mans-fingers-spiced-rum",
     "expected_name": "Dead Man's Fingers Spiced Rum",
-    "network": "WineHelp",
-    "checked_at": "2026-12-12"
-  },
-  {
-    "record_id": "g-dead-mans-fingers-spiced-rum",
-    "expected_name": "Dead Man's Fingers Spiced Rum",
     "network": "Градусы",
-    "checked_at": "2026-12-12"
-  },
-  {
-    "record_id": "g-dead-mans-fingers-spiced-rum",
-    "expected_name": "Dead Man's Fingers Spiced Rum",
-    "network": "МАГНУМ-Винотека",
     "checked_at": "2026-12-12"
   },
   {
@@ -4533,12 +4503,6 @@
     "record_id": "g-licor-43-horchata",
     "expected_name": "Licor 43 Horchata",
     "network": "Fortwine",
-    "checked_at": "2026-12-12"
-  },
-  {
-    "record_id": "g-licor-43-horchata",
-    "expected_name": "Licor 43 Horchata",
-    "network": "МАГНУМ-Винотека",
     "checked_at": "2026-12-12"
   },
   {
