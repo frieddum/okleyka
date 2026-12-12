@@ -17920,7 +17920,8 @@
       "evidence_date_precision": "undated",
       "reviewed_at": "2026-12-12",
       "chains": [],
-      "scope_reviewed": true
+      "scope_reviewed": true,
+      "abv": 37.8
     },
     {
       "id": "g-four-pillars-olive-leaf-gin",
@@ -17948,7 +17949,8 @@
       "evidence_date_precision": "undated",
       "reviewed_at": "2026-12-12",
       "chains": [],
-      "scope_reviewed": true
+      "scope_reviewed": true,
+      "abv": 43.8
     },
     {
       "id": "g-four-pillars-fresh-yuzu-gin",
@@ -17975,7 +17977,8 @@
       "evidence_date_precision": "undated",
       "reviewed_at": "2026-12-12",
       "chains": [],
-      "scope_reviewed": true
+      "scope_reviewed": true,
+      "abv": 41.8
     },
     {
       "id": "g-four-pillars-spiced-negroni-gin",
@@ -18003,7 +18006,8 @@
       "evidence_date_precision": "undated",
       "reviewed_at": "2026-12-12",
       "chains": [],
-      "scope_reviewed": true
+      "scope_reviewed": true,
+      "abv": 41.8
     },
     {
       "id": "g-four-pillars-navy-strength-gin",
@@ -18081,7 +18085,8 @@
       "evidence_date_precision": "undated",
       "reviewed_at": "2026-12-12",
       "chains": [],
-      "scope_reviewed": true
+      "scope_reviewed": true,
+      "abv": 40
     },
     {
       "id": "g-berliner-luft-die-originale",
@@ -18153,12 +18158,12 @@
       "id": "g-dead-mans-fingers-spiced-rum",
       "name": "Dead Man's Fingers Spiced Rum",
       "company": "Dead Man's Fingers",
-      "country": null,
+      "country": "Великобритания",
       "category": "Ром",
       "status": "vegan",
       "rationale": "На странице этого рома Dead Man’s Fingers прямо указывает, что он подходит веганам.",
       "scope": [
-        "Подтверждение относится только к рому с указанным названием."
+        "Подтверждена британская версия крепостью 37,5%. На одноимённый напиток российского производства подтверждение не распространяется."
       ],
       "refs": [
         {
@@ -18170,18 +18175,19 @@
       "evidence_date_precision": "undated",
       "reviewed_at": "2026-12-12",
       "chains": [],
-      "scope_reviewed": true
+      "scope_reviewed": true,
+      "abv": 37.5
     },
     {
       "id": "g-dead-mans-fingers-coconut-rum",
       "name": "Dead Man's Fingers Coconut Rum",
       "company": "Dead Man's Fingers",
-      "country": null,
+      "country": "Великобритания",
       "category": "Ром",
       "status": "vegan",
       "rationale": "На странице этого рома Dead Man’s Fingers прямо указывает, что он подходит веганам.",
       "scope": [
-        "Подтверждение относится только к рому с указанным названием."
+        "Подтверждена британская версия крепостью 37,5%. На одноимённый напиток российского производства подтверждение не распространяется."
       ],
       "refs": [
         {
@@ -18193,7 +18199,8 @@
       "evidence_date_precision": "undated",
       "reviewed_at": "2026-12-12",
       "chains": [],
-      "scope_reviewed": true
+      "scope_reviewed": true,
+      "abv": 37.5
     },
     {
       "id": "g-emiliana-novas-gran-reserva-viognier-2022",
