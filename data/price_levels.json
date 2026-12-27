@@ -1,4 +1,10 @@
 {
+  "na-ovi-non-alco": {
+    "level": 1,
+    "scale": "beer",
+    "volume_ml": 430,
+    "observed_at": "2026-12-27"
+  },
   "ln-c438ae7e41": {
     "level": 3,
     "scale": "wine",

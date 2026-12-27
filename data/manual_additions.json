@@ -3,6 +3,39 @@
  "copied_at": "2026-10-25",
  "items": [
   {
+   "id": "na-ovi-non-alco",
+   "name": "OVI 0.0 Non-Alco Lager",
+   "company": "ООО «ОПХ» (Пивоварни Бочкарев)",
+   "category": "Пиво",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "В составе OVI 0.0 указаны вода, ячменный солод, сахар и хмелепродукты. В прежнем ответе о семи заводах Heineken компания исключила животные компоненты в составе и при производстве безалкогольных напитков.",
+   "scope": [
+    "Только безалкогольный лагер OVI. Марка появилась после этого ответа. Отдельного подтверждения по фильтрации OVI нет."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/heineken/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://pivovarnibochkarev.ru/brands/ovi/all"
+    }
+   ],
+   "evidence_date": null,
+   "evidence_date_precision": null,
+   "reviewed_at": "2026-12-27",
+   "volume_ml": 430,
+   "abv": null,
+   "chains": [
+    {
+     "network": "Магнит",
+     "checked_at": "2026-12-27"
+    }
+   ]
+  },
+  {
    "id": "prk-654c624fc5",
    "name": "Вино Luigi Bosca Malbec красное сухое 14,4%, 750мл",
    "company": "Luigi Bosca",
