@@ -250,8 +250,16 @@ def write_search_pages(out):
             encoding="utf-8")
 
     root = Element("urlset", xmlns=NS)
+    # Keep one complete XML sitemap. Text maps allow separate diagnostics of
+    # discovery of directory pages and individual records in Search Console.
+    text_maps = {"sitemap-pages.txt": [], "sitemap-drinks.txt": []}
     for path in pages:
-        SubElement(SubElement(root, "url"), "loc").text = BASE + ("" if path.name == "index.html" else path.name)
+        url = BASE + ("" if path.name == "index.html" else path.name)
+        SubElement(SubElement(root, "url"), "loc").text = url
+        name = "sitemap-drinks.txt" if url in public_by_url else "sitemap-pages.txt"
+        text_maps[name].append(url)
+    for name, addresses in text_maps.items():
+        (out / name).write_bytes("".join(url + "\n" for url in addresses).encode("utf-8"))
     (out / "sitemap.xml").write_bytes(tostring(root, encoding="utf-8", xml_declaration=True))
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n", encoding="utf-8")
     (out / "llms.txt").write_text(

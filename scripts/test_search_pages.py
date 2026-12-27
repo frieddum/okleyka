@@ -17,6 +17,16 @@ sitemap = ET.parse(OUT / "sitemap.xml")
 urls = [el.text for el in sitemap.findall(".//{*}loc")]
 assert len(urls) == len(set(urls))
 assert BASE in urls and BASE + "index.html" not in urls
+assert sitemap.getroot().tag == "{http://www.sitemaps.org/schemas/sitemap/0.9}urlset"
+assert len(urls) <= 50000 and (OUT / "sitemap.xml").stat().st_size <= 50 * 1024 * 1024
+drink_urls = {item["url"] for item in export["records"]}
+for name, expected in (("sitemap-drinks.txt", drink_urls), ("sitemap-pages.txt", set(urls) - drink_urls)):
+    raw = (OUT / name).read_bytes()
+    lines = raw.decode("utf-8").splitlines()
+    assert 0 < len(lines) == len(set(lines)) <= 50000 and set(lines) == expected
+    assert raw.endswith(b"\n") and len(raw) <= 50 * 1024 * 1024
+    assert all(url.startswith(BASE) and url.isascii() and not re.search(r"[\s?#]", url) for url in lines)
+assert (OUT / "favicon.ico").read_bytes()[:4] == b"\x00\x00\x01\x00"
 for previous, current in data['aliases'].items():
     if current not in records:
         continue
