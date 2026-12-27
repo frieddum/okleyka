@@ -28,7 +28,9 @@ confirmed_without_retail.update(
 )
 for r in data["records"]:
     if not r[2]:
-        assert r[13] is None and r[0] not in data["price_levels"]
+        assert r[13] is None
+        if r[0] in data["price_levels"]:
+            assert r[0] in data["nonalcoholic"] and data["price_levels"][r[0]].get("market_estimate") is True
         assert r[1] == "v" or (r[1] == "n" and r[0] in withdrawn | confirmed_without_retail)
 inputs = read("data/global_vegan.json")["items"]
 for x in inputs:

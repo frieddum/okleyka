@@ -17,6 +17,11 @@ base = dict(name="Test wine 750ml", ids=["test"], expected_card_name="Test wine"
 obs = [base, dict(base, price=9999, ml=1500), dict(base, price=99, ml=187),
        dict(base, price=1800, network="B")]
 tiers, audit = fill_missing(rows, ["Вино"], baseline, obs, calibration)
+# An NA price must never inherit the alcoholic calibration.
+na_rows = {'test': row}
+na_calibration = dict(calibration, na_wine={'boundaries': [500, 800, 1000, 1100]})
+na_bands, _ = fill_missing(na_rows, ['Вино'], {}, [base], na_calibration, nonalcoholic={'test'})
+assert na_bands['test']['scale'] == 'na_wine' and na_bands['test']['level'] == 5
 assert tiers["existing"] == baseline["existing"]
 assert tiers["test"] == dict(level=3, scale="wine", volume_ml=750, observed_at="2026-10-26")
 assert audit["test"]["selected_price"] == 1500

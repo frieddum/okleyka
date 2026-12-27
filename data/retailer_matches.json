@@ -4588,5 +4588,71 @@
     "expected_name": "Абрау Лайт Зеро — белое полусладкое",
     "network": "Самокат",
     "checked_at": "2026-12-27"
+  },
+  {
+    "record_id": "na-light-live-gluhpunsch-white",
+    "expected_name": "LIGHT live Glühpunsch White — белый безалкогольный пунш 0,0%",
+    "network": "Daily Wines",
+    "checked_at": "2026-12-28"
+  },
+  {
+    "record_id": "na-light-live-gluhpunsch-rose",
+    "expected_name": "LIGHT live Glühpunsch Rosé — розовый безалкогольный пунш 0,0%",
+    "network": "Daily Wines",
+    "checked_at": "2026-12-28"
+  },
+  {
+    "record_id": "na-light-live-gluhpunsch-red",
+    "expected_name": "LIGHT live Glühpunsch Red — красный безалкогольный пунш 0,0%",
+    "network": "Daily Wines",
+    "checked_at": "2026-12-28"
+  },
+  {
+    "record_id": "na-estrella-damm-00",
+    "expected_name": "Estrella Damm 0.0",
+    "network": "Бирдекель",
+    "checked_at": "2026-12-28"
+  },
+  {
+    "record_id": "0b9fc1eb17",
+    "expected_name": "Вино Carl Jung Cabernet Sauvignon красное безалкогольное 750мл",
+    "network": "WineCantina",
+    "checked_at": "2026-12-28"
+  },
+  {
+    "record_id": "alk-na-93760",
+    "expected_name": "Franc Lizêr Spumante Rosé 0.0",
+    "network": "Winner",
+    "checked_at": "2026-12-28"
+  },
+  {
+    "record_id": "santo-stefano-raspberry-coconut",
+    "expected_name": "Santo Stefano — эмульсионный ликёр «Малина-кокос» 18,5%",
+    "network": "Перекрёсток",
+    "checked_at": "2026-12-27"
+  },
+  {
+    "record_id": "santo-stefano-raspberry-coconut",
+    "expected_name": "Santo Stefano — эмульсионный ликёр «Малина-кокос» 18,5%",
+    "network": "Мастер вин",
+    "checked_at": "2026-12-28"
+  },
+  {
+    "record_id": "santo-stefano-chocolate-hazelnut",
+    "expected_name": "Santo Stefano — эмульсионный ликёр «Шоколад-фундук» 18,5%",
+    "network": "Перекрёсток",
+    "checked_at": "2026-12-27"
+  },
+  {
+    "record_id": "santo-stefano-chocolate-hazelnut",
+    "expected_name": "Santo Stefano — эмульсионный ликёр «Шоколад-фундук» 18,5%",
+    "network": "Мастер вин",
+    "checked_at": "2026-12-28"
+  },
+  {
+    "record_id": "santo-stefano-aperini-135",
+    "expected_name": "Santo Stefano Aperini — плодовый напиток 13,5%",
+    "network": "Виноград",
+    "checked_at": "2026-12-28"
   }
 ]

@@ -781,6 +781,20 @@ def main():
                 prices[new] = prices[old]
             del prices[old]
     by_id = {r[0]: r for r in verified}
+    nonalcoholic = {}
+    for rid, attrs in reviewed_na.items():
+        final_id = aliases.get(rid, rid)
+        if final_id not in by_id or not isinstance(attrs, dict) or set(attrs) - {"abv_max"}:
+            fail(f"nonalcoholic: unknown card or fields {rid}")
+        if cats.items[by_id[final_id][8]] not in {"Пиво", "Вино", "Игристое вино", "Сидр", "Джин", "Ром", "Виски", "Аперитив", "Водка", "Текила", "Ликёр", "Коктейль", "Медовуха"}:
+            fail(f"nonalcoholic: not an alcohol alternative {rid}")
+        if by_id[final_id][11] is not None and by_id[final_id][11] > 0.5:
+            fail(f"nonalcoholic: alcoholic strength on card {rid}")
+        if attrs.get("abv_max") is not None and (type(attrs["abv_max"]) not in (int, float) or not 0 <= attrs["abv_max"] <= 0.5):
+            fail(f"nonalcoholic: invalid maximum strength {rid}")
+        if final_id in nonalcoholic and nonalcoholic[final_id] != attrs:
+            fail(f"nonalcoholic: conflicting merged attributes {rid}")
+        nonalcoholic[final_id] = attrs
     from price_levels import ordinary_volume, category
     for rid, band in prices.items():
         required = {"level", "scale", "volume_ml", "observed_at"}
@@ -788,7 +802,7 @@ def main():
             fail(f"price_levels: неизвестная карточка или лишние поля {rid}")
         if type(band["level"]) is not int or not 1 <= band["level"] <= 5:
             fail(f"price_levels: неверный уровень {rid}")
-        expected = category(cats.items[by_id[rid][8]], bool(by_id[rid][18]))
+        expected = category(cats.items[by_id[rid][8]], bool(by_id[rid][18]), rid in nonalcoholic)
         estimated = band.get('estimated_for_ml')
         gift = band.get('gift_set', False)
         if 'market_estimate' in band and band['market_estimate'] is not True:
@@ -805,29 +819,38 @@ def main():
             fail(f"price_levels: неверная шкала или объём {rid}")
         from datetime import date
         if band["observed_at"] is not None: date.fromisoformat(band["observed_at"])
-    nonalcoholic = {}
-    for rid, attrs in json.loads((ROOT / "data/nonalcoholic.json").read_text(encoding="utf-8")).items():
-        final_id = aliases.get(rid, rid)
-        if final_id not in by_id or not isinstance(attrs, dict) or set(attrs) - {"abv_max"}:
-            fail(f"nonalcoholic: unknown card or fields {rid}")
-        if cats.items[by_id[final_id][8]] not in {"Пиво", "Вино", "Игристое вино", "Сидр", "Джин", "Ром", "Виски", "Аперитив", "Водка", "Текила", "Ликёр", "Коктейль", "Медовуха"}:
-            fail(f"nonalcoholic: not an alcohol alternative {rid}")
-        if by_id[final_id][11] is not None and by_id[final_id][11] > 0.5:
-            fail(f"nonalcoholic: alcoholic strength on card {rid}")
-        if attrs.get("abv_max") is not None and (type(attrs["abv_max"]) not in (int, float) or not 0 <= attrs["abv_max"] <= 0.5):
-            fail(f"nonalcoholic: invalid maximum strength {rid}")
-        if final_id in nonalcoholic and nonalcoholic[final_id] != attrs:
-            fail(f"nonalcoholic: conflicting merged attributes {rid}")
-        nonalcoholic[final_id] = attrs
     retailer_scope = json.loads((ROOT / "data/retailer_scope.json").read_text(encoding="utf-8"))
     delivery_only = retailer_scope["nonalcoholic_only"]
     for rec in verified:
         if any(nets.items[n] in delivery_only for n in rec[2]) and rec[0] not in nonalcoholic:
             fail(f"Магазин только с доставкой допустим лишь для б/а позиции: {rec[0]}")
+    # Public post screenshots supplement reviewed sources on individual cards only.
+    # Attach after merges. The same assessment may be shared by unrelated variants.
+    post_sources = json.loads((ROOT / "data/card_posts.json").read_text(encoding="utf-8"))
+    active_ids = {row[0] for row in active_records}
+    for post in post_sources:
+        match = re.fullmatch(r"https://t[.]me/([a-zA-Z0-9_]+)/([1-9][0-9]*)", post["url"])
+        if not match or not post["channel"].strip() or not post["cards"]:
+            fail("card_posts: invalid public post")
+        image = f"images/{match[1]}-{match[2]}.webp"
+        if not (OUT / image).is_file():
+            fail(f"card_posts: missing screenshot {image}")
+        ref = dict(type="Telegram", url=post["url"], channel=post["channel"], screenshot=image,
+                   published_at=date.fromisoformat(post["published_at"]).isoformat())
+        for rid in post["cards"]:
+            if rid not in active_ids:
+                fail(f"card_posts: unknown active product {rid}")
+            row = by_id[rid]
+            base = assessments[row[15]]
+            if not any(x["type"] == "manufacturer" for x in base["refs"]) or ref in base["refs"]:
+                fail(f"card_posts: missing producer source or duplicate post on {rid}")
+            row[15] = len(assessments)
+            assessments.append(dict(base, refs=[*base["refs"], ref]))
     dump("verified.json", {"records": active_records, "assessments": assessments, "aliases": aliases,
                            "nonalcoholic_only_networks": delivery_only,
-                           "nonalcoholic": {rid: a for rid, a in nonalcoholic.items() if rid in {r[0] for r in active_records}},
-                           "price_levels": {rid: band for rid, band in prices.items() if rid not in archived and by_id[rid][2]}})
+                           "nonalcoholic": {rid: a for rid, a in nonalcoholic.items() if rid in active_ids},
+                           "price_levels": {rid: band for rid, band in prices.items() if rid not in archived
+                                            and (by_id[rid][2] or (rid in nonalcoholic and band.get("market_estimate")))}})
     dump("archive.json", {"records": archived_records, "assessments": assessments, "price_levels": {}, "archived": archived,
                           "nonalcoholic_only_networks": delivery_only,
                           "nonalcoholic": {rid: a for rid, a in nonalcoholic.items() if rid in {r[0] for r in archived_records}}})

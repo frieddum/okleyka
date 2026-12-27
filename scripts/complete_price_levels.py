@@ -15,7 +15,7 @@ import statistics
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from price_levels import category, ordinary_volume, reference_volume, relative_level
+from price_levels import NA_REFERENCE, category, ordinary_volume, reference_volume, relative_level
 
 
 def reviewed_observations(path, rows, holds=()):
@@ -75,7 +75,7 @@ def select_observations(observations, scale):
     return size, price, max(o.get("checked", "") for o in selected), selected
 
 
-def fill_missing(rows, categories, baseline, observations, calibration, holds=()):
+def fill_missing(rows, categories, baseline, observations, calibration, holds=(), nonalcoholic=()):
     groups = defaultdict(list)
     for o in observations:
         for rid in o["ids"]:
@@ -85,11 +85,11 @@ def fill_missing(rows, categories, baseline, observations, calibration, holds=()
     audit = {}
     for rid, group in groups.items():
         row = rows[rid]
-        scale = category(categories[row[8]], bool(row[18]))
+        scale = category(categories[row[8]], bool(row[18]), rid in nonalcoholic)
         selected = select_observations(group, scale)
         if selected is None:
             continue
-        bounds = calibration[scale]["boundaries"]
+        bounds = calibration[scale]["boundaries"] if scale in calibration else NA_REFERENCE[scale]
         if len(bounds) != 4 or not all(math.isfinite(b) for b in bounds) or not all(a < b for a, b in zip(bounds, bounds[1:])):
             raise ValueError(f"Invalid category calibration: {scale}")
         size, price, checked, used = selected
@@ -109,15 +109,18 @@ def main():
     read = lambda p: json.loads(p.read_text(encoding="utf8"))
     data = read(args.site_dir / "data/verified.json")
     rows = {r[0]: r for r in data["records"]}
+    nonalcoholic = set(data.get("nonalcoholic", {}))
     archive = args.site_dir / "data/archive.json"
     if archive.exists():
-        rows.update({r[0]: r for r in read(archive)["records"]})
+        archived = read(archive)
+        rows.update({r[0]: r for r in archived["records"]})
+        nonalcoholic.update(archived.get("nonalcoholic", {}))
     categories = read(args.site_dir / "data/meta.json")["dicts"]["categories"]
     holds = read(args.work / "manual_price_holds.json")
     observations = reviewed_observations(args.work / "reviewed_price_observations.json", rows, holds)
     baseline = read(root / "data/price_levels.json")
     calibration = read(args.work / "price_coverage_report.json")["calibration"]
-    tiers, audit = fill_missing(rows, categories, baseline, observations, calibration, holds)
+    tiers, audit = fill_missing(rows, categories, baseline, observations, calibration, holds, nonalcoholic)
     args.out.write_text(json.dumps(tiers, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     report = dict(added=len(audit), priced_active=sum(r[0] in tiers for r in data["records"]),
                   total_active=len(data["records"]), added_ids=list(audit),

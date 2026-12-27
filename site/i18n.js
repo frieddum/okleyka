@@ -35,6 +35,9 @@
     "Дата проверки записи":"Record review date",
     "Дата проверки каталога магазина":"Retail catalogue check date",
     "Источники":"Sources",
+    "Пост в Telegram":"Telegram post",
+    "Открыть скриншот":"Open screenshot",
+    "нишевое веганство":"Nishevoe veganstvo",
     "Замечен в продаже":"Observed in retail",
     "Открыть в справочнике с фильтрами":"Open in the searchable catalogue",
     "Объём, мл":"Volume, ml",
@@ -153,6 +156,10 @@
   function translate(s) {
     if (lang !== 'en') return s;
     const key = s.trim();
+    if (/^(?:Ориентировочный )?Ценовой уровень [1-5] из 5/.test(key) || /^≈? *\$+ · /.test(key)) {
+      return s.replace('Ориентировочный ', 'Estimated ').replace(/Ценовой уровень (\d) из 5/, 'Price level $1 of 5')
+        .replace(' · набор', ' · gift set').replace(/ мл$/, ' ml');
+    }
     if (Object.hasOwn(words, key)) return s.replace(key, () => words[key]);
     if (Object.hasOwn(content, key)) return s.replace(key, () => content[key]);
     return s.replace(/Точного совпадения нет, показаны похожие написания:/g, 'No exact match; showing similar spellings:').replace(/Похожее написание не означает, что это тот же напиток./g, 'Similar spelling does not establish that this is the same drink.').replace(/Решение пересмотрено, раньше было «(.+)»./g, (_, v) => 'Decision revised; previously “' + english(v) + '”.').replace(/Ещё ([\d\s ]+) совпадени[еяй] с другими статусами/g, '$1 more matches with other statuses').replace(/невеганское:/g, 'not vegan:').replace(/веганское:/g, 'vegan:').replace(/(январь|февраль|март|апрель|май|июнь|июль|август|сентябрь|октябрь|ноябрь|декабрь) (\d{4})/g, (_, m, y) => ({январь:'January',февраль:'February',март:'March',апрель:'April',май:'May',июнь:'June',июль:'July',август:'August',сентябрь:'September',октябрь:'October',ноябрь:'November',декабрь:'December'}[m]) + ' ' + y).replace(/^(\s*)Показать все \((\d+)\)(\s*)$/, '$1Show all ($2)$3')

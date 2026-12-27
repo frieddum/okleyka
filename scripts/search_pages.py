@@ -33,6 +33,37 @@ def section(label, values):
     return f"<section><h2>{escape(label)}</h2>" + "".join(f"<p>{escape(str(v))}</p>" for v in values) + "</section>"
 
 
+def price_badge(band, bottle_ml):
+    """Match the symbols and package qualifiers in site/price-format.js without JS."""
+    if not band:
+        return ""
+    ml = band["volume_ml"]
+    estimate = band.get("estimated_for_ml")
+    approximate = band.get("market_estimate") and not estimate
+    label = ("Ориентировочный " if approximate else "") + f'Ценовой уровень {band["level"]} из 5'
+    symbols = ("≈ " if approximate else "") + "$" * band["level"]
+    size = ""
+    if estimate:
+        size = f" · ≈ {estimate:g} мл"
+    elif band.get("gift_set"):
+        size = " · набор"
+    elif (bottle_ml is not None and bottle_ml != ml) or ml < 330 or (band["scale"] in ("wine", "na_wine") and ml == 375):
+        size = f" · {ml:g} мл"
+    return f' <span class="price-band" aria-label="{label}{size}">{symbols}{size}</span>'
+
+
+def post_figure(ref):
+    image = escape(ref["screenshot"], quote=True)
+    day = ref["published_at"]
+    return (
+        f'<figure class="post-proof"><a href="{image}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">'
+        f'<img src="{image}" alt="" loading="lazy"></a><figcaption>'
+        f'<a href="{escape(ref["url"], quote=True)}" target="_blank" rel="noopener nofollow">{escape(ref["channel"])}</a>'
+        f'<span><span>Пост в Telegram</span> · <time datetime="{day}">{".".join(day.split("-")[::-1])}</time></span>'
+        f'<a href="{image}" target="_blank" rel="noopener">Открыть скриншот</a></figcaption></figure>'
+    )
+
+
 def write_search_pages(out):
     """Returns the exact extra URL allowlist required by generated artifacts."""
     data = json.loads((out / "data/verified.json").read_text(encoding="utf-8"))
@@ -103,14 +134,16 @@ def write_search_pages(out):
         catalog = 'nonalcoholic-catalog.html' if is_na else 'catalog.html'
         label = 'Безалкогольные аналоги' if is_na else 'Все напитки'
         body = f'<p><a data-lang-link href="{catalog}">{label}</a></p><h1>{escape(heading)}</h1>'
-        body += f'<p><span class="pill st st-{r[1]}">{status}</span></p>'
+        badge = price_badge(data["price_levels"].get(r[0]), r[9])
+        body += f'<p><span class="pill st st-{r[1]}">{status}</span>{badge}</p>'
         body += section("Почему", a.get("rationale"))
         body += '<dl class="kv">' + "".join(f"<dt>{escape(k)}</dt><dd>{escape(str(v))}</dd>" for k, v in facts.items() if v is not None) + "</dl>"
         for label, key in [("Область действия", "scope"), ("Идентичность напитка", "identity"), ("Упаковка", "packaging"), ("Ограничения", "caveats")]:
             body += section(label, a.get(key))
         body += section("Дата подтверждения источника", a.get("evidence_date"))
         body += section("Дата проверки записи", a.get("reviewed_at"))
-        body += "<h2>Источники</h2><ul>" + "".join(f'<li><a href="{escape(ref["url"], quote=True)}">{escape(SOURCE_LABELS.get(ref["type"], ref["type"]))} — {escape(ref["url"])}</a></li>' for ref in refs) + "</ul>"
+        body += "<h2>Источники</h2><ul>" + "".join(f'<li><a href="{escape(ref["url"], quote=True)}">{escape(SOURCE_LABELS.get(ref["type"], ref["type"]))} — {escape(ref["url"])}</a></li>' for ref in refs if ref["type"] != "Telegram") + "</ul>"
+        body += "".join(post_figure(ref) for ref in a["refs"] if ref["type"] == "Telegram")
         if not refs:
             body += '<p>Публичная ссылка на исходный ответ отсутствует.</p>'
         if r[2]:

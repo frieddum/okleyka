@@ -25891,7 +25891,7 @@
    ],
    "evidence_date": null,
    "evidence_date_precision": "undated",
-   "reviewed_at": "2026-12-27",
+   "reviewed_at": "2026-12-28",
    "volume_ml": 330,
    "abv": null,
    "chains": [
@@ -26194,6 +26194,78 @@
    "evidence_date_precision": "month",
    "reviewed_at": "2026-12-27",
    "volume_ml": null,
+   "abv": 0,
+   "chains": []
+  },
+  {
+   "id": "na-light-live-gluhpunsch-white",
+   "name": "LIGHT live Glühpunsch White — белый безалкогольный пунш 0,0%",
+   "company": "Schloss Wachenheim AG",
+   "category": "Коктейль",
+   "country": "Германия",
+   "status": "vegan",
+   "rationale": "Производитель отмечает этот пунш как веганский. В составе 51% деалкоголизированного вина, вода, сахар, натуральный ароматизатор, лимонная кислота и E242. В белый пунш также добавляют углекислый газ.",
+   "scope": [
+    "LIGHT live Glühpunsch White 0,0%, бутылка 750 мл."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.light-live-alkoholfrei.de/light-live-produkte/de/alkoholfreie-stille/white-1"
+    }
+   ],
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-28",
+   "volume_ml": 750,
+   "abv": 0,
+   "chains": []
+  },
+  {
+   "id": "na-light-live-gluhpunsch-rose",
+   "name": "LIGHT live Glühpunsch Rosé — розовый безалкогольный пунш 0,0%",
+   "company": "Schloss Wachenheim AG",
+   "category": "Коктейль",
+   "country": "Германия",
+   "status": "vegan",
+   "rationale": "Производитель отмечает этот пунш как веганский. В составе 51% деалкоголизированного вина, вода, сахар, натуральный ароматизатор, лимонная кислота и E242.",
+   "scope": [
+    "LIGHT live Glühpunsch Rosé 0,0%, бутылка 750 мл."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.light-live-alkoholfrei.de/light-live-produkte/de/alkoholfreie-stille/gluehpunsch-rose"
+    }
+   ],
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-28",
+   "volume_ml": 750,
+   "abv": 0,
+   "chains": []
+  },
+  {
+   "id": "na-light-live-gluhpunsch-red",
+   "name": "LIGHT live Glühpunsch Red — красный безалкогольный пунш 0,0%",
+   "company": "Schloss Wachenheim AG",
+   "category": "Коктейль",
+   "country": "Германия",
+   "status": "vegan",
+   "rationale": "Производитель отмечает этот пунш как веганский. В составе 51% деалкоголизированного вина, вода, сахар, натуральный ароматизатор, лимонная кислота и E242.",
+   "scope": [
+    "LIGHT live Glühpunsch Red 0,0%, бутылка 750 мл."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.light-live-alkoholfrei.de/light-live-produkte/de/alkoholfreie-stille/white-1-1"
+    }
+   ],
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-28",
+   "volume_ml": 750,
    "abv": 0,
    "chains": []
   }

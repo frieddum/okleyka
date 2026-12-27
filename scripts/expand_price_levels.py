@@ -24,7 +24,11 @@ def main():
     meta=json.loads((site/'data/meta.json').read_text(encoding='utf8'))
     rows={r[0]:r for r in verified['records']}
     archive=site/'data/archive.json'
-    if archive.exists():rows.update({r[0]:r for r in json.loads(archive.read_text(encoding='utf8'))['records']})
+    nonalcoholic=set(verified.get('nonalcoholic', {}))
+    if archive.exists():
+        archived=json.loads(archive.read_text(encoding='utf8'))
+        rows.update({r[0]:r for r in archived['records']})
+        nonalcoholic.update(archived.get('nonalcoholic', {}))
     aliases=json.loads((work/'price_card_aliases.json').read_text(encoding='utf8'))
     hold_path=work/'manual_price_holds.json'
     holds=json.loads(hold_path.read_text(encoding='utf8')) if hold_path.exists() else {}
@@ -48,12 +52,15 @@ def main():
             samples.append(o)
     def accept(o, ids=None):
         if not o.get('price') or not o.get('ml') or o['price']<=0:return
-        benchmark(o)
+        targets = ids or index.get(key(o['name']),set())
+        # Only reviewed NA identities inform the separate alcohol-free scales.
+        if not nonalcoholic.intersection(targets) and not re.search(r'безалкогол|alcohol[ -]free|non[ -]alcoholic|\b0[.,]0\s*%', o['name'], re.I):
+            benchmark(o)
         if re.search(r'набор|бокал|gift\s*set',o['name'],re.I):return
-        for rid in ids or index.get(key(o['name']),set()):
+        for rid in targets:
             if rid not in rows or rid in holds:continue
-            row=rows[rid];scale=category(meta['dicts']['categories'][row[8]],bool(row[18]))
-            if not ordinary_volume(o['ml'],scale):continue
+            row=rows[rid];scale=category(meta['dicts']['categories'][row[8]],bool(row[18]),rid in nonalcoholic)
+            if not ordinary_volume(o['ml'],scale,row[3]):continue
             identity=(o['network'],o['ml'])
             prior=offers[rid].get(identity)
             if prior and o.get('source_kind')=='product_page_reference' and prior.get('source_kind')!='product_page_reference':continue

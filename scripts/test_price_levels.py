@@ -22,6 +22,20 @@ assert list(pasted_prices('Вино Тест, 750мл\nЦена1 199 ₽\nСта
 print('Price boundaries, ordinary sizes, vintage identity and current-price extraction: passed')
 
 from price_levels import category, category_limits, relative_level
+from price_levels import NA_REFERENCE
+assert category('Вино', True, True) == 'na_sparkling'
+assert category('Вино', False, True) == 'na_wine'
+assert category('Пиво', nonalcoholic=True) == 'na_beer'
+assert category('Медовуха', nonalcoholic=True) == 'na_cider'
+assert category('Ром', nonalcoholic=True) == category('Аперитив', nonalcoholic=True) == 'na_spirits'
+assert ordinary_volume(330, 'na_cocktail') and ordinary_volume(750, 'na_cocktail')
+assert ordinary_volume(330, 'na_sparkling', 'Drinksome Dry Sparkling Wine')
+assert not ordinary_volume(1000, 'na_beer')
+for name, limits in NA_REFERENCE.items():
+    assert category_limits([], name) == limits
+    for i, boundary in enumerate(limits, 1):
+        assert relative_level(boundary, limits) == i
+        assert relative_level(boundary + .01, limits) == i + 1
 assert category('Вино', True) == 'sparkling'
 assert category('Вино', False) == 'wine'
 assert category('Водка') == 'vodka'

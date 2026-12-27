@@ -145,6 +145,8 @@
     const add = (map, key, val) => { let a = map.get(key); if (!a) map.set(key, a = []); a.push(val); };
     recs.forEach((r, i) => {
       const fields = [r.name, r.brand, r.producer, [r.country, r.cat].filter(Boolean).join(' ')].map(s => s ? s + ' ' + window.I18N.en(s) : s);
+      // Russian stores also list these alcohol-free punches as mulled wine.
+      if (/glühpunsch/i.test(r.name)) fields[0] += ' глинтвейн глюпунш';
       fields.forEach((f, fi) => {
         const seen = new Set();
         for (const t of tokenize(f)) {
@@ -227,7 +229,9 @@
     const networks = arr[2].map(i => d.networks[i]).filter(n => NONALCOHOLIC_PAGE || !NONALCOHOLIC_ONLY_NETWORKS.includes(n));
     const attributes = window.splitDrinkName.attributes(arr[3]);
     const volMl = arr[9] ?? attributes.volumeMl;
-    const price = networks.length ? window.formatPriceBand(PRICE_LEVELS[arr[0]], window.I18N.lang, volMl) : null;
+    const band = PRICE_LEVELS[arr[0]];
+    const showEstimate = Object.hasOwn(NONALCOHOLIC, arr[0]) && band?.market_estimate;
+    const price = networks.length || showEstimate ? window.formatPriceBand(band, window.I18N.lang, volMl) : null;
     return {
       price,
       nonalcoholic: Object.hasOwn(NONALCOHOLIC, arr[0]),
@@ -719,8 +723,19 @@
       const was = { vegan: 'Веганское', nonvegan: 'Невеганское', unclear: 'Неясно', conflict: 'Противоречие' }[a.revised_from];
       const revised = was ? `<p class="note">Решение пересмотрено, раньше было «${was}».</p>` : '';
       if (a.rationale) html += `<section class="section"><h2>Почему</h2><p class="rationale">${esc(a.rationale)}</p>${revised}</section>`;
-      const src = [];
+      const src = [], posts = [];
       for (const ref of a.refs) {
+        if (ref.type === 'Telegram') {
+          const image = esc(ref.screenshot);
+          posts.push(`<figure class="post-proof">
+            <a href="${image}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${image}" alt="" loading="lazy"></a>
+            <figcaption>
+              <a href="${esc(ref.url)}" target="_blank" rel="noopener nofollow">${esc(ref.channel)}</a>
+              <span><span>Пост в Telegram</span> · <time datetime="${esc(ref.published_at)}">${esc(dateLabel(ref.published_at))}</time></span>
+              <a href="${image}" target="_blank" rel="noopener">Открыть скриншот</a>
+            </figcaption></figure>`);
+          continue;
+        }
         if (ref.type === 'producer_reply') {
           src.push(`<a href="${esc(ref.url)}?lang=${lang}">Ответ производителя</a>`);
         } else {
@@ -735,7 +750,7 @@
         .filter(([, value]) => value)
         .map(([label, value]) => `<span>${tr(label)} · <time datetime="${esc(value)}">${esc(dateLabel(value))}</time></span>`);
       html += `<div class="source">${src.length ? `<div><span>Источник:</span> ${src.join(', ')}</div>` : '<div>Публичная ссылка на исходный ответ отсутствует.</div>'}
-        <div class="evidence-dates">${dates.join('')}</div></div>`;
+        <div class="evidence-dates">${dates.join('')}</div>${posts.join('')}</div>`;
       if (a.scope.length) html += `<section class="section"><h2>Область действия</h2><ul>${a.scope.map(s => `<li>${esc(s)}</li>`).join('')}</ul></section>`;
       if (a.packaging && !/^Упаковка отдельно не проверена\.?$/.test(a.packaging)) html += `<section class="section"><h2>Упаковка</h2><p>${esc(a.packaging)}</p></section>`;
     }

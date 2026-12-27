@@ -15,13 +15,13 @@ for rid, attrs in na.items():
     assert rows[rid][11] is None or rows[rid][11] <= 0.5, rid
     assert attrs.get('abv_max', 0) <= 0.5, rid
 
-# Restore two priced Carl Jung products, retaining the unpriced Cabernet globally.
+# Cabernet is independently priced at WineCantina, not restored at Pyaterochka.
 for rid in ['eb88569786', 'edba5ca165']:
     assert rid in na and 'Пятёрочка' in nets(rid)
     assert rid in data['price_levels']
 cab = '0b9fc1eb17'
 assert cab in na and rows[cab][1] == 'v'
-assert not rows[cab][2] and cab not in data['price_levels']
+assert nets(cab) == {'WineCantina'} and data['price_levels'][cab]['scale'] == 'na_wine'
 for rid in ['eb88569786', 'edba5ca165', cab]:
     assert meta['dicts']['countries'][rows[rid][6]] == 'Германия'
     assert meta['dicts']['producers'][rows[rid][5]] == 'Carl Jung GmbH'
@@ -81,6 +81,27 @@ assert rows['na-baltika-brew-antilager-kolsch'][11] == 0
 assert 'na-krone-lager' not in samokat
 assert {'na-pabst-blue-ribbon-best-select','na-khoffner-v-ritme-lager'} <= samokat
 assert 'na-estrella-damm-00' in na and 'na-estrella-damm-00' not in samokat
+assert 'Бирдекель' in nets('na-estrella-damm-00')
+assert 'Winner' in nets('alk-na-93760')
+for rid, band in data['price_levels'].items():
+    assert band['scale'].startswith('na_') == (rid in na), rid
+for suffix in ['71996', '72007', '72016', '72028']:
+    rid = 'bv-product-' + suffix
+    assert not nets(rid) and data['price_levels'][rid]['market_estimate']
+posts = {rid: ref for rid, row in rows.items() for ref in data['assessments'][row[15]]['refs'] if ref['type']=='Telegram'}
+punches = {'na-light-live-gluhpunsch-' + kind for kind in ('red', 'white', 'rose')}
+assert set(posts) == punches | {'na-baltika-0-slivochnoe'}
+for rid, post in posts.items():
+    expected = 'nishevoeveganstvo/264' if rid in punches else 'womensveganfood/707'
+    assert post['url'] == 'https://t.me/' + expected
+    assert post['screenshot'] == 'images/' + expected.replace('/', '-') + '.webp'
+    assert (root / '_site' / post['screenshot']).is_file()
+    page = (root / '_site' / ('drink-' + rid + '.html')).read_text(encoding='utf-8')
+    assert f'src="{post["screenshot"]}"' in page and f'href="{post["url"]}"' in page
+    assert rid in na and rows[rid][1] == 'v'
+    if rid in punches:
+        assert rows[rid][11] == 0 and rows[rid][9] == 750
+        assert 'Daily Wines' in nets(rid) and data['price_levels'][rid]['scale'] == 'na_cocktail'
 for rid in ['santo-stefano-raspberry-coconut', 'santo-stefano-chocolate-hazelnut']:
     assert rows[rid][1] == 'n' and rows[rid][11] == 18.5 and rid not in na
 for rid, size in [('na-drinksome-dry', 330), ('na-drinksome-semi', 750),
