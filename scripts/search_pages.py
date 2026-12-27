@@ -1,6 +1,7 @@
 """Search-readable pages generated exclusively from the public, filtered export."""
 import json
 import re
+from collections import Counter
 from html import escape, unescape
 from urllib.parse import urljoin
 from xml.etree.ElementTree import Element, SubElement, tostring
@@ -40,6 +41,9 @@ def write_search_pages(out):
     records = sorted(data["records"], key=lambda r: (r[3].casefold(), r[0]))
     template = (out / "method.html").read_text(encoding="utf-8")
     template = template.replace('href="method.html" aria-current="page"', 'href="method.html"')
+    # Distinguish same-name versions without changing the product names in the public data.
+    name_counts = Counter(r[3].casefold() for r in records)
+    labels = {}
     public = []
     # Some older direct replies have no refs in the compact export. Recover only
     # from the published producer pages that explicitly link this exact card ID.
@@ -88,11 +92,17 @@ def write_search_pages(out):
             facts["Безалкогольный аналог"] = "Да"
             if maximum is not None:
                 facts["Крепость, %"] = f"до {maximum:g}".replace(".", ",")
-        desc = f'{r[3]} — {status.lower()}. {a.get("rationale") or "Основание и область действия решения — в карточке."}'
+        heading = r[3]
+        if (name_counts[heading.casefold()] > 1 and maximum is None
+                and isinstance(r[11], (int, float)) and '%' not in heading):
+            strength = f"{r[11]:g}".replace(".", ",")
+            heading += f" {strength}%"
+        labels[r[0]] = heading
+        desc = f'{heading} — {status.lower()}. {a.get("rationale") or "Основание и область действия решения — в карточке."}'
         is_na = r[0] in data.get("nonalcoholic", {})
         catalog = 'nonalcoholic-catalog.html' if is_na else 'catalog.html'
         label = 'Безалкогольные аналоги' if is_na else 'Все напитки'
-        body = f'<p><a data-lang-link href="{catalog}">{label}</a></p><h1>{escape(r[3])}</h1>'
+        body = f'<p><a data-lang-link href="{catalog}">{label}</a></p><h1>{escape(heading)}</h1>'
         body += f'<p><span class="pill st st-{r[1]}">{status}</span></p>'
         body += section("Почему", a.get("rationale"))
         body += '<dl class="kv">' + "".join(f"<dt>{escape(k)}</dt><dd>{escape(str(v))}</dd>" for k, v in facts.items() if v is not None) + "</dl>"
@@ -109,7 +119,7 @@ def write_search_pages(out):
         body += '<p><a data-lang-link href="method.html">Как устроен справочник</a></p>'
         directory = 'nonalcoholic.html' if is_na else './'
         body += f'<p><a data-lang-link href="{directory}?id={escape(r[0])}">Открыть в справочнике с фильтрами</a></p>'
-        save(name, f"{r[3]} — {status.lower()} | Оклейка", desc, body)
+        save(name, f"{heading} — {status.lower()} | Оклейка", desc, body)
         public.append({
             "id": r[0], "url": url, "name": r[3], "status": a["status"],
             "brand": facts["Бренд"], "producer": facts["Производитель"],
@@ -133,7 +143,7 @@ def write_search_pages(out):
             return f"{prefix}.html" if i == 1 else f"{prefix}-{i}.html"
         for i in range(1, count + 1):
             items = subset[(i - 1) * size:i * size]
-            links = "".join(f'<li><a data-lang-link href="{escape(x["url"].removeprefix(BASE))}">{escape(x["name"])}</a> — {STATUS["v" if x["status"] == "vegan" else "n"]}</li>' for x in items)
+            links = "".join(f'<li><a data-lang-link href="{escape(x["url"].removeprefix(BASE))}">{escape(labels[x["id"]])}</a> — {STATUS["v" if x["status"] == "vegan" else "n"]}</li>' for x in items)
             pager = '<nav aria-label="Страницы каталога">' + " · ".join(f'<a data-lang-link href="{catalog_name(j)}">{j}</a>' if j != i else f'<strong aria-current="page">{j}</strong>' for j in range(1, count + 1)) + "</nav>"
             save(catalog_name(i), f"{label} — страница {i} | Оклейка", f"Напитки с проверенным веганским статусом, страница {i}. Основания, ограничения и ссылки на источники.", f"<h1>{label}</h1><p>Страница {i} / {count}</p><ul>{links}</ul>{pager}")
 
@@ -142,6 +152,31 @@ def write_search_pages(out):
         path = out / filename
         html = path.read_text(encoding="utf-8")
         catalog = 'nonalcoholic-catalog.html' if filename == 'nonalcoholic.html' else 'catalog.html'
+        # A text browser gets a real entry point, with an explicit 18+ acknowledgement.
+        # The regular interface and its age.js prompt are unchanged when scripting is on.
+        html = html.replace("</head>",
+            '<link rel="alternate" type="application/json" href="data/catalog.json" title="Оклейка — данные справочника">\n'
+            '<noscript><style>#searchbar,#list-view,.catalog-access{display:none}</style></noscript>\n</head>', 1)
+        if filename == "index.html":
+            heading = "Веганский статус алкогольных напитков"
+            intro = "В «Оклейке» можно проверить вино, пиво, сидр и крепкие напитки. Для каждой позиции мы объясняем, как состав и способ производства влияют на её веганский статус."
+        else:
+            heading = "Веганский статус безалкогольных напитков"
+            intro = "Здесь собраны безалкогольные аналоги пива, вина и других напитков. Сверьте название, крепость и производителя на этикетке с карточкой. У разных версий одного напитка состав может отличаться."
+        fallback = (
+            '<noscript><article class="prose">'
+            f'<h1>{heading}</h1><p>{intro}</p>'
+            '<p>В карточках указаны основания проверки и границы действия ответа. Если напитка в списке нет, его статус неизвестен.</p>'
+            '<p><strong>18+. Справочник предназначен только для совершеннолетних. Чрезмерное употребление алкоголя вредит вашему здоровью.</strong></p>'
+            '<details><summary>Мне есть 18 лет. Открыть разделы</summary>'
+            '<nav aria-label="Разделы справочника"><ul>'
+            '<li><a href="catalog.html">Алкогольные напитки</a></li>'
+            '<li><a href="nonalcoholic-catalog.html">Безалкогольные напитки</a></li>'
+            '<li><a href="method.html">Как мы проверяем напитки</a></li>'
+            '<li><a href="producers.html">Ответы производителей</a></li>'
+            '<li><a href="beer.html">Ответы российских производителей пива и сидра</a></li>'
+            '</ul></nav></details></article></noscript>')
+        html = re.sub(r"<main\b[^>]*>", lambda m: m.group() + fallback, html, count=1)
         html = html.replace("</main>", f'<p class="catalog-access"><a data-lang-link href="{catalog}">Все напитки с источниками</a></p>\n</main>', 1)
         if filename == "index.html":
             html = re.sub(r"<title>.*?</title>", f"<title>{TITLE}</title>", html, count=1)
@@ -193,6 +228,26 @@ def write_search_pages(out):
         tags += '<script type="application/ld+json">' + json_script({"@context": SCHEMA, "@graph": graph}) + "</script>\n"
         html = html.replace("</head>", tags + "</head>", 1)
         path.write_text(html, encoding="utf-8")
+
+    # Bookmarks to the standalone HTML version must survive a merge as well as ?id= links.
+    # Do this after building the page list, so an alias never becomes a second search result.
+    current_ids = {row[0] for row in records}
+    for previous, current in data.get("aliases", {}).items():
+        if current not in current_ids:
+            continue
+        target = page_name(current)
+        redirect = out / page_name(previous)
+        if redirect.exists():
+            raise ValueError(f"Redirect would overwrite an active page: {previous}")
+        redirect.write_text(
+            '<!doctype html><html lang="ru"><head><meta charset="utf-8">'
+            '<meta name="viewport" content="width=device-width, initial-scale=1">'
+            '<title>Карточка переехала — Оклейка</title><meta name="robots" content="noindex">'
+            f'<link rel="canonical" href="{BASE}{target}">'
+            f'<script>location.replace("{target}" + location.search + location.hash)</script>'
+            f'<noscript><meta http-equiv="refresh" content="0;url={target}"></noscript>'
+            f'</head><body><a href="{target}">Открыть карточку напитка</a></body></html>',
+            encoding="utf-8")
 
     root = Element("urlset", xmlns=NS)
     for path in pages:

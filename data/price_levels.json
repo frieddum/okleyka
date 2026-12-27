@@ -949,7 +949,7 @@
   },
   "prk-cb7b34e7f9": {
     "level": 2,
-    "scale": "wine",
+    "scale": "sparkling",
     "volume_ml": 750,
     "observed_at": "2026-10-25"
   },
@@ -18937,10 +18937,9 @@
   },
   "rfa-04d20050fa30": {
     "level": 5,
-    "scale": "aperitif",
+    "scale": "liqueur",
     "volume_ml": 100,
-    "observed_at": "2026-10-29",
-    "estimated_for_ml": 700
+    "observed_at": "2026-10-26"
   },
   "rfa-a129af6cd830": {
     "level": 5,
@@ -20178,13 +20177,6 @@
     "observed_at": null,
     "market_estimate": true
   },
-  "mt-1c2f940b33": {
-    "level": 4,
-    "scale": "liqueur",
-    "volume_ml": 100,
-    "observed_at": null,
-    "market_estimate": true
-  },
   "mt-042f423293": {
     "level": 2,
     "scale": "beer",
@@ -20391,7 +20383,7 @@
     "level": 2,
     "scale": "beer",
     "volume_ml": 330,
-    "observed_at": "2026-11-18"
+    "observed_at": "2026-12-27"
   },
   "rfa-af145c937720": {
     "level": 1,
@@ -20771,22 +20763,22 @@
     "observed_at": "2026-10-30"
   },
   "na-vina-albali-sauvignon-blanc": {
-    "level": 2,
+    "level": 3,
     "scale": "wine",
     "volume_ml": 750,
-    "observed_at": "2026-10-31"
+    "observed_at": "2026-12-27"
   },
   "na-vina-albali-cabernet-tempranillo": {
-    "level": 2,
+    "level": 3,
     "scale": "wine",
     "volume_ml": 750,
-    "observed_at": "2026-10-31"
+    "observed_at": "2026-12-27"
   },
   "na-vina-albali-sparkling-white": {
-    "level": 2,
+    "level": 3,
     "scale": "sparkling",
     "volume_ml": 750,
-    "observed_at": "2026-10-31"
+    "observed_at": "2026-12-27"
   },
   "na-le-grand-noir-red": {
     "level": 3,
@@ -20798,13 +20790,13 @@
     "level": 1,
     "scale": "beer",
     "volume_ml": 500,
-    "observed_at": "2026-10-31"
+    "observed_at": "2026-12-27"
   },
   "na-baltika-0-ipa": {
     "level": 1,
     "scale": "beer",
     "volume_ml": 450,
-    "observed_at": "2026-10-31"
+    "observed_at": "2026-12-27"
   },
   "na-krone-lager": {
     "level": 1,
@@ -20822,7 +20814,7 @@
     "level": 1,
     "scale": "beer",
     "volume_ml": 450,
-    "observed_at": "2026-10-31"
+    "observed_at": "2026-12-27"
   },
   "vr-c8768ac50e": {
     "level": 3,
@@ -21394,23 +21386,11 @@
     "volume_ml": 750,
     "observed_at": "2026-11-18"
   },
-  "alk-na-6369": {
-    "level": 2,
-    "scale": "beer",
-    "volume_ml": 330,
-    "observed_at": "2026-11-18"
-  },
-  "alk-na-6375": {
-    "level": 2,
-    "scale": "beer",
-    "volume_ml": 330,
-    "observed_at": "2026-11-18"
-  },
   "alk-na-142188": {
-    "level": 2,
+    "level": 3,
     "scale": "beer",
     "volume_ml": 330,
-    "observed_at": "2026-11-18"
+    "observed_at": "2026-12-27"
   },
   "alk-na-80113": {
     "level": 3,
@@ -21438,10 +21418,10 @@
     "estimated_for_ml": 500
   },
   "alk-na-9797": {
-    "level": 1,
+    "level": 2,
     "scale": "beer",
-    "volume_ml": 440,
-    "observed_at": "2026-11-18"
+    "volume_ml": 450,
+    "observed_at": "2026-12-27"
   },
   "alk-na-97422": {
     "level": 1,
@@ -21526,6 +21506,150 @@
     "level": 1,
     "scale": "sparkling",
     "volume_ml": 750,
-    "observed_at": "2026-12-12"
+    "observed_at": "2026-12-27"
+  },
+  "na-drinksome-semi": {
+    "level": 1,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-27"
+  },
+  "na-drinksome-dry": {
+    "level": 1,
+    "scale": "sparkling",
+    "volume_ml": 330,
+    "observed_at": "2026-12-27"
+  },
+  "na-drinksome-cab": {
+    "level": 2,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-27"
+  },
+  "na-abrau-light-zero-rose": {
+    "level": 1,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-27"
+  },
+  "na-drinksome-rossini": {
+    "level": 1,
+    "scale": "other",
+    "volume_ml": 330,
+    "observed_at": "2026-12-27"
+  },
+  "na-drinksome-tonic": {
+    "level": 1,
+    "scale": "other",
+    "volume_ml": 330,
+    "observed_at": "2026-12-27"
+  },
+  "na-drinksome-premium": {
+    "level": 3,
+    "scale": "other",
+    "volume_ml": 750,
+    "observed_at": "2026-12-27"
+  },
+  "na-drinksome-vodka": {
+    "level": 3,
+    "scale": "vodka",
+    "volume_ml": 700,
+    "observed_at": "2026-12-27"
+  },
+  "na-drinksome-spritz": {
+    "level": 2,
+    "scale": "aperitif",
+    "volume_ml": 700,
+    "observed_at": "2026-12-27"
+  },
+  "na-drinksome-rum": {
+    "level": 2,
+    "scale": "rum",
+    "volume_ml": 700,
+    "observed_at": "2026-12-27"
+  },
+  "na-drinksome-bellini": {
+    "level": 1,
+    "scale": "other",
+    "volume_ml": 330,
+    "observed_at": "2026-12-27"
+  },
+  "na-baltika-0-slivochnoe": {
+    "level": 1,
+    "scale": "beer",
+    "volume_ml": 330,
+    "observed_at": "2026-12-27"
+  },
+  "na-mjolnir-blackcurrant": {
+    "level": 1,
+    "scale": "other",
+    "volume_ml": 500,
+    "observed_at": "2026-12-27"
+  },
+  "na-khoffner-v-ritme-lager": {
+    "level": 2,
+    "scale": "beer",
+    "volume_ml": 450,
+    "observed_at": "2026-12-27"
+  },
+  "na-baltika-brew-antilager-kolsch": {
+    "level": 2,
+    "scale": "beer",
+    "volume_ml": 440,
+    "observed_at": "2026-12-27"
+  },
+  "na-konix-moose-just-moose": {
+    "level": 2,
+    "scale": "beer",
+    "volume_ml": 450,
+    "observed_at": "2026-12-27"
+  },
+  "na-warsteiner-fresh": {
+    "level": 3,
+    "scale": "beer",
+    "volume_ml": 500,
+    "observed_at": "2026-12-27"
+  },
+  "na-pabst-blue-ribbon-best-select": {
+    "level": 1,
+    "scale": "beer",
+    "volume_ml": 440,
+    "observed_at": "2026-12-27"
+  },
+  "na-tonys-garret-strawberry-guava": {
+    "level": 1,
+    "scale": "beer",
+    "volume_ml": 400,
+    "observed_at": "2026-12-27"
+  },
+  "na-becks-blue-de": {
+    "level": 2,
+    "scale": "beer",
+    "volume_ml": 330,
+    "observed_at": "2026-12-27"
+  },
+  "na-baltika-0-light": {
+    "level": 1,
+    "scale": "beer",
+    "volume_ml": 330,
+    "observed_at": "2026-12-27"
+  },
+  "na-baltika-0-wheat": {
+    "level": 1,
+    "scale": "beer",
+    "volume_ml": 450,
+    "observed_at": "2026-12-27"
+  },
+  "na-zatecky-gus": {
+    "level": 1,
+    "scale": "beer",
+    "volume_ml": 450,
+    "observed_at": "2026-12-27"
+  },
+  "na-krone-blanche": {
+    "level": 1,
+    "scale": "beer",
+    "volume_ml": 450,
+    "observed_at": "2026-12-27"
   }
 }

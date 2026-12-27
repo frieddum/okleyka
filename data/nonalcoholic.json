@@ -59,12 +59,6 @@
   "alk-na-93715": {
     "abv_max": 0.5
   },
-  "alk-na-6369": {
-    "abv_max": 0.5
-  },
-  "alk-na-6375": {
-    "abv_max": 0.5
-  },
   "alk-na-142188": {
     "abv_max": 0.5
   },
@@ -95,5 +89,43 @@
   "na-abrau-light-zero-white": {
     "abv_max": 0.5
   },
-  "na-abrau-light-zero-rose": {}
+  "na-abrau-light-zero-rose": {},
+  "na-drinksome-semi": {},
+  "na-drinksome-dry": {},
+  "na-drinksome-cab": {},
+  "na-drinksome-rossini": {},
+  "na-drinksome-tonic": {},
+  "na-drinksome-premium": {},
+  "na-drinksome-vodka": {},
+  "na-drinksome-spritz": {},
+  "na-drinksome-rum": {},
+  "na-drinksome-bellini": {},
+  "na-becks-blue-de": {},
+  "na-warsteiner-fresh": {},
+  "na-konix-moose-just-moose": {},
+  "na-mjolnir-blackcurrant": {},
+  "na-baltika-0-slivochnoe": {
+    "abv_max": 0.5
+  },
+  "na-baltika-brew-antilager-kolsch": {},
+  "na-baltika-0-light": {
+    "abv_max": 0.5
+  },
+  "na-baltika-0-wheat": {
+    "abv_max": 0.5
+  },
+  "na-zatecky-gus": {},
+  "na-krone-blanche": {
+    "abv_max": 0.5
+  },
+  "na-tonys-garret-strawberry-guava": {},
+  "na-pabst-blue-ribbon-best-select": {},
+  "na-khoffner-v-ritme-lager": {
+    "abv_max": 0.5
+  },
+  "na-estrella-damm-00": {},
+  "bv-product-71996": {},
+  "bv-product-72007": {},
+  "bv-product-72016": {},
+  "bv-product-72028": {}
 }

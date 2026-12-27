@@ -1,6 +1,7 @@
 """End-to-end guards for known scope mistakes, identity merging and public links."""
 import json,re,sys
 from pathlib import Path
+from functools import lru_cache
 from html.parser import HTMLParser
 from urllib.parse import urlsplit,parse_qs,unquote
 root=Path(__file__).resolve().parents[1]
@@ -28,6 +29,19 @@ for r in rows.values():
     assert not(v and r[9] and v!=r[9]), (r[0],r[3],v,r[9])
     if re.search(r'\d+(?:[.,]\d+)?\s*[-–—]\s*\d+(?:[.,]\d+)?\s*%',r[3]):
         assert isinstance(r[11],str) and '–' in r[11], (r[0],r[3],r[11])
+for rid in ('bv-product-30841','bv-product-30842','bv-product-24751','bv-product-24752','prk-cb7b34e7f9'):
+    assert rows[rid][18] == 1, rid
+assert data['price_levels']['prk-cb7b34e7f9']['scale'] == 'sparkling'
+for rid in ('reply-tat-62b4d44330f7','reply-tat-19a1fb1ae34a'):
+    assert data['assessments'][rows[rid][15]]['reviewed_at'] == '2026-10-27'
+assert aliases['mt-1c2f940b33'] == 'rfa-04d20050fa30'
+orange = rows['rfa-04d20050fa30']
+assert orange[9] == 100 and orange[11] == 28
+assert {'Decanter','METRO'} <= {read('_site/data/meta.json')['dicts']['networks'][i] for i in orange[2]}
+assert data['price_levels'][orange[0]]['volume_ml'] == 100
+assert 'estimated_for_ml' not in data['price_levels'][orange[0]]
+assert aliases['57fe84ed68'] == '177ea687a1'
+assert not any(r[3].startswith(('Пиво Пиво ', 'Сидр Сидр ')) for r in rows.values())
 cream=rows['rfa-8fc330d93f19']
 assert cream[1]=='n'
 assert data['assessments'][cream[15]]['refs']==[{'type':'manufacturer','url':'https://www.limoncello.com/en/crema/'}]
@@ -67,14 +81,18 @@ out,_=merge_cards.merge([row('a','Spirit 40%'),row('b','Spirit 43%')],assessment
 assert len(out)==2
 assert abv_from_name('Fruitage 3.4–3.9%') is None
 
+# The generated pages share their navigation and assets. Check each distinct path once.
+@lru_cache(maxsize=None)
+def exists_local(path):
+    return (root/'_site'/unquote(path or 'index.html')).resolve().exists()
+
 class Links(HTMLParser):
     def handle_starttag(self,tag,attrs):
         for key,value in attrs:
             if key not in ('href','src') or not value:continue
             u=urlsplit(value)
             if u.scheme or u.netloc or value.startswith('#'):continue
-            file=(root/'_site'/unquote(u.path or 'index.html')).resolve()
-            assert file.exists(), (self.page,value)
+            assert exists_local(u.path), (self.page,value)
             rid=parse_qs(u.query).get('id',[None])[0]
             if rid:assert rid in all_ids or rid in aliases,(self.page,rid)
 for page in (root/'_site').glob('*.html'):

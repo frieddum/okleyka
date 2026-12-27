@@ -111,6 +111,10 @@
     return out;
   }
   function skeleton(t) {
+    // Match the wine label Rosé and the common Russian spelling of the same word.
+    if (t === 'розе' || t === 'розэ') return 'rose';
+    // The tokenizer removes the breve on й, so полусладкий becomes полусладкии.
+    t = t.replace(/^(полусладк|полусух|сладк|сух)(ии|ои|ое|ая)$/, '$1');
     let s = '';
     for (const c of t) s += TR[c] !== undefined ? TR[c] : c;
     return s.replace(/dzh/g, 'j').replace(/zh/g, 'j').replace(/sch/g, 'sh').replace(/ph/g, 'f').replace(/w/g, 'v')
@@ -252,7 +256,7 @@
     RECS.forEach((r, i) => { r.rank = i; r.nameKey = tokenize(r.name).join(' '); r.brandKey = r.brand ? tokenize(r.brand).join(' ') : null; });
     BY_ID = new Map(RECS.map(r => [r.id, r]));
     INDEX = buildIndex(RECS);
-    // Keep the sections separate. Only consult the other one on a failed search.
+    // Keep the sections separate. Consult the other one only when there are no direct hits here.
     otherSection = list.filter(row => Object.hasOwn(NONALCOHOLIC, row[0]) !== NONALCOHOLIC_PAGE);
     groupTotals = {};
     for (const g of GROUPS) {
@@ -309,10 +313,10 @@
     const qs = sp.toString();
     return qs ? `?${qs}` : location.pathname;
   }
-  function writeURL(push) {
+  function writeURL(push, entry = null) {
     const url = urlFor();
     if (url === location.search || (url === location.pathname && !location.search)) return;
-    history[push ? 'pushState' : 'replaceState'](null, '', url);
+    history[push ? 'pushState' : 'replaceState'](entry, '', url);
   }
 
   /* ---------- Выборка ---------- */
@@ -566,11 +570,26 @@
     if (tags.length) tags.push('<button type="button" class="tag clear" data-remove="all">Сбросить всё</button>');
     $('#applied').innerHTML = tags.join('');
   }
+  function otherSectionLink() {
+    if (state.archive || !otherSection.length) return '';
+    otherIndex ??= buildIndex(otherSection.map(unpack));
+    const other = search(state.q, otherIndex);
+    if (!other?.hits.size || other.fuzzy.length) return '';
+    const link = NONALCOHOLIC_PAGE ? './' : 'nonalcoholic.html';
+    const params = new URLSearchParams({ lang, q: state.q });
+    const action = NONALCOHOLIC_PAGE ? 'Искать в основном справочнике' : 'Посмотреть безалкогольные напитки';
+    return `<a class="other-section" href="${link}?${esc(params)}">${tr(action)}</a>`;
+  }
   function renderNotices(res) {
     const notes = [];
     if (res.out.length && res.sres?.fuzzy.length) {
-      const parts = res.sres.fuzzy.map(f => `«${esc(f.q)}» → ${f.as.map(a => `<b>${esc(a)}</b>`).join(', ')}`);
-      notes.push(`<div class="notice">Точного совпадения нет, показаны похожие написания: ${parts.join('; ')}. Похожее написание не означает, что это тот же напиток.</div>`);
+      const link = otherSectionLink();
+      if (link) {
+        notes.push(`<div class="notice">${link}. ${tr('В этом разделе нашлись только похожие названия.')}</div>`);
+      } else {
+        const parts = res.sres.fuzzy.map(f => `«${esc(f.q)}» → ${f.as.map(a => `<b>${esc(a)}</b>`).join(', ')}`);
+        notes.push(`<div class="notice">Точного совпадения нет, показаны похожие написания: ${parts.join('; ')}. Похожее написание не означает, что это тот же напиток.</div>`);
+      }
     }
     if (res.out.length && res.sres && res.recover.st) {
       const status = ST_ORDER.find(c => !state.f.st.has(c));
@@ -587,23 +606,18 @@
     const matches = res.sres ? res.sres.hits.size : RECS.length;
     let title = 'Ничего не нашлось';
     let detail = 'Попробуйте ввести только бренд или часть названия. Если напитка нет в справочнике, его веганский статус неизвестен.';
-    if (!matches && res.sres && otherSection.length && !state.archive) {
-      otherIndex ??= buildIndex(otherSection.map(unpack));
-      const other = search(state.q, otherIndex);
-      if (other.hits.size && !other.fuzzy.length) {
-        const link = NONALCOHOLIC_PAGE ? './' : 'nonalcoholic.html';
-        const params = new URLSearchParams({lang, q:state.q});
-        const action = NONALCOHOLIC_PAGE ? 'Искать в основном справочнике' : 'Посмотреть безалкогольные напитки';
-        title = 'Есть в другом разделе';
-        detail = NONALCOHOLIC_PAGE ? 'Для этого запроса есть совпадения в основном справочнике.' : 'Для этого запроса есть совпадения в разделе «Безалкогольное».';
-        tips.push(`<li><a class="other-section" href="${link}?${esc(params)}">${tr(action)}</a></li>`);
-      }
-    } else if (hidden) {
+    const link = res.sres && (!matches || res.sres.fuzzy.length) && otherSectionLink();
+    if (link) {
+      title = 'Есть в другом разделе';
+      detail = NONALCOHOLIC_PAGE ? 'Для этого запроса есть совпадения в основном справочнике.' : 'Для этого запроса есть совпадения в разделе «Безалкогольное».';
+      tips.push(`<li>${link}</li>`);
+    }
+    if (hidden) {
       title = 'Совпадения скрыты фильтром';
       const other = ST_ORDER.find(c => !state.f.st.has(c));
       detail = `${tr(STATUS[other].label)} · ${entryCount(hidden)}`;
       tips.push('<li><button type="button" data-action="all-statuses">Показать все статусы</button></li>');
-    } else if (matches) {
+    } else if (matches && !link) {
       title = 'По этим фильтрам совпадений нет';
       detail = 'Уберите одно или несколько условий, чтобы расширить поиск.';
     }
@@ -737,7 +751,8 @@
   }
 
   /* ---------- Переключение видов ---------- */
-  let cameFromList = false;
+  // Remember the originating list when the card is revisited via Forward or Reload.
+  let listScroll = history.state?.listScroll ?? null;
   function renderArchiveNavigation() {
     const link = $('#archive-link');
     link.href = urlFor({ archive: !state.archive, id: null, p: 1 });
@@ -781,19 +796,18 @@
   }
   function openCard(id) {
     cancelTyping();
-    cameFromList = !state.id;
-    if (cameFromList) lastScroll = window.scrollY;
+    listScroll = state.id ? null : window.scrollY;
     state.id = id;
-    writeURL(true);
+    writeURL(true, { listScroll });
     render();
     window.scrollTo(0, 0);
     const h = $('#card-view h1');
     if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); }
   }
   function closeCard() {
-    if (cameFromList) { history.back(); return; }
+    if (listScroll != null) { history.back(); return; }
     state.id = null;
-    writeURL(true);
+    writeURL(false);
     render();
     $('#count').focus();
   }
@@ -806,7 +820,6 @@
   }
   const mobile = matchMedia('(max-width: 900px)');
   let typingTimer = null;
-  let lastScroll = null;
   function cancelTyping() {
     clearTimeout(typingTimer);
     typingTimer = null;
@@ -815,7 +828,7 @@
     cancelTyping();
     state.q = value;
     state.id = null;
-    cameFromList = false;
+    listScroll = null;
     update({ push });
   }
   function bind() {
@@ -923,15 +936,15 @@
     window.addEventListener('popstate', () => {
       cancelTyping();
       closeFilters();
-      const previousId = state.id;
+      const previousId = state.id, previousScroll = listScroll;
       readURL();
-      cameFromList = false;
+      listScroll = history.state?.listScroll ?? null;
       if (!INDEX) return;
       render();
       if (previousId && !state.id) {
         const previous = document.querySelector(`#results a[data-id="${CSS.escape(previousId)}"]`);
         (previous || $('#count')).focus({ preventScroll: true });
-        if (lastScroll != null) window.scrollTo(0, lastScroll);
+        if (previousScroll != null) window.scrollTo(0, previousScroll);
       }
     });
   }
@@ -946,6 +959,7 @@
     $('#filters').scrollTop = 0;
   }
   function openFilters(group) {
+    if (!lastResult) return;
     if (typingTimer) runSearch($('#q').value);
     const dialog = $('#filters-dialog');
     if (mobile.matches) {
@@ -989,10 +1003,11 @@
       PRICE_LEVELS = verified.price_levels || {};
       NONALCOHOLIC = verified.nonalcoholic || {};
       NONALCOHOLIC_ONLY_NETWORKS = verified.nonalcoholic_only_networks || [];
-      // Keep existing product links working after moving all NA drinks to their section.
+      // A shared link may point at the wrong section. Only redirect a known record.
       const linkedId = verified.aliases?.[state.id] || state.id;
-      if (!NONALCOHOLIC_PAGE && linkedId && Object.hasOwn(NONALCOHOLIC, linkedId)) {
-        const target = new URL('nonalcoholic.html', location.href);
+      const isNA = Object.hasOwn(NONALCOHOLIC, linkedId);
+      if (linkedId && isNA !== NONALCOHOLIC_PAGE && verified.records.some(row => row[0] === linkedId)) {
+        const target = new URL(isNA ? 'nonalcoholic.html' : './', location.href);
         target.search = location.search;
         target.searchParams.set('id', linkedId);
         location.replace(target.href);
@@ -1017,11 +1032,13 @@
       }
       buildFilters();
       buildShortcuts();
-      $('#open-filters').disabled = false;
       render();
+      $('#open-filters').disabled = false;
+      $('#find-chain').disabled = false;
     } catch (err) {
       $('#q').disabled = true;
       $('#open-filters').disabled = true;
+      $('#find-chain').disabled = true;
       $('#count').textContent = 'Не удалось загрузить данные';
       $('#results').innerHTML = '<li class="empty"><p>Файлы справочника не загрузились. Проверьте соединение и обновите страницу.</p><button type="button" id="retry">Повторить загрузку</button></li>';
       $('#retry').addEventListener('click', () => location.reload());

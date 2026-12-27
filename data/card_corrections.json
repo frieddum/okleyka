@@ -490,5 +490,31 @@
     "expected_name": "Ром Dead Man's Fingers Black Rum",
     "exclude": true,
     "reason": "This expression is absent from the January 2022 list published by Barnivore for Bristol & Bath Rum Distillery. Hold for product-specific confirmation."
+  },
+  "rfa-fa9927a61e24": {
+    "expected_name": "Пиво Пиво Trappistes Rochefort 8",
+    "name": "Пиво Trappistes Rochefort 8",
+    "reason": "Remove repeated product type from the store title."
+  },
+  "rfa-f108ca4c4ff2": {
+    "expected_name": "Пиво Пиво Trappistes Rochefort Triple Extra",
+    "name": "Пиво Trappistes Rochefort Triple Extra",
+    "reason": "Remove repeated product type from the store title."
+  },
+  "rfa-7f582cd0e2b9": {
+    "expected_name": "Сидр Сидр ALSKA passionfruit and apple",
+    "name": "Сидр ALSKA passionfruit and apple",
+    "reason": "Remove repeated product type from the store title."
+  },
+  "rfa-04d20050fa30": {
+    "expected_name": "Angostura Orange Bitters",
+    "category": "Ликёр",
+    "country": "Тринидад и Тобаго",
+    "reason": "Decanter 4393 and METRO list the same 100 ml Angostura Orange Bitters from Trinidad and Tobago. Both retailers classify it as a liqueur."
+  },
+  "mt-1c2f940b33": {
+    "expected_name": "Angostura Orange Bitters",
+    "category": "Ликёр",
+    "reason": "Match the Decanter category for the identical 100 ml product."
   }
 }

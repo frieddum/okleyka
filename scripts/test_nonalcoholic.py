@@ -49,10 +49,44 @@ for rid in ['na-zhiguli-barnoe', 'na-gorkovskaya-ipa']:
 for r in rows.values():
     if meta['dicts']['categories'][r[8]] == 'Пиво' and r[6] >= 0 and meta['dicts']['countries'][r[6]] == 'Россия':
         assert r[0] in na, r[0]
-assert data['nonalcoholic_only_networks'] == ['Яндекс Лавка']
-lavka = {rid for rid in rows if 'Яндекс Лавка' in nets(rid)}
-assert len(lavka) == 8 and lavka <= na.keys()
-assert lavka <= data['price_levels'].keys()
+assert data['nonalcoholic_only_networks'] == ['Яндекс Лавка', 'Самокат']
+lavka, samokat = ({rid for rid in rows if n in nets(rid)} for n in data['nonalcoholic_only_networks'])
+for group in [lavka, samokat]:
+    assert group <= na.keys() and group <= data['price_levels'].keys()
+assert {'na-abrau-light-zero-rose', 'na-vina-albali-sparkling-white', 'na-drinksome-semi',
+        'na-zhiguli-barnoe', 'na-baltika-0', 'na-baltika-0-ipa'} <= lavka & samokat
+assert {'na-drinksome-dry', 'na-drinksome-premium', 'na-drinksome-bellini',
+        'na-drinksome-spritz', 'na-drinksome-tonic'} <= lavka
+assert {'na-warsteiner-fresh', 'na-becks-blue-de', 'na-konix-moose-just-moose',
+        'na-mjolnir-blackcurrant', 'alk-na-9797', '7eacf7fe73', 'alk-na-142188'} <= samokat
+# A retailer vegan tag alone does not confirm the technology of the new Kasteel plant.
+assert not {'alk-na-6369', 'alk-na-6375'} & rows.keys()
+for suffix in ['71996', '72007', '72016', '72028']:
+    rid = 'bv-product-' + suffix
+    assert rid in na and rows[rid][9] == 440 and rows[rid][11] == 0.5
+    assert meta['dicts']['categories'][rows[rid][8]] == 'Пиво' and not rows[rid][18]
+    refs = data['assessments'][rows[rid][15]]['refs']
+    assert {'manufacturer', 'Barnivore'} <= {ref['type'] for ref in refs}
+assert rows['bv-product-71996'][3] == 'Cloudwater AF Margarita Gose'
+corona = data['assessments'][rows['alk-na-142188'][15]]
+assert corona['evidence_date'] == '2016-06'
+assert {ref['type'] for ref in corona['refs']} == {'manufacturer', 'Barnivore', 'retailer'}
+assert rows['na-mjolnir-blackcurrant'][1] == 'n'
+assert {'na-baltika-0-slivochnoe', 'na-baltika-brew-antilager-kolsch', 'na-baltika-0-light',
+        'na-baltika-0-wheat', 'na-krone-blanche', 'na-zatecky-gus',
+        'na-tonys-garret-strawberry-guava'} <= samokat
+assert na['na-baltika-0-slivochnoe']['abv_max'] == 0.5
+assert rows['na-baltika-0-slivochnoe'][9] == 330 and rows['na-baltika-0-slivochnoe'][11] is None
+assert rows['na-baltika-brew-antilager-kolsch'][11] == 0
+assert 'na-krone-lager' not in samokat
+assert {'na-pabst-blue-ribbon-best-select','na-khoffner-v-ritme-lager'} <= samokat
+assert 'na-estrella-damm-00' in na and 'na-estrella-damm-00' not in samokat
+for rid in ['santo-stefano-raspberry-coconut', 'santo-stefano-chocolate-hazelnut']:
+    assert rows[rid][1] == 'n' and rows[rid][11] == 18.5 and rid not in na
+for rid, size in [('na-drinksome-dry', 330), ('na-drinksome-semi', 750),
+                  ('alk-na-9797', 450), ('na-abrau-light-zero-rose', 750)]:
+    band = data['price_levels'][rid]
+    assert band['volume_ml'] == size and 'estimated_for_ml' not in band
 breweries = {b['name'] for b in read('_site/data/breweries.json')}
 assert {'Московская пивоваренная компания', 'Горьковская пивоварня', 'Балтика'} <= breweries
 assert 'ВкусВилл' not in nets('deda415bde'), '5% shelf Palm is not established as the 5.2% card'

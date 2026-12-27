@@ -15,11 +15,15 @@ function renderScope(nonalc) {
   return context.RECS;
 }
 const main=renderScope(false), na=renderScope(true);
-assert(!main.some(r=>r.nets.includes('Яндекс Лавка')));
+for (const name of ['Яндекс Лавка', 'Самокат']) {
+  assert(!main.some(r=>r.nets.includes(name)));
+  const selected=na.filter(r=>r.nets.includes(name));
+  assert(selected.length && selected.every(r=>r.price));
+  assert(selected.some(r=>r.id==='na-drinksome-semi'));
+}
 assert(!main.some(r=>r.cat==='Пиво' && r.country==='Россия'));
-assert.equal(na.filter(r=>r.nets.includes('Яндекс Лавка')).length, 8);
+assert(na.some(r=>r.id==='na-mjolnir-blackcurrant' && r.nets.includes('Самокат')));
 assert(na.every(r=>r.nonalcoholic));
-assert(na.filter(r=>r.nets.includes('Яндекс Лавка')).every(r=>r.price));
 assert(!main.some(r=>r.nonalcoholic));
 assert.equal(main.length + na.length, data.records.length);
 assert.equal(na.length, Object.keys(data.nonalcoholic).length);

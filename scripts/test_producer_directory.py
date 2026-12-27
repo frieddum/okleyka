@@ -6,13 +6,29 @@ from html import unescape
 from producer_directory import company_name, entries, render_index
 ROOT = Path(__file__).resolve().parent.parent
 rows = entries(ROOT / 'data/producer_replies.json', ROOT / 'data/vlabel_additions.json')
-assert len(rows) == 20 and len({r['page'] for r in rows}) == 20
+assert len(rows) == len({r['page'] for r in rows}) == 21
+assert any(r['page'] == 'santo-stefano.html' and r['kind'] == 'existing' for r in rows)
 assert company_name('ОАО «Компания»') == 'Компания'
 assert company_name('АО «Завод»') == 'Завод'
 assert company_name('ПАО ООО «Компания»') == 'Компания'
 page = (ROOT / '_site/producers.html').read_text(encoding='utf8')
 index = re.search(r'<ul class="producer-index".*?</ul>', page, re.S).group()
-assert len(re.findall('<li>', index)) == 20
+assert len(re.findall('<li>', index)) == len(rows)
+santo = (ROOT / '_site/santo-stefano.html').read_text(encoding='utf8')
+assert 'https://veganrussian.ru/santo-stefano/' in santo and '2018' in santo and 'Zero' in santo
+catalog = json.loads((ROOT / '_site/data/catalog.json').read_text(encoding='utf8'))['records']
+assert set(re.findall(r'\?id=([^"]+)', santo)) == {r['id'] for r in catalog if r['id'].startswith('santo-stefano-')}
+# Only the wine-based versions from the range covered by the 2018 reply.
+historical = {r['id']: r for r in catalog if r['id'].startswith('santo-stefano-') and r['id'].endswith('-2018')}
+assert set(historical) == {'santo-stefano-' + suffix + '-2018' for suffix in (
+    'bianco-amabile-8', 'bianco-semisecco-8', 'rose-amabile-8',
+    'rosso-amabile-8', 'matrimonio-siciliano-8', 'vermouth-bianco-135')}
+for rid, r in historical.items():
+    assert r['status'] == 'vegan' and not r['nonalcoholic'] and r['vintage'] is None
+    assert r['abv'] == (13.5 if 'vermouth' in rid else 8) and '2018' in r['name']
+    assert r['assessment']['evidence_date'] == '2018-12-27'
+    assert any(s['url'] == 'https://veganrussian.ru/santo-stefano/' for s in r['sources'])
+    assert r['name'] in unescape(santo)
 assert not any(value in index for value in ('Ответ от', 'Область действия', '<p>', '<h2>', 'АО «', 'ОАО'))
 assert not any('Массандра' in r['name'] for r in rows)
 assert '&lt;script&gt;' in render_index([{'name':'<script>', 'page':'safe.html'}])
@@ -27,5 +43,5 @@ for row in rows:
         for item in own:
             assert item['ref_url'] in unescape(detail)
             assert all(scope in unescape(detail) for scope in item['scope'])
-print('Producer index: clean names; 20 detail pages; all V-Label links and scopes preserved')
+print('Producer index: clean names; 21 detail pages; all V-Label links and scopes preserved')
 

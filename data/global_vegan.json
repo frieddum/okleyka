@@ -8566,7 +8566,7 @@
     },
     {
       "id": "bv-product-71996",
-      "name": "Cloudwater AF Margarita Gose AF Margarita Gose",
+      "name": "Cloudwater AF Margarita Gose",
       "company": "Cloudwater Brew Co.",
       "country": null,
       "category": "Пиво",
@@ -8578,7 +8578,20 @@
       "evidence_date": "2026-06",
       "chains": [],
       "scope_reviewed": true,
-      "barnivore_url": "https://www.barnivore.com/beer/3930/cloudwater-brew-co"
+      "barnivore_url": "https://www.barnivore.com/beer/3930/cloudwater-brew-co",
+      "abv": 0.5,
+      "volume_ml": 440,
+      "refs": [
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/beer/3930/cloudwater-brew-co"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://cloudwaterbrew.co/products/af-margarita-gose-af-gose"
+        }
+      ],
+      "reviewed_at": "2026-12-27"
     },
     {
       "id": "bv-product-71995",
@@ -8786,7 +8799,20 @@
       "evidence_date": "2026-06",
       "chains": [],
       "scope_reviewed": true,
-      "barnivore_url": "https://www.barnivore.com/beer/3930/cloudwater-brew-co"
+      "barnivore_url": "https://www.barnivore.com/beer/3930/cloudwater-brew-co",
+      "abv": 0.5,
+      "volume_ml": 440,
+      "refs": [
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/beer/3930/cloudwater-brew-co"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://cloudwaterbrew.co/products/fresh-alcohol-free"
+        }
+      ],
+      "reviewed_at": "2026-12-27"
     },
     {
       "id": "bv-product-72009",
@@ -8914,7 +8940,20 @@
       "evidence_date": "2026-06",
       "chains": [],
       "scope_reviewed": true,
-      "barnivore_url": "https://www.barnivore.com/beer/3930/cloudwater-brew-co"
+      "barnivore_url": "https://www.barnivore.com/beer/3930/cloudwater-brew-co",
+      "abv": 0.5,
+      "volume_ml": 440,
+      "refs": [
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/beer/3930/cloudwater-brew-co"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://cloudwaterbrew.co/products/kopra-x-bundobust"
+        }
+      ],
+      "reviewed_at": "2026-12-27"
     },
     {
       "id": "bv-product-72017",
@@ -9106,7 +9145,20 @@
       "evidence_date": "2026-06",
       "chains": [],
       "scope_reviewed": true,
-      "barnivore_url": "https://www.barnivore.com/beer/3930/cloudwater-brew-co"
+      "barnivore_url": "https://www.barnivore.com/beer/3930/cloudwater-brew-co",
+      "abv": 0.5,
+      "volume_ml": 440,
+      "refs": [
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/beer/3930/cloudwater-brew-co"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://cloudwaterbrew.co/products/red-af-sparkling-red-wine-alternative"
+        }
+      ],
+      "reviewed_at": "2026-12-27"
     },
     {
       "id": "bv-product-72029",
@@ -19119,6 +19171,132 @@
       "reviewed_at": "2026-12-12",
       "chains": [],
       "scope_reviewed": true
+    },
+    {
+      "id": "santo-stefano-bianco-amabile-8-2018",
+      "name": "Santo Stefano Bianco Amabile — белый полусладкий 8% (линейка 2018 года)",
+      "company": "НПО «Агросервис»",
+      "country": "Россия",
+      "category": "Напитки",
+      "status": "vegan",
+      "rationale": "В составе указаны фруктовый виноматериал и натуральный ароматизатор «Вино». Мёд упоминается в описании вкуса, в списке ингредиентов его нет. 27 декабря 2018 года в Santo Stefano ответили, что животные продукты не используют ни в составе, ни при фильтрации алкоголя.",
+      "scope": [
+        "Только винный напиток НПО «Агросервис» из линейки 2018 года. Проверьте состав на этикетке. Пивные напитки 7%, сидры 6% и линейка Zero сюда не входят."
+      ],
+      "evidence_date": "2018-12-27",
+      "evidence_date_precision": "day",
+      "reviewed_at": "2026-12-27",
+      "chains": [],
+      "scope_reviewed": true,
+      "ref_type": "VeganRussian",
+      "ref_url": "https://veganrussian.ru/santo-stefano/",
+      "abv": 8,
+      "volume_ml": 750
+    },
+    {
+      "id": "santo-stefano-bianco-semisecco-8-2018",
+      "name": "Santo Stefano Bianco Semisecco — белый полусухой 8% (линейка 2018 года)",
+      "company": "НПО «Агросервис»",
+      "country": "Россия",
+      "category": "Напитки",
+      "status": "vegan",
+      "rationale": "В составе белого полусухого указаны ферментированное сусло и ароматизатор «Рислинг». Животных ингредиентов в списке нет. 27 декабря 2018 года в Santo Stefano ответили, что животные продукты не используют ни в составе, ни при фильтрации алкоголя.",
+      "scope": [
+        "Только винный напиток НПО «Агросервис» из линейки 2018 года. Проверьте состав на этикетке. Пивные напитки 7%, сидры 6% и линейка Zero сюда не входят."
+      ],
+      "evidence_date": "2018-12-27",
+      "evidence_date_precision": "day",
+      "reviewed_at": "2026-12-27",
+      "chains": [],
+      "scope_reviewed": true,
+      "ref_type": "VeganRussian",
+      "ref_url": "https://veganrussian.ru/santo-stefano/",
+      "abv": 8,
+      "volume_ml": 750
+    },
+    {
+      "id": "santo-stefano-rose-amabile-8-2018",
+      "name": "Santo Stefano Rosé Amabile — розовый полусладкий 8% (линейка 2018 года)",
+      "company": "НПО «Агросервис»",
+      "country": "Россия",
+      "category": "Напитки",
+      "status": "vegan",
+      "rationale": "На этикетке розового напитка указаны фруктовый виноматериал, ароматизатор «Виноград» и краситель антоциан. Кармина в составе нет. 27 декабря 2018 года в Santo Stefano ответили, что животные продукты не используют ни в составе, ни при фильтрации алкоголя.",
+      "scope": [
+        "Только винный напиток НПО «Агросервис» из линейки 2018 года. Проверьте состав на этикетке. Пивные напитки 7%, сидры 6% и линейка Zero сюда не входят."
+      ],
+      "evidence_date": "2018-12-27",
+      "evidence_date_precision": "day",
+      "reviewed_at": "2026-12-27",
+      "chains": [],
+      "scope_reviewed": true,
+      "ref_type": "VeganRussian",
+      "ref_url": "https://veganrussian.ru/santo-stefano/",
+      "abv": 8,
+      "volume_ml": 750
+    },
+    {
+      "id": "santo-stefano-rosso-amabile-8-2018",
+      "name": "Santo Stefano Rosso Amabile — красный полусладкий 8% (линейка 2018 года)",
+      "company": "НПО «Агросервис»",
+      "country": "Россия",
+      "category": "Напитки",
+      "status": "vegan",
+      "rationale": "В составе красного напитка на ферментированном сусле указаны ароматизаторы «Клубника» и «Ваниль». Для цвета используют антоциан. Кармина в списке нет. 27 декабря 2018 года в Santo Stefano ответили, что животные продукты не используют ни в составе, ни при фильтрации алкоголя.",
+      "scope": [
+        "Только винный напиток НПО «Агросервис» из линейки 2018 года. Проверьте состав на этикетке. Пивные напитки 7%, сидры 6% и линейка Zero сюда не входят."
+      ],
+      "evidence_date": "2018-12-27",
+      "evidence_date_precision": "day",
+      "reviewed_at": "2026-12-27",
+      "chains": [],
+      "scope_reviewed": true,
+      "ref_type": "VeganRussian",
+      "ref_url": "https://veganrussian.ru/santo-stefano/",
+      "abv": 8,
+      "volume_ml": 750
+    },
+    {
+      "id": "santo-stefano-matrimonio-siciliano-8-2018",
+      "name": "Santo Stefano Matrimonio Siciliano — «Сицилийская свадьба» 8% (линейка 2018 года)",
+      "company": "НПО «Агросервис»",
+      "country": "Россия",
+      "category": "Напитки",
+      "status": "vegan",
+      "rationale": "В составе белого полусладкого «Сицилийская свадьба» указаны ферментированное сусло и натуральный ароматизатор «Персик». Животных ингредиентов в списке нет. 27 декабря 2018 года в Santo Stefano ответили, что животные продукты не используют ни в составе, ни при фильтрации алкоголя.",
+      "scope": [
+        "Только винный напиток НПО «Агросервис» из линейки 2018 года. Проверьте состав на этикетке. Пивные напитки 7%, сидры 6% и линейка Zero сюда не входят."
+      ],
+      "evidence_date": "2018-12-27",
+      "evidence_date_precision": "day",
+      "reviewed_at": "2026-12-27",
+      "chains": [],
+      "scope_reviewed": true,
+      "ref_type": "VeganRussian",
+      "ref_url": "https://veganrussian.ru/santo-stefano/",
+      "abv": 8,
+      "volume_ml": 750
+    },
+    {
+      "id": "santo-stefano-vermouth-bianco-135-2018",
+      "name": "Santo Stefano Vermouth Bianco — белый сладкий 13,5% (линейка 2018 года)",
+      "company": "НПО «Агросервис»",
+      "country": "Россия",
+      "category": "Напитки",
+      "status": "vegan",
+      "rationale": "На этикетке 2018 года указаны фруктовый виноматериал, ароматизаторы «Вермут» и «Ваниль» и сахарный колер. Животных ингредиентов в списке нет. 27 декабря 2018 года в Santo Stefano ответили, что животные продукты не используют ни в составе, ни при фильтрации алкоголя.",
+      "scope": [
+        "Только сладкий винный напиток НПО «Агросервис» крепостью 13,5% на фруктовом виноматериале. У Aperini 13,5% в составе есть кармин. У аперитива Bianco 18,5% другая рецептура."
+      ],
+      "evidence_date": "2018-12-27",
+      "evidence_date_precision": "day",
+      "reviewed_at": "2026-12-27",
+      "chains": [],
+      "scope_reviewed": true,
+      "ref_type": "VeganRussian",
+      "ref_url": "https://veganrussian.ru/santo-stefano/",
+      "abv": 13.5,
+      "volume_ml": 1000
     }
   ]
 }

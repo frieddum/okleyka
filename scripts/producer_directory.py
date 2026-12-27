@@ -35,6 +35,7 @@ def entries(path, vlabel_path):
         company = reply['company']
         name, page = KNOWN.get(company, (company_name(company), 'producer-' + hashlib.sha256(company.encode()).hexdigest()[:12] + '.html'))
         result[company] = dict(name=name, page=page, kind='reply', company=company)
+    result['Santo Stefano'] = dict(name='Santo Stefano', page='santo-stefano.html', kind='existing')
     result['Viu Manent'] = dict(name='Viu Manent', page='viu-manent.html', kind='existing')
     for item in json.loads(vlabel_path.read_text(encoding='utf8'))['items']:
         company = item['company']

@@ -17,6 +17,29 @@ sitemap = ET.parse(OUT / "sitemap.xml")
 urls = [el.text for el in sitemap.findall(".//{*}loc")]
 assert len(urls) == len(set(urls))
 assert BASE in urls and BASE + "index.html" not in urls
+for previous, current in data['aliases'].items():
+    if current not in records:
+        continue
+    alias = page_name(previous)
+    target = page_name(current)
+    redirect = (OUT / alias).read_text(encoding="utf-8")
+    assert BASE + alias not in urls and 'content="noindex"' in redirect
+    assert f'rel="canonical" href="{BASE}{target}"' in redirect
+    assert f'content="0;url={target}"' in redirect and f'href="{target}"' in redirect
+    assert f'location.replace("{target}" + location.search + location.hash)' in redirect
+for filename, heading in [('index.html', 'алкогольных'), ('nonalcoholic.html', 'безалкогольных')]:
+    entry = (OUT / filename).read_text(encoding="utf-8")
+    assert re.search(r'<script src="age\.js(?:\?[^"]*)?"></script>', entry)
+    assert '<link rel="alternate" type="application/json" href="data/catalog.json"' in entry
+    text_page = re.search(r'<main\b[^>]*><noscript>(.*?)</noscript>', entry, re.S).group(1)
+    assert f'Веганский статус {heading} напитков' in text_page and '18+' in text_page
+    assert text_page.index('18+') < text_page.index('<details><summary>Мне есть 18 лет.')
+    menu = re.search(r'</summary>(.*?)</details>', text_page, re.S).group(1)
+    for link in ['catalog.html', 'nonalcoholic-catalog.html', 'method.html', 'producers.html', 'beer.html']:
+        assert f'href="{link}"' in menu and (OUT / link).is_file()
+    assert '<script' not in text_page
+# Two pairs have identical names but different strengths. Preserve their original names in JSON.
+variants = {'av-561611': '14%', 'av-561612': '12,5%', 'av-184967': '14%', 'av-505007': '11,5%'}
 catalog_links = set()
 for p in OUT.glob("catalog*.html"):
     catalog_links.update(re.findall(r'href="(drink-[^"?]+\.html)', p.read_text(encoding="utf-8")))
@@ -42,6 +65,11 @@ for item in export["records"]:
     html = (OUT / page_name(row[0])).read_text(encoding="utf-8")
     visible = unescape(re.sub(r"<script\b.*?</script>", "", html, flags=re.S))
     assert row[3] in visible
+    if row[0] in variants:
+        heading = row[3] + ' ' + variants[row[0]]
+        assert item["name"] == row[3]
+        assert f'<h1>{heading}</h1>' in visible and f'<title>{heading} — ' in visible
+        assert f'<meta name="description" content="{heading} — ' in visible
     maximum = data['nonalcoholic'].get(row[0], {}).get('abv_max')
     if maximum is not None:
         assert item["abv_max"] == maximum
@@ -63,6 +91,8 @@ for item in export["records"]:
     graph = json.loads(schemas[0])["@graph"]
     assert graph[0]["citation"] == [ref["url"] for ref in item["sources"]]
     assert graph[0]["url"] == item["url"]
+    if row[0] in variants:
+        assert graph[0]["name"].startswith(heading + ' — ')
     assert "offers" not in schemas[0] and "aggregateRating" not in schemas[0]
 for url in urls:
     path = OUT / (url.removeprefix(BASE) or "index.html")

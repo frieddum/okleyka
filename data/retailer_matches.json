@@ -895,7 +895,7 @@
   },
   {
     "record_id": "rfa-7f582cd0e2b9",
-    "expected_name": "Сидр Сидр ALSKA passionfruit and apple",
+    "expected_name": "Сидр ALSKA passionfruit and apple",
     "network": "Азбука вкуса",
     "checked_at": "2026-10-26"
   },
@@ -1207,7 +1207,7 @@
   },
   {
     "record_id": "rfa-f108ca4c4ff2",
-    "expected_name": "Пиво Пиво Trappistes Rochefort Triple Extra",
+    "expected_name": "Пиво Trappistes Rochefort Triple Extra",
     "network": "Азбука вкуса",
     "checked_at": "2026-10-26"
   },
@@ -1231,7 +1231,7 @@
   },
   {
     "record_id": "rfa-fa9927a61e24",
-    "expected_name": "Пиво Пиво Trappistes Rochefort 8",
+    "expected_name": "Пиво Trappistes Rochefort 8",
     "network": "Азбука вкуса",
     "checked_at": "2026-10-26"
   },
@@ -3822,18 +3822,6 @@
     "checked_at": "2026-11-18"
   },
   {
-    "record_id": "alk-na-6369",
-    "expected_name": "Kasteel Rouge 0.0",
-    "network": "METRO",
-    "checked_at": "2026-11-18"
-  },
-  {
-    "record_id": "alk-na-6369",
-    "expected_name": "Kasteel Rouge 0.0",
-    "network": "Калейдоскоп напитков мира",
-    "checked_at": "2026-11-18"
-  },
-  {
     "record_id": "alk-na-93715",
     "expected_name": "Mucho Más Tinto 0,0",
     "network": "BestWine24",
@@ -4540,5 +4528,65 @@
     "expected_name": "Licor 43 Original",
     "network": "Мои Винотеки",
     "checked_at": "2026-12-12"
+  },
+  {
+    "record_id": "na-abrau-light-zero-rose",
+    "expected_name": "Абрау Лайт Зеро — розовое полусладкое",
+    "network": "Яндекс Лавка",
+    "checked_at": "2026-12-27"
+  },
+  {
+    "record_id": "na-abrau-light-zero-rose",
+    "expected_name": "Абрау Лайт Зеро — розовое полусладкое",
+    "network": "Самокат",
+    "checked_at": "2026-12-27"
+  },
+  {
+    "record_id": "na-vina-albali-sparkling-white",
+    "expected_name": "Viña Albali Sparkling White — безалкогольное",
+    "network": "Самокат",
+    "checked_at": "2026-12-27"
+  },
+  {
+    "record_id": "alk-na-142188",
+    "expected_name": "Corona Cero 0.0",
+    "network": "Самокат",
+    "checked_at": "2026-12-27"
+  },
+  {
+    "record_id": "alk-na-9797",
+    "expected_name": "Stella Artois Безалкогольное",
+    "network": "Самокат",
+    "checked_at": "2026-12-27"
+  },
+  {
+    "record_id": "na-zhiguli-barnoe",
+    "expected_name": "Жигули Барное — безалкогольное",
+    "network": "Самокат",
+    "checked_at": "2026-12-27"
+  },
+  {
+    "record_id": "na-baltika-0",
+    "expected_name": "Балтика №0 — безалкогольное",
+    "network": "Самокат",
+    "checked_at": "2026-12-27"
+  },
+  {
+    "record_id": "7eacf7fe73",
+    "expected_name": "Светлое пиво фильтрованное Bakalar 0.5% 500мл",
+    "network": "Самокат",
+    "checked_at": "2026-12-27"
+  },
+  {
+    "record_id": "na-baltika-0-ipa",
+    "expected_name": "Балтика №0 IPA — безалкогольное",
+    "network": "Самокат",
+    "checked_at": "2026-12-27"
+  },
+  {
+    "record_id": "na-abrau-light-zero-white",
+    "expected_name": "Абрау Лайт Зеро — белое полусладкое",
+    "network": "Самокат",
+    "checked_at": "2026-12-27"
   }
 ]

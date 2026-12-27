@@ -11,6 +11,7 @@
     'Найти сеть…':'Find a retailer…', 'Найти страну…':'Find a country…', 'Нет совпадений':'No matches',
     'Все статусы':'All statuses',
     'Есть в другом разделе':'Found in another section',
+    'В этом разделе нашлись только похожие названия.':'Only similar names were found in this section.',
     'Посмотреть безалкогольные напитки':'See alcohol-free drinks',
     'Искать в основном справочнике':'Search the main directory',
     'Для этого запроса есть совпадения в разделе «Безалкогольное».':'This search matches entries in the alcohol-free section.',

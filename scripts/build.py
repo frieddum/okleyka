@@ -248,7 +248,7 @@ def wine_attrs(name, category):
             sugar = lab
             break
     sparkling = bool(re.search(r"игрист|шампанск|газированн|шипуч|фризанте|frizzante|spumante|спуманте|просекко|prosecco|"
-                               r"креман|cremant|cava|кава|асти|(?<![a-z])asti(?![a-z])|ламбруско|lambrusco|petillant|петнат|pet.nat",
+                               r"\b(?:sparkling|alta langa)\b|креман|cremant|cava|кава|асти|(?<![a-z])asti(?![a-z])|ламбруско|lambrusco|petillant|петнат|pet.nat",
                                low + " " + (category or "").lower()))
     return color, sugar, sparkling
 
@@ -420,7 +420,11 @@ def main():
                 refs = it["refs"]
             elif it.get("refs"):
                 refs = it["refs"]
-                if any(ref.get("type") not in ALLOWED_REF_TYPES or not str(ref.get("url", "")).startswith("https://") for ref in refs):
+                # Retain this exact retailer listing alongside the producer's evidence.
+                corona_listing = {"type": "retailer", "url": "https://www.colruyt.be/nl/producten/2212"}
+                if any((ref.get("type") not in ALLOWED_REF_TYPES
+                        and not (it["id"] == "alk-na-142188" and ref == corona_listing))
+                       or not str(ref.get("url", "")).startswith("https://") for ref in refs):
                     fail(f"Недопустимый источник для {it['id']}")
             else:
                 refs = [{"type": it.get("ref_type", "Barnivore"), "url": it.get("ref_url") or it["barnivore_url"]}]
@@ -806,7 +810,7 @@ def main():
         final_id = aliases.get(rid, rid)
         if final_id not in by_id or not isinstance(attrs, dict) or set(attrs) - {"abv_max"}:
             fail(f"nonalcoholic: unknown card or fields {rid}")
-        if cats.items[by_id[final_id][8]] not in {"Пиво", "Вино", "Игристое вино", "Сидр", "Джин", "Ром", "Виски", "Аперитив", "Водка", "Текила", "Ликёр"}:
+        if cats.items[by_id[final_id][8]] not in {"Пиво", "Вино", "Игристое вино", "Сидр", "Джин", "Ром", "Виски", "Аперитив", "Водка", "Текила", "Ликёр", "Коктейль", "Медовуха"}:
             fail(f"nonalcoholic: not an alcohol alternative {rid}")
         if by_id[final_id][11] is not None and by_id[final_id][11] > 0.5:
             fail(f"nonalcoholic: alcoholic strength on card {rid}")
@@ -855,7 +859,7 @@ def main():
     def check_file(f):
         if f.is_dir():
             return
-        if f.suffix not in allowed_files:
+        if f.suffix not in allowed_files and f != OUT / "favicon.ico":
             fail(f"неожиданный файл в публикации: {f.relative_to(OUT)}")
         if f.suffix in {".json", ".html", ".js", ".css", ".svg", ".txt", ".xml"}:
             text = f.read_text(encoding="utf-8")

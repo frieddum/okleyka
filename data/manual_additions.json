@@ -22515,12 +22515,12 @@
   },
   {
    "id": "mt-1c2f940b33",
-   "name": "Ликер Angostura Orange Bitters, 0.1л",
+   "name": "Angostura Orange Bitters",
    "company": "Angostura",
-   "category": "Аперитив",
-   "country": "США",
-   "volume_ml": null,
-   "abv": null,
+   "category": "Ликёр",
+   "country": "Тринидад и Тобаго",
+   "volume_ml": 100,
+   "abv": 28,
    "status": "vegan",
    "rationale": "По ответу производителя (2017-08), учтённому Barnivore, продукт не использует продукты животного происхождения.",
    "scope": [],
@@ -24888,7 +24888,8 @@
     "Только эта версия напитка; проверено по официальному каталогу 27.10.2026."
    ],
    "volume_ml": 500.0,
-   "abv": 35
+   "abv": 35,
+   "reviewed_at": "2026-10-27"
   },
   {
    "id": "reply-tat-62b4d44330f7",
@@ -24911,7 +24912,8 @@
    "rationale": "В официальном каталоге Татспиртпрома для этой версии прямо указан мёд. Она не перечислена среди исключений в письме от 26.10.2026, но описание конкретного состава не позволяет считать её веганской.",
    "scope": [
     "Только эта версия напитка; проверено по официальному каталогу 27.10.2026."
-   ]
+   ],
+   "reviewed_at": "2026-10-27"
   },
   {
    "id": "domashnyaya-kollekciya-osobaya",
@@ -25035,59 +25037,19 @@
    ]
   },
   {
-   "id": "alk-na-6369",
-   "name": "Kasteel Rouge 0.0",
-   "company": "Kasteel Brouwerij Vanhonsebrouck",
-   "category": "Пиво",
-   "country": "Бельгия",
-   "status": "vegan",
-   "rationale": "Beer Gonzo отмечает Kasteel Rouge 0.0 как веганское пиво.",
-   "scope": [],
-   "ref_type": "retailer",
-   "ref_url": "https://www.beergonzo.co.uk/buy/beer/castle-brewery-kasteel-rouge-00-af-p12407",
-   "reviewed_at": "2026-11-18",
-   "volume_ml": 330,
-   "chains": [
-    {
-     "network": "Алкотека",
-     "checked_at": "2026-11-18"
-    }
-   ],
-   "abv": 0
-  },
-  {
-   "id": "alk-na-6375",
-   "name": "Kasteel Tropical 0.0",
-   "company": "Kasteel Brouwerij Vanhonsebrouck",
-   "category": "Пиво",
-   "country": "Бельгия",
-   "status": "vegan",
-   "rationale": "The Alcohol Free Co отмечает Kasteel Tropical 0.0 как веганское пиво.",
-   "scope": [],
-   "ref_type": "retailer",
-   "ref_url": "https://thealcoholfreeco.co.uk/products/kasteel-alcohol-free-tropical-0-0-non-alcoholic-beer",
-   "reviewed_at": "2026-11-18",
-   "volume_ml": 330,
-   "chains": [
-    {
-     "network": "Алкотека",
-     "checked_at": "2026-11-18"
-    }
-   ],
-   "abv": 0
-  },
-  {
    "id": "alk-na-142188",
    "name": "Corona Cero 0.0",
    "company": "AB InBev",
    "category": "Пиво",
    "country": "Бельгия",
    "status": "vegan",
-   "rationale": "Colruyt отмечает Corona Cero 0.0 как веганское пиво.",
-   "scope": [],
+   "rationale": "В июне 2016 года InBev сообщила, что её пиво подходит веганам. В бельгийском каталоге Colruyt отметка о пригодности для веганов есть у самой Corona Cero 0.0.",
+   "scope": [
+    "Бельгийская Corona Cero 0.0. Ответ InBev относится к пиву компании в целом."
+   ],
    "ref_type": "retailer",
    "ref_url": "https://www.colruyt.be/nl/producten/2212",
-   "reviewed_at": "2026-11-18",
+   "reviewed_at": "2026-12-27",
    "volume_ml": 330,
    "chains": [
     {
@@ -25095,7 +25057,23 @@
      "checked_at": "2026-11-18"
     }
    ],
-   "abv": 0
+   "abv": 0,
+   "refs": [
+    {
+     "type": "Barnivore",
+     "url": "https://www.barnivore.com/beer/29/InBev"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.ab-inbev.be/fr/coronacero"
+    },
+    {
+     "type": "retailer",
+     "url": "https://www.colruyt.be/nl/producten/2212"
+    }
+   ],
+   "evidence_date": "2016-06",
+   "evidence_date_precision": "month"
   },
   {
    "id": "alk-na-80113",
@@ -25371,7 +25349,7 @@
    "category": "Игристое вино",
    "country": "Россия",
    "status": "vegan",
-   "rationale": "Vegan Russian включил этот напиток в раздел веганских вин. Редакция сообщает, что проверяет технологию производства, в том числе осветление и фильтрацию.",
+   "rationale": "Производитель подтвердил, что в безалкогольной линейке «Абрау Лайт» не используют продукты животного происхождения. Это касается и производства концентрированного виноградного сусла и сухого белого вина для этих напитков.",
    "scope": [
     "Только белый полусладкий Abrau Light Zero. В составе указаны виноградное сусло и сухое белое вино."
    ],
@@ -25395,7 +25373,7 @@
    ],
    "evidence_date": "2024-12",
    "evidence_date_precision": "month",
-   "reviewed_at": "2026-12-12",
+   "reviewed_at": "2026-12-27",
    "chains": [
     {
      "network": "Магнит",
@@ -25410,7 +25388,7 @@
    "category": "Игристое вино",
    "country": "Россия",
    "status": "vegan",
-   "rationale": "Vegan Russian включил этот напиток в раздел веганских вин. Редакция сообщает, что проверяет технологию производства, в том числе осветление и фильтрацию.",
+   "rationale": "Производитель подтвердил, что в безалкогольной линейке «Абрау Лайт» не используют продукты животного происхождения. Это касается и производства концентрированного виноградного сусла и сухого белого вина для этих напитков.",
    "scope": [
     "Только розовый полусладкий Abrau Light Zero. В составе указаны сухое белое вино, виноградное сусло, сок чёрной моркови и экстракт сафлора."
    ],
@@ -25430,7 +25408,793 @@
    ],
    "evidence_date": "2024-12",
    "evidence_date_precision": "month",
-   "reviewed_at": "2026-12-12",
+   "reviewed_at": "2026-12-27",
+   "chains": []
+  },
+  {
+   "id": "na-drinksome-semi",
+   "name": "Drinksome Semi-Sweet Sparkling Wine",
+   "company": "ООО «Дринксом»",
+   "category": "Игристое вино",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "Drinksome отмечает обе версии этого вина как подходящие веганам и указывает 0% алкоголя для банки 330 мл и бутылки 750 мл.",
+   "scope": [],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://drinksome.ru/products/semi-sweet-sparkling-wine"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://drinksome.ru/products/semi-sweet-sparkling-wine-750"
+    }
+   ],
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-27",
+   "volume_ml": 750,
+   "abv": 0,
+   "chains": [
+    {
+     "network": "Яндекс Лавка",
+     "checked_at": "2026-12-27"
+    },
+    {
+     "network": "Самокат",
+     "checked_at": "2026-12-27"
+    }
+   ],
+   "sugar": "Полусладкое",
+   "color": "Белое"
+  },
+  {
+   "id": "na-drinksome-dry",
+   "name": "Drinksome Dry Sparkling Wine",
+   "company": "ООО «Дринксом»",
+   "category": "Игристое вино",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "Drinksome отмечает обе версии этого вина как подходящие веганам и указывает 0% алкоголя для банки 330 мл и бутылки 750 мл.",
+   "scope": [],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://drinksome.ru/products/dry-sparkling-wine-can"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://drinksome.ru/products/dry-sparkling-wine"
+    }
+   ],
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-27",
+   "volume_ml": 330,
+   "abv": 0,
+   "chains": [
+    {
+     "network": "Яндекс Лавка",
+     "checked_at": "2026-12-27"
+    }
+   ],
+   "sugar": "Сухое",
+   "color": "Белое"
+  },
+  {
+   "id": "na-drinksome-cab",
+   "name": "Drinksome Cabernet Sauvignon",
+   "company": "ООО «Дринксом»",
+   "category": "Вино",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "На странице этого напитка Drinksome есть отметка «Веганам». Производитель указывает 0% алкоголя.",
+   "scope": [],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://drinksome.ru/products/cabernet-sauvignon"
+    }
+   ],
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-27",
+   "volume_ml": 750,
+   "abv": 0,
+   "chains": [
+    {
+     "network": "Яндекс Лавка",
+     "checked_at": "2026-12-27"
+    }
+   ],
+   "color": "Красное",
+   "sugar": "Полусухое"
+  },
+  {
+   "id": "na-drinksome-rossini",
+   "name": "Drinksome Rossini",
+   "company": "ООО «Дринксом»",
+   "category": "Коктейль",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "На странице этого напитка Drinksome есть отметка «Веганам». Производитель указывает 0% алкоголя.",
+   "scope": [],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://drinksome.ru/products/rossini"
+    }
+   ],
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-27",
+   "volume_ml": 330,
+   "abv": 0,
+   "chains": [
+    {
+     "network": "Яндекс Лавка",
+     "checked_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "na-drinksome-tonic",
+   "name": "Drinksome Italian Orange Spritz & Tonic",
+   "company": "ООО «Дринксом»",
+   "category": "Коктейль",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "На странице этого напитка Drinksome есть отметка «Веганам». Производитель указывает 0% алкоголя.",
+   "scope": [
+    "Готовый коктейль с тоником в банке 330 мл."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://drinksome.ru/products/italian-orange-spritz-tonic"
+    }
+   ],
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-27",
+   "volume_ml": 330,
+   "abv": 0,
+   "chains": [
+    {
+     "network": "Яндекс Лавка",
+     "checked_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "na-drinksome-premium",
+   "name": "Drinksome Bellini Premium",
+   "company": "ООО «Дринксом»",
+   "category": "Коктейль",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "На странице этого напитка Drinksome есть отметка «Веганам». Производитель указывает 0% алкоголя.",
+   "scope": [
+    "Бутылка 750 мл с пюре белого персика."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://drinksome.ru/products/bellini-premium"
+    }
+   ],
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-27",
+   "volume_ml": 750,
+   "abv": 0,
+   "chains": [
+    {
+     "network": "Яндекс Лавка",
+     "checked_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "na-drinksome-vodka",
+   "name": "Drinksome Pure Russian Vodka",
+   "company": "ООО «Дринксом»",
+   "category": "Водка",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "На странице этого напитка Drinksome есть отметка «Веганам». Производитель указывает 0% алкоголя.",
+   "scope": [],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://drinksome.ru/products/pure-russian-vodka"
+    }
+   ],
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-27",
+   "volume_ml": 700,
+   "abv": 0,
+   "chains": [
+    {
+     "network": "Яндекс Лавка",
+     "checked_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "na-drinksome-spritz",
+   "name": "Drinksome Italian Orange Spritz",
+   "company": "ООО «Дринксом»",
+   "category": "Аперитив",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "На странице этого напитка Drinksome есть отметка «Веганам». Производитель указывает 0% алкоголя.",
+   "scope": [
+    "Безалкогольный аперитив в бутылке 700 мл."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://drinksome.ru/products/italian-orange-spritz"
+    }
+   ],
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-27",
+   "volume_ml": 700,
+   "abv": 0,
+   "chains": [
+    {
+     "network": "Яндекс Лавка",
+     "checked_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "na-drinksome-rum",
+   "name": "Drinksome Pirate Dark Rum",
+   "company": "ООО «Дринксом»",
+   "category": "Ром",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "На странице этого напитка Drinksome есть отметка «Веганам». Производитель указывает 0% алкоголя.",
+   "scope": [],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://drinksome.ru/products/pirate-dark-rum"
+    }
+   ],
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-27",
+   "volume_ml": 700,
+   "abv": 0,
+   "chains": [
+    {
+     "network": "Яндекс Лавка",
+     "checked_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "na-drinksome-bellini",
+   "name": "Drinksome Bellini",
+   "company": "ООО «Дринксом»",
+   "category": "Коктейль",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "На странице этого напитка Drinksome есть отметка «Веганам». Производитель указывает 0% алкоголя.",
+   "scope": [
+    "Банка 330 мл с концентратами виноградного и персикового соков."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://drinksome.ru/products/bellini"
+    }
+   ],
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-27",
+   "volume_ml": 330,
+   "abv": 0,
+   "chains": [
+    {
+     "network": "Яндекс Лавка",
+     "checked_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "na-becks-blue-de",
+   "name": "Beck’s Blue",
+   "company": "Brauerei Beck & Co.",
+   "category": "Пиво",
+   "country": "Германия",
+   "status": "vegan",
+   "rationale": "Beck’s подтверждает, что само пиво подходит веганам.",
+   "scope": [
+    "Немецкая версия Beck’s Blue."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.becks.de/faq"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.becks.de/unsere-biere"
+    }
+   ],
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-27",
+   "volume_ml": 330,
+   "abv": null,
+   "chains": [
+    {
+     "network": "Самокат",
+     "checked_at": "2026-12-27"
+    }
+   ],
+   "packaging": "Для этикеток на части бутылок производитель использует клей с молочным белком казеином."
+  },
+  {
+   "id": "na-warsteiner-fresh",
+   "name": "Warsteiner Fresh 0.0",
+   "company": "Warsteiner Brauerei",
+   "category": "Пиво",
+   "country": "Германия",
+   "status": "vegan",
+   "rationale": "В июле 2018 года Warsteiner сообщила, что не использует животные компоненты при варке и фильтрации пива. Это общий ответ пивоварни.",
+   "scope": [
+    "Немецкое безалкогольное Fresh без фруктовых добавок, в банке."
+   ],
+   "refs": [
+    {
+     "type": "Barnivore",
+     "url": "https://www.barnivore.com/beer/177/warsteiner"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.warsteiner.com/our-beer/warsteiner-premium-fresh/"
+    }
+   ],
+   "evidence_date": "2018-07",
+   "evidence_date_precision": "month",
+   "reviewed_at": "2026-12-27",
+   "volume_ml": 500,
+   "abv": 0,
+   "chains": [
+    {
+     "network": "Самокат",
+     "checked_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "na-konix-moose-just-moose",
+   "name": "Konix Brewery Moose, Just Moose",
+   "company": "ООО «Коникс Бревери»",
+   "category": "Пиво",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "По ответу Konix за январь 2020 года, при осветлении и фильтрации пива не используют животные продукты. В составе Moose, Just Moose указаны вода, ячменный солод, хмель и дрожжи.",
+   "scope": [
+    "Безалкогольный Moose, Just Moose. Общий ответ относится к производству Konix. Для контрактных партий «Визита» и «Пиватома» технология отдельно не подтверждена."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/konix-brewery/"
+    }
+   ],
+   "evidence_date": "2020-01",
+   "evidence_date_precision": "month",
+   "reviewed_at": "2026-12-27",
+   "volume_ml": 450,
+   "abv": null,
+   "chains": [
+    {
+     "network": "Самокат",
+     "checked_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "na-mjolnir-blackcurrant",
+   "name": "Mjolnir — безалкогольная медовуха с соком чёрной смородины",
+   "company": "ООО «Медоварня Традиции Предков»",
+   "category": "Медовуха",
+   "country": "Россия",
+   "status": "nonvegan",
+   "rationale": "В составе безалкогольной медовухи с соком чёрной смородины указан мёд.",
+   "scope": [],
+   "ref_type": "retailer",
+   "ref_url": "https://okleika.win/ingredients.html#mjolnir",
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-27",
+   "volume_ml": 500,
+   "abv": 0,
+   "chains": [
+    {
+     "network": "Самокат",
+     "checked_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "santo-stefano-raspberry-coconut",
+   "name": "Santo Stefano — эмульсионный ликёр «Малина-кокос» 18,5%",
+   "company": "АО «Евразийская алкогольная группа»",
+   "category": "Ликёр",
+   "country": "Россия",
+   "status": "nonvegan",
+   "rationale": "В сливочной основе есть сливки и молочный белок. Малиновый цвет ликёру придаёт кармин (Е120), краситель из насекомых.",
+   "scope": [],
+   "ref_type": "retailer",
+   "ref_url": "https://okleika.win/ingredients.html#raspberry",
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-27",
+   "volume_ml": 500,
+   "abv": 18.5,
+   "chains": [],
+   "retail_optional": true
+  },
+  {
+   "id": "santo-stefano-chocolate-hazelnut",
+   "name": "Santo Stefano — эмульсионный ликёр «Шоколад-фундук» 18,5%",
+   "company": "АО «Евразийская алкогольная группа»",
+   "category": "Ликёр",
+   "country": "Россия",
+   "status": "nonvegan",
+   "rationale": "В составе сливочной основы этого ликёра указаны сливки и молочный белок.",
+   "scope": [],
+   "ref_type": "retailer",
+   "ref_url": "https://okleika.win/ingredients.html#chocolate",
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-27",
+   "volume_ml": 500,
+   "abv": 18.5,
+   "chains": [],
+   "retail_optional": true
+  },
+  {
+   "id": "na-baltika-0-slivochnoe",
+   "name": "Балтика 0 Сливочное — безалкогольное",
+   "company": "Балтика",
+   "category": "Пиво",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "По общему ответу «Балтики», при производстве пива, пивных и безалкогольных напитков компания не использует животные компоненты. В составе этого сорта таких ингредиентов нет.",
+   "scope": [
+    "Безалкогольный пивной напиток в банке 330 мл. В составе нет молока и сливок. Пригодность ароматизатора для веганов проверили отдельно."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/baltika/"
+    },
+    {
+     "type": "Barnivore",
+     "url": "https://www.barnivore.com/beer/1427/Baltika-Breweries"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://corporate.baltika.ru/products/catalog/baltika/baltika-bezalkogolnoe-slivochnoe/"
+    }
+   ],
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-27",
+   "volume_ml": 330,
+   "abv": null,
+   "chains": [
+    {
+     "network": "Самокат",
+     "checked_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "na-baltika-brew-antilager-kolsch",
+   "name": "Балтика Brew Антилагер Кёльш 0.0",
+   "company": "Балтика",
+   "category": "Пиво",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "По общему ответу «Балтики», при производстве пива, пивных и безалкогольных напитков компания не использует животные компоненты. В составе этого сорта таких ингредиентов нет.",
+   "scope": [
+    "Только безалкогольная версия 0.0 с ячменным и пшеничным солодом в бутылке 440 мл. Для версии 5,3% это решение не действует."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/baltika/"
+    },
+    {
+     "type": "Barnivore",
+     "url": "https://www.barnivore.com/beer/1427/Baltika-Breweries"
+    }
+   ],
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-27",
+   "volume_ml": 440,
+   "abv": 0,
+   "chains": [
+    {
+     "network": "Самокат",
+     "checked_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "na-baltika-0-light",
+   "name": "Балтика №0 Лёгкое — безалкогольное",
+   "company": "Балтика",
+   "category": "Пиво",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "По общему ответу «Балтики», при производстве пива, пивных и безалкогольных напитков компания не использует животные компоненты. В составе этого сорта таких ингредиентов нет.",
+   "scope": [
+    "Лёгкое в бутылке 330 мл со светлым и карамельным ячменным солодом."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/baltika/"
+    },
+    {
+     "type": "Barnivore",
+     "url": "https://www.barnivore.com/beer/1427/Baltika-Breweries"
+    }
+   ],
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-27",
+   "volume_ml": 330,
+   "abv": null,
+   "chains": [
+    {
+     "network": "Самокат",
+     "checked_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "na-baltika-0-wheat",
+   "name": "Балтика №0 Пшеничное нефильтрованное",
+   "company": "Балтика",
+   "category": "Пиво",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "По общему ответу «Балтики», при производстве пива, пивных и безалкогольных напитков компания не использует животные компоненты. В составе этого сорта таких ингредиентов нет.",
+   "scope": [
+    "Безалкогольное пшеничное в банке 450 мл. В составе есть пшеничный и ячменный солод."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/baltika/"
+    },
+    {
+     "type": "Barnivore",
+     "url": "https://www.barnivore.com/beer/1427/Baltika-Breweries"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://corporate.baltika.ru/products/catalog/baltika/baltika-0-pshenichnoe-nefiltrovannoe/"
+    }
+   ],
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-27",
+   "volume_ml": 450,
+   "abv": null,
+   "chains": [
+    {
+     "network": "Самокат",
+     "checked_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "na-zatecky-gus",
+   "name": "Žatecký Gus 0.0",
+   "company": "Балтика",
+   "category": "Пиво",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "По общему ответу «Балтики», при производстве пива, пивных и безалкогольных напитков компания не использует животные компоненты. В составе этого сорта таких ингредиентов нет.",
+   "scope": [
+    "Безалкогольная версия с солодовым экстрактом в банке 450 мл российского производства."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/baltika/"
+    },
+    {
+     "type": "Barnivore",
+     "url": "https://www.barnivore.com/beer/1427/Baltika-Breweries"
+    }
+   ],
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-27",
+   "volume_ml": 450,
+   "abv": 0,
+   "chains": [
+    {
+     "network": "Самокат",
+     "checked_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "na-krone-blanche",
+   "name": "Krone Blanche Bière Alcohol Free",
+   "company": "Балтика",
+   "category": "Пиво",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "По общему ответу «Балтики», при производстве пива, пивных и безалкогольных напитков компания не использует животные компоненты. В составе этого сорта таких ингредиентов нет.",
+   "scope": [
+    "Только безалкогольное Blanche с цитрусовой кожурой и кориандром, бутылка 450 мл."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/baltika/"
+    },
+    {
+     "type": "Barnivore",
+     "url": "https://www.barnivore.com/beer/1427/Baltika-Breweries"
+    }
+   ],
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-27",
+   "volume_ml": 450,
+   "abv": null,
+   "chains": [
+    {
+     "network": "Самокат",
+     "checked_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "na-tonys-garret-strawberry-guava",
+   "name": "Tony’s Garret Hard Strawberry-Guava Non-Alcoholic",
+   "company": "Балтика",
+   "category": "Пиво",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "По общему ответу «Балтики», при производстве пива, пивных и безалкогольных напитков компания не использует животные компоненты. В составе этого сорта таких ингредиентов нет.",
+   "scope": [
+    "Безалкогольная версия в бутылке 400 мл. В составе указаны соки чёрной моркови, гуавы и клубники."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/baltika/"
+    },
+    {
+     "type": "Barnivore",
+     "url": "https://www.barnivore.com/beer/1427/Baltika-Breweries"
+    }
+   ],
+   "evidence_date": null,
+   "evidence_date_precision": "undated",
+   "reviewed_at": "2026-12-27",
+   "volume_ml": 400,
+   "abv": null,
+   "chains": [
+    {
+     "network": "Самокат",
+     "checked_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "na-pabst-blue-ribbon-best-select",
+   "name": "Pabst Blue Ribbon Best Select Alcohol Free",
+   "company": "Московская пивоваренная компания",
+   "category": "Пиво",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "МПК сообщила, что её пиво и пивные напитки не содержат животных компонентов. Для фильтрации используют мембраны и кизельгур. В составе этого пива указаны вода, ячменный солод и хмелепродукты.",
+   "scope": [
+    "Российская безалкогольная версия МПК, 440 мл. Ответ пивоварни опубликован в июне 2021 года и относится к производству в целом."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/beer-from-moscow-brewing-company/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://mosbrew.ru/brands/300/"
+    }
+   ],
+   "evidence_date": "2021-06",
+   "evidence_date_precision": "month",
+   "reviewed_at": "2026-12-27",
+   "volume_ml": 440,
+   "abv": 0,
+   "chains": [
+    {
+     "network": "Самокат",
+     "checked_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "na-khoffner-v-ritme-lager",
+   "name": "Khoffner «В ритме» Lager × Mint Running Club",
+   "company": "ООО «Хоффнер»",
+   "category": "Пиво",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "В декабре 2021 года Khoffner сообщила, что не фильтрует пиво и не использует животные жиры, ферменты и мёд. В составе лагера указаны вода, ячменный солод, хмель, дрожжи и сорбат калия.",
+   "scope": [
+    "Только безалкогольный лагер 450 мл. В некоторых других сортах пивоварни есть лактоза."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/bear-khoffner/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.khoffner.ru/vritme-lager"
+    }
+   ],
+   "evidence_date": "2021-12",
+   "evidence_date_precision": "month",
+   "reviewed_at": "2026-12-27",
+   "volume_ml": 450,
+   "abv": null,
+   "chains": [
+    {
+     "network": "Самокат",
+     "checked_at": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "na-estrella-damm-00",
+   "name": "Estrella Damm 0.0",
+   "company": "S.A. Damm",
+   "category": "Пиво",
+   "country": "Испания",
+   "status": "vegan",
+   "rationale": "В сентябре 2020 года Damm подтвердила, что пиво компании подходит веганам, и назвала два исключения. Estrella в их число не входила. В составе версии 0.0 указаны вода, ячменный солод, рис, хмель и дрожжи.",
+   "scope": [
+    "Только Estrella Damm 0.0 производства S.A. Damm, Испания."
+   ],
+   "refs": [
+    {
+     "type": "Barnivore",
+     "url": "https://www.barnivore.com/beer/2163/s-a-damm"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.damm.com/en/cervesa/estrella-damm-0-0"
+    }
+   ],
+   "evidence_date": "2020-09",
+   "evidence_date_precision": "month",
+   "reviewed_at": "2026-12-27",
+   "volume_ml": null,
+   "abv": 0,
    "chains": []
   }
  ]

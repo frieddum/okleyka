@@ -309,5 +309,12 @@
       "rfa-5419020154d3"
     ],
     "reason": "Paulaner Hefe-Weissbier Alkoholfrei and Non-Alcoholic are translations of the same older expression. The explicitly labelled Weissbier 0.0 is kept separate."
+  },
+  {
+    "keep": "177ea687a1",
+    "remove": [
+      "57fe84ed68"
+    ],
+    "reason": "Identical Cinzano Bianco, 15%, 500 ml at Diksi. The longer title only adds store search text."
   }
 ]
