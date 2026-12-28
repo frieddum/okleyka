@@ -6,7 +6,7 @@ from html import unescape
 from producer_directory import company_name, entries, render_index
 ROOT = Path(__file__).resolve().parent.parent
 rows = entries(ROOT / 'data/producer_replies.json', ROOT / 'data/vlabel_additions.json')
-assert len(rows) == len({r['page'] for r in rows}) == 21
+assert len(rows) == len({r['page'] for r in rows}) == 23
 assert any(r['page'] == 'santo-stefano.html' and r['kind'] == 'existing' for r in rows)
 assert company_name('ОАО «Компания»') == 'Компания'
 assert company_name('АО «Завод»') == 'Завод'
@@ -43,5 +43,23 @@ for row in rows:
         for item in own:
             assert item['ref_url'] in unescape(detail)
             assert all(scope in unescape(detail) for scope in item['scope'])
-print('Producer index: clean names; 21 detail pages; all V-Label links and scopes preserved')
+verified = json.loads((ROOT / '_site/data/verified.json').read_text(encoding='utf8'))
+# A scoped, dated summary must be reachable in both directions. No original mail is linked.
+for producer, rid, price_scale in (
+        ('bosio-family-estates.html', 'na-bruni-zero-sparkling', 'na_sparkling'),
+        ('peter-mertes.html', 'na-deinhard-green-label-riesling', 'na_wine')):
+    assert f'href="{producer}"' in index
+    body = (ROOT / '_site' / producer).read_text(encoding='utf8')
+    record = next(r for r in catalog if r['id'] == rid)
+    assert record['status'] == 'vegan' and record['nonalcoholic']
+    assert record['assessment']['evidence_date'] == '2026-12-28'
+    assert record['sources'] == [{'type': 'producer_reply', 'url': 'https://okleika.win/' + producer}]
+    assert record['name'] in unescape(body).split('pill st st-v')[0]
+    assert set(re.findall(r'\?id=([^"]+)', body)) == {rid}
+    assert 'Оригинал ответа' not in body and 'mail.google' not in body and 'mailto:' not in body
+    if producer == 'peter-mertes.html':
+        assert all(name in body for name in ('Free Pass', 'Simply 0', 'Maybach'))
+    assert verified['price_levels'][rid]['scale'] == price_scale
+
+print('Producer index: clean names; 23 detail pages; all V-Label links and scopes preserved')
 

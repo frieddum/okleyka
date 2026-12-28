@@ -6,6 +6,8 @@ from html import escape
 from producer_replies import load_replies, render_directory
 
 KNOWN = {
+    'Bosio Family Estates': ('Bosio Family Estates', 'bosio-family-estates.html'),
+    'Peter Mertes KG': ('Peter Mertes KG', 'peter-mertes.html'),
     'Альянс-1892': ('Альянс-1892', 'alliance-1892.html'),
     'ООО «Опытный завод «НИВА»': ('НИВА', 'niva.html'),
     'Ragnaud-Sabourin': ('Ragnaud-Sabourin', 'ragnaud-sabourin.html'),

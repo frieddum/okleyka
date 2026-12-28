@@ -79,7 +79,7 @@ def render_directory(path, site, translations, company_filter=None):
         for key, reply in replies:
             items = [item for item in data["items"] if item["reply_id"] == key]
             # Every product-specific reply identifies its products before the verdict.
-            title = " · ".join(item["name"] for item in items) if len(replies) > 1 else ""
+            title = " · ".join(item["name"] for item in items) if len(replies) > 1 or len(items) == 1 else ""
             visible = [company, reply["rationale"], *reply["scope"], *(i["name"] for i in items)]
             for value in visible:
                 if re.search(r"[А-Яа-яЁё]", value) and value not in translations:

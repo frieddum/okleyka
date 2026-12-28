@@ -21733,5 +21733,17 @@
     "volume_ml": 440,
     "observed_at": "2026-12-28",
     "market_estimate": true
+  },
+  "na-bruni-zero-sparkling": {
+    "level": 3,
+    "scale": "na_sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "na-deinhard-green-label-riesling": {
+    "level": 3,
+    "scale": "na_wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
   }
 }
