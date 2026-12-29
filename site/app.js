@@ -752,7 +752,7 @@
       const dates = [['Дата подтверждения источника', a.evidence_date], ['Дата проверки записи', a.reviewed_at]]
         .filter(([, value]) => value)
         .map(([label, value]) => `<span>${tr(label)} · <time datetime="${esc(value)}">${esc(dateLabel(value))}</time></span>`);
-      html += `<div class="source">${src.length ? `<div><span>Источник:</span> ${src.join(', ')}</div>` : '<div>Публичная ссылка на исходный ответ отсутствует.</div>'}
+      html += `<div class="source">${src.length ? `<div><span>Источник:</span> ${src.join(', ')}</div>` : posts.length ? '' : '<div>Публичная ссылка на исходный ответ отсутствует.</div>'}
         <div class="evidence-dates">${dates.join('')}</div>${posts.join('')}</div>`;
       if (a.scope.length) html += `<section class="section"><h2>Область действия</h2><ul>${a.scope.map(s => `<li>${esc(s)}</li>`).join('')}</ul></section>`;
       if (a.packaging && !/^Упаковка отдельно не проверена\.?$/.test(a.packaging)) html += `<section class="section"><h2>Упаковка</h2><p>${esc(a.packaging)}</p></section>`;

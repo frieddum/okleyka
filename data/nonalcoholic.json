@@ -300,5 +300,8 @@
   "na-el-gaitero-0-0": {},
   "na-el-gaitero-spanish-cider-0-0": {
     "abv_max": 0.5
+  },
+  "na-medozaurus-braggot": {
+    "abv_max": 0.5
   }
 }

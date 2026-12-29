@@ -22063,5 +22063,68 @@
     "scale": "na_sparkling",
     "volume_ml": 750,
     "observed_at": "2026-10-30"
+  },
+  "g-medovarus-apple-dry": {
+    "level": 2,
+    "scale": "cider",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30",
+    "estimated_for_ml": 500
+  },
+  "g-medovarus-apple-semidry": {
+    "level": 2,
+    "scale": "cider",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30",
+    "estimated_for_ml": 500
+  },
+  "g-medovarus-apple-semisweet": {
+    "level": 1,
+    "scale": "cider",
+    "volume_ml": 330,
+    "observed_at": "2026-12-30"
+  },
+  "g-medovarus-pear-dry": {
+    "level": 2,
+    "scale": "cider",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30",
+    "estimated_for_ml": 500
+  },
+  "g-rebel-apple-dc-dry": {
+    "level": 4,
+    "scale": "cider",
+    "volume_ml": 450,
+    "observed_at": "2026-12-30"
+  },
+  "g-rebel-apple-dc-medium-dry": {
+    "level": 4,
+    "scale": "cider",
+    "volume_ml": 450,
+    "observed_at": "2026-12-30"
+  },
+  "g-rebel-apple-dc-original": {
+    "level": 3,
+    "scale": "cider",
+    "volume_ml": 500,
+    "observed_at": "2026-12-30"
+  },
+  "g-rebel-apple-rage-against-the-pepin": {
+    "level": 4,
+    "scale": "cider",
+    "volume_ml": 450,
+    "observed_at": "2026-12-30"
+  },
+  "g-rebel-apple-carmilla": {
+    "level": 3,
+    "scale": "cider",
+    "volume_ml": 330,
+    "observed_at": "2026-12-30"
+  },
+  "g-rebel-apple-ahegao": {
+    "level": 4,
+    "scale": "cider",
+    "volume_ml": 330,
+    "observed_at": "2026-12-30"
   }
 }

@@ -30850,6 +30850,430 @@
    "attributes_reviewed": true,
    "volume_ml": 330,
    "abv": 5
+  },
+  {
+   "id": "g-medovarus-apple-dry",
+   "name": "Медоварус Le Jardin des Fruits Яблочный сухой",
+   "company": "Медоварус",
+   "category": "Сидр",
+   "country": "Россия",
+   "status": "vegan",
+   "evidence_date": "2021-09",
+   "evidence_date_precision": "month",
+   "rationale": "В ответе, опубликованном Vegan Russian в сентябре 2021 года, «Медоварус» подтвердил, что в сидре и пуаре нет мёда, а при производстве не используют компоненты животного происхождения.",
+   "scope": [
+    "В составе указаны вода, концентрированный яблочный сок, сахар и дрожжи."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/medovarus-cider/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://medovarus.ru/catalogue"
+    }
+   ],
+   "reviewed_at": "2026-12-30",
+   "volume_ml": 750,
+   "abv": 4.5,
+   "attributes_reviewed": true,
+   "chains": [
+    {
+     "network": "Магнит",
+     "checked_at": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "g-medovarus-apple-semidry",
+   "name": "Медоварус Le Jardin des Fruits Яблочный полусухой",
+   "company": "Медоварус",
+   "category": "Сидр",
+   "country": "Россия",
+   "status": "vegan",
+   "evidence_date": "2021-09",
+   "evidence_date_precision": "month",
+   "rationale": "В ответе, опубликованном Vegan Russian в сентябре 2021 года, «Медоварус» подтвердил, что в сидре и пуаре нет мёда, а при производстве не используют компоненты животного происхождения.",
+   "scope": [
+    "В составе указаны вода, концентрированный яблочный сок, сахар и дрожжи. Проверена бутылка 750 мл крепостью 4,5%."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/medovarus-cider/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://medovarus.ru/catalogue"
+    }
+   ],
+   "reviewed_at": "2026-12-30",
+   "volume_ml": 750,
+   "abv": 4.5,
+   "attributes_reviewed": true,
+   "chains": [
+    {
+     "network": "Магнит",
+     "checked_at": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "g-medovarus-apple-semisweet",
+   "name": "Медоварус Сидр яблочный полусладкий",
+   "company": "Медоварус",
+   "category": "Сидр",
+   "country": "Россия",
+   "status": "vegan",
+   "evidence_date": "2021-09",
+   "evidence_date_precision": "month",
+   "rationale": "В ответе, опубликованном Vegan Russian в сентябре 2021 года, «Медоварус» подтвердил, что в сидре и пуаре нет мёда, а при производстве не используют компоненты животного происхождения.",
+   "scope": [
+    "В составе указаны вода, концентрированный яблочный сок, сахар и дрожжи."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/medovarus-cider/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://medovarus.ru/catalogue"
+    }
+   ],
+   "reviewed_at": "2026-12-30",
+   "volume_ml": 330,
+   "abv": 4.9,
+   "attributes_reviewed": true,
+   "chains": [
+    {
+     "network": "Магнит",
+     "checked_at": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "g-medovarus-pear-dry",
+   "name": "Медоварус Le Jardin des Fruits Пуаре грушевый сухой",
+   "company": "Медоварус",
+   "category": "Сидр",
+   "country": "Россия",
+   "status": "vegan",
+   "evidence_date": "2021-09",
+   "evidence_date_precision": "month",
+   "rationale": "В ответе, опубликованном Vegan Russian в сентябре 2021 года, «Медоварус» подтвердил, что в сидре и пуаре нет мёда, а при производстве не используют компоненты животного происхождения.",
+   "scope": [
+    "В составе указаны вода, концентрированный грушевый сок, сахар и дрожжи."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/medovarus-cider/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://medovarus.ru/catalogue"
+    }
+   ],
+   "reviewed_at": "2026-12-30",
+   "volume_ml": 750,
+   "abv": 4.5,
+   "attributes_reviewed": true,
+   "chains": [
+    {
+     "network": "Магнит",
+     "checked_at": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "g-medovarus-pear-semisweet",
+   "name": "Медоварус Le Jardin des Fruits Пуаре грушевый полусладкий",
+   "company": "Медоварус",
+   "category": "Сидр",
+   "country": "Россия",
+   "status": "vegan",
+   "evidence_date": "2021-09",
+   "evidence_date_precision": "month",
+   "rationale": "В ответе, опубликованном Vegan Russian в сентябре 2021 года, «Медоварус» подтвердил, что в сидре и пуаре нет мёда, а при производстве не используют компоненты животного происхождения.",
+   "scope": [
+    "В составе указаны вода, концентрированный грушевый сок, сахар и дрожжи."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/medovarus-cider/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://medovarus.ru/catalogue"
+    }
+   ],
+   "reviewed_at": "2026-12-30",
+   "volume_ml": 750,
+   "abv": 4.5,
+   "attributes_reviewed": true,
+   "chains": []
+  },
+  {
+   "id": "g-medovarus-pear-sweet",
+   "name": "Медоварус Пуаре грушевый сладкий",
+   "company": "Медоварус",
+   "category": "Сидр",
+   "country": "Россия",
+   "status": "vegan",
+   "evidence_date": "2021-09",
+   "evidence_date_precision": "month",
+   "rationale": "В ответе, опубликованном Vegan Russian в сентябре 2021 года, «Медоварус» подтвердил, что в сидре и пуаре нет мёда, а при производстве не используют компоненты животного происхождения.",
+   "scope": [
+    "В составе указаны вода, концентрированный грушевый сок, сахар и дрожжи."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/medovarus-cider/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://medovarus.ru/catalogue"
+    }
+   ],
+   "reviewed_at": "2026-12-30",
+   "volume_ml": 330,
+   "abv": 4.5,
+   "attributes_reviewed": true,
+   "chains": []
+  },
+  {
+   "id": "g-medovarus-plum",
+   "name": "Медоварус Le Jardin des Fruits Спелая слива",
+   "company": "Медоварус",
+   "category": "Сидр",
+   "country": "Россия",
+   "status": "vegan",
+   "evidence_date": "2021-09",
+   "evidence_date_precision": "month",
+   "rationale": "В ответе, опубликованном Vegan Russian в сентябре 2021 года, «Медоварус» подтвердил, что в сидре и пуаре нет мёда, а при производстве не используют компоненты животного происхождения.",
+   "scope": [
+    "В этом фруктовом сидре используются концентраты яблочного и сливового соков, сок чёрной моркови, вода, сахар и винные дрожжи."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/medovarus-cider/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://medovarus.ru/catalogue"
+    }
+   ],
+   "reviewed_at": "2026-12-30",
+   "volume_ml": 750,
+   "abv": 4.8,
+   "attributes_reviewed": true,
+   "chains": []
+  },
+  {
+   "id": "g-rebel-apple-dc-dry",
+   "name": "Rebel Apple Dickiy Crest Dry",
+   "company": "Rebel Apple",
+   "category": "Сидр",
+   "country": "Россия",
+   "status": "vegan",
+   "evidence_date": "2021-07",
+   "evidence_date_precision": "month",
+   "rationale": "В ответе, опубликованном Vegan Russian в июле 2021 года, Rebel Apple исключила молоко, яйца, мёд, желатин, рыбий клей и альбумин при производстве сидра, включая фильтрацию.",
+   "scope": [
+    "Сухой сидр из сока нескольких сортов российских яблок, в том числе антоновки."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/rebel-apple/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://rebelapple.com/ciders"
+    }
+   ],
+   "reviewed_at": "2026-12-30",
+   "volume_ml": 450,
+   "abv": 6,
+   "attributes_reviewed": true,
+   "chains": []
+  },
+  {
+   "id": "g-rebel-apple-dc-medium-dry",
+   "name": "Rebel Apple Dickiy Crest Medium Dry",
+   "company": "Rebel Apple",
+   "category": "Сидр",
+   "country": "Россия",
+   "status": "vegan",
+   "evidence_date": "2021-07",
+   "evidence_date_precision": "month",
+   "rationale": "В ответе, опубликованном Vegan Russian в июле 2021 года, Rebel Apple исключила молоко, яйца, мёд, желатин, рыбий клей и альбумин при производстве сидра, включая фильтрацию.",
+   "scope": [
+    "Полусухой сидр на основе сока российских яблок, в том числе антоновки."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/rebel-apple/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://rebelapple.com/ciders"
+    }
+   ],
+   "reviewed_at": "2026-12-30",
+   "volume_ml": 450,
+   "abv": 6,
+   "attributes_reviewed": true,
+   "chains": []
+  },
+  {
+   "id": "g-rebel-apple-dc-original",
+   "name": "Rebel Apple Dickiy Crest Original",
+   "company": "Rebel Apple",
+   "category": "Сидр",
+   "country": "Россия",
+   "status": "vegan",
+   "evidence_date": "2021-07",
+   "evidence_date_precision": "month",
+   "rationale": "В ответе, опубликованном Vegan Russian в июле 2021 года, Rebel Apple исключила молоко, яйца, мёд, желатин, рыбий клей и альбумин при производстве сидра, включая фильтрацию.",
+   "scope": [
+    "Нефильтрованный сухой сидр из сока кислых яблок. Вторичное брожение проходит в бутылке."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/rebel-apple/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://rebelapple.com/ciders"
+    }
+   ],
+   "reviewed_at": "2026-12-30",
+   "volume_ml": 500,
+   "abv": 6,
+   "attributes_reviewed": true,
+   "chains": []
+  },
+  {
+   "id": "g-rebel-apple-rage-against-the-pepin",
+   "name": "Rebel Apple Rage Against the Pepin",
+   "company": "Rebel Apple",
+   "category": "Сидр",
+   "country": "Россия",
+   "status": "vegan",
+   "evidence_date": "2021-07",
+   "evidence_date_precision": "month",
+   "rationale": "В ответе, опубликованном Vegan Russian в июле 2021 года, Rebel Apple исключила молоко, яйца, мёд, желатин, рыбий клей и альбумин при производстве сидра, включая фильтрацию.",
+   "scope": [
+    "Моносортовый сидр из летних яблок сорта Мелба."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/rebel-apple/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://rebelapple.com/ciders"
+    }
+   ],
+   "reviewed_at": "2026-12-30",
+   "volume_ml": 450,
+   "abv": 6,
+   "attributes_reviewed": true,
+   "chains": []
+  },
+  {
+   "id": "g-rebel-apple-carmilla",
+   "name": "Rebel Apple Carmilla",
+   "company": "Rebel Apple",
+   "category": "Сидр",
+   "country": "Россия",
+   "status": "vegan",
+   "evidence_date": "2021-07",
+   "evidence_date_precision": "month",
+   "rationale": "В ответе, опубликованном Vegan Russian в июле 2021 года, Rebel Apple исключила молоко, яйца, мёд, желатин, рыбий клей и альбумин при производстве сидра, включая фильтрацию.",
+   "scope": [
+    "Фруктовый сидр из яблочного и вишнёвого соков."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/rebel-apple/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://rebelapple.com/ciders"
+    }
+   ],
+   "reviewed_at": "2026-12-30",
+   "volume_ml": 330,
+   "abv": 5,
+   "attributes_reviewed": true,
+   "chains": []
+  },
+  {
+   "id": "g-rebel-apple-ahegao",
+   "name": "Rebel Apple Ahegao",
+   "company": "Rebel Apple",
+   "category": "Сидр",
+   "country": "Россия",
+   "status": "vegan",
+   "evidence_date": "2021-07",
+   "evidence_date_precision": "month",
+   "rationale": "В ответе, опубликованном Vegan Russian в июле 2021 года, Rebel Apple исключила молоко, яйца, мёд, желатин, рыбий клей и альбумин при производстве сидра, включая фильтрацию.",
+   "scope": [
+    "Яблочный сидр с ананасовым соком."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/rebel-apple/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://rebelapple.com/ciders"
+    }
+   ],
+   "reviewed_at": "2026-12-30",
+   "volume_ml": 330,
+   "abv": 4.5,
+   "attributes_reviewed": true,
+   "chains": []
+  },
+  {
+   "id": "na-medozaurus-braggot",
+   "name": "Медоварус Medozaurus Брэггот безалкогольный",
+   "company": "Медоварус",
+   "category": "Пиво",
+   "country": "Россия",
+   "status": "nonvegan",
+   "evidence_date_precision": "undated",
+   "retail_optional": true,
+   "ref_type": "manufacturer",
+   "ref_url": "https://medovarus.ru/catalogue",
+   "rationale": "В составе безалкогольного «Брэггота» производитель указывает натуральный мёд.",
+   "scope": [
+    "Безалкогольная версия в бутылке 440 мл, до 0,5% об."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://medovarus.ru/catalogue"
+    }
+   ],
+   "reviewed_at": "2026-12-30",
+   "volume_ml": 440,
+   "abv": null,
+   "attributes_reviewed": true,
+   "chains": []
   }
  ]
 }
