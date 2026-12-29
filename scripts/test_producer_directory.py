@@ -54,8 +54,25 @@ for producer, rid, price_scale in (
     assert record['status'] == 'vegan' and record['nonalcoholic']
     assert record['assessment']['evidence_date'] == '2026-12-28'
     assert record['sources'] == [{'type': 'producer_reply', 'url': 'https://okleika.win/' + producer}]
-    assert record['name'] in unescape(body).split('pill st st-v')[0]
-    assert set(re.findall(r'\?id=([^"]+)', body)) == {rid}
+    linked = set(re.findall(r'\?id=([^"]+)', body))
+    if producer == 'bosio-family-estates.html':
+        family = {item['id']: item for item in catalog if item['producer'] == 'Bosio Family Estates'}
+        assert linked == set(family)
+        assert {k for k, item in family.items() if item['nonalcoholic']} == {rid}
+        assert 'все вина производства Bosio Family Estates' in body
+        assert 'Решение относится к Bruni Zero' not in body
+        assert any(item['name'].startswith('Bruni Asti ') for item in family.values())
+        assert any(item['name'].startswith('Bel Colle ') for item in family.values())
+        assert not any('Caviro' in item['name'] or 'Alice Bel Colle' in item['name'] for item in family.values())
+        for item in family.values():
+            assert item['name'] in unescape(body)
+            assert item['sources'] == record['sources'] and item['status'] == 'vegan'
+            assert item['assessment']['evidence_date'] == '2026-12-28'
+            if item['id'] != rid:
+                assert 'виноградного сока' not in ' '.join(item['assessment']['scope'])
+    else:
+        assert record['name'] in unescape(body).split('pill st st-v')[0]
+        assert linked == {rid}
     assert 'Оригинал ответа' not in body and 'mail.google' not in body and 'mailto:' not in body
     if producer == 'peter-mertes.html':
         assert all(name in body for name in ('Free Pass', 'Simply 0', 'Maybach'))

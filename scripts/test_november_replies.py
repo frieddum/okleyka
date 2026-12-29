@@ -1,6 +1,7 @@
 """New mail decisions preserve vintage limits, unresolved products and privacy."""
 import json,re
 from pathlib import Path
+from privacy_guard import private_reference
 from producer_replies import load_replies
 ROOT=Path(__file__).resolve().parents[1]
 d=json.loads((ROOT/'_site/data/verified.json').read_text(encoding='utf-8'))
@@ -48,6 +49,7 @@ pages=[ROOT/'_site/alpha-estate.html',ROOT/'_site/chadwick-vlabel-2026.html',
 for p in pages:
  text=p.read_text(encoding='utf-8')
  assert not re.search(r'mailto:|mail\.google|[\w.+-]+@',text)
+ assert not private_reference(text)
 for p in pages[2:]:
  text=p.read_text(encoding='utf-8')
  assert '<blockquote' not in text and 'Оригинал ответа' not in text

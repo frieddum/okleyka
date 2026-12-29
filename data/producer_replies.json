@@ -284,9 +284,9 @@
       "status": "vegan",
       "evidence_date": "2026-12-28",
       "reviewed_at": "2026-12-29",
-      "rationale": "Мы спросили Bosio Family Estates о Bruni Zero. Компания ответила, что не использует добавки животного происхождения ни в одном из своих вин. В составе Bruni Zero животных ингредиентов нет.",
+      "rationale": "В ответ на вопрос о Bruni Zero компания Bosio Family Estates сообщила, что ни в одно из своих вин не добавляет веществ животного происхождения.",
       "scope": [
-        "Решение относится к Bruni Zero 0,0%, белому газированному напитку на основе виноградного сока."
+        "Ответ охватывает все вина производства Bosio Family Estates, включая игристые."
       ]
     },
     "mertes-2026-12-28": {
@@ -4108,11 +4108,22 @@
         {
           "network": "Darwin",
           "checked_at": "2026-12-29"
+        },
+        {
+          "network": "BestWine24",
+          "checked_at": "2026-12-29"
+        },
+        {
+          "network": "Сабонис",
+          "checked_at": "2026-12-29"
         }
       ],
       "volume_ml": 750,
       "abv": 0,
-      "color": "Белое"
+      "color": "Белое",
+      "product_scope": [
+        "Bruni Zero 0,0% — белый газированный напиток на основе виноградного сока. В его составе нет животных ингредиентов."
+      ]
     },
     {
       "id": "na-deinhard-green-label-riesling",
@@ -4132,6 +4143,2142 @@
       "volume_ml": 750,
       "abv": 0,
       "color": "Белое"
+    },
+    {
+      "id": "bfe-antico-monastero-asti-docg-secco",
+      "name": "Antico Monastero Asti DOCG Secco",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 11.5,
+      "retail_optional": true,
+      "product_scope": [
+        "Проверьте изготовителя на этикетке. Эта карточка относится к вину Bosio Family Estates S.r.l."
+      ]
+    },
+    {
+      "id": "bfe-antico-monastero-asti-dolce",
+      "name": "Antico Monastero Asti Dolce",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "Табрис",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Белое",
+      "sugar": "Сладкое",
+      "abv": 7.5,
+      "volume_ml": 750,
+      "product_scope": [
+        "Проверьте изготовителя на этикетке. Эта карточка относится к вину Bosio Family Estates S.r.l."
+      ]
+    },
+    {
+      "id": "bfe-antico-monastero-barbera-dasti-docg",
+      "name": "Antico Monastero Barbera d’Asti DOCG",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "abv": 13,
+      "retail_optional": true,
+      "product_scope": [
+        "Проверьте изготовителя на этикетке. Эта карточка относится к вину Bosio Family Estates S.r.l."
+      ]
+    },
+    {
+      "id": "bfe-antico-monastero-barolo-docg",
+      "name": "Antico Monastero Barolo DOCG",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "sugar": "Сухое",
+      "abv": 14.5,
+      "retail_optional": true,
+      "product_scope": [
+        "Проверьте изготовителя на этикетке. Эта карточка относится к вину Bosio Family Estates S.r.l."
+      ]
+    },
+    {
+      "id": "bfe-antico-monastero-blush-rose",
+      "name": "Antico Monastero Blush Rosé",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Розовое",
+      "sugar": "Сладкое",
+      "abv": 5.5,
+      "retail_optional": true,
+      "product_scope": [
+        "Проверьте изготовителя на этикетке. Эта карточка относится к вину Bosio Family Estates S.r.l."
+      ]
+    },
+    {
+      "id": "bfe-antico-monastero-cuvee-brut",
+      "name": "Antico Monastero Cuvée Brut",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Брют",
+      "abv": 11.5,
+      "retail_optional": true,
+      "product_scope": [
+        "Проверьте изготовителя на этикетке. Эта карточка относится к вину Bosio Family Estates S.r.l."
+      ]
+    },
+    {
+      "id": "bfe-antico-monastero-cuvee-brut-rose",
+      "name": "Antico Monastero Cuvée Brut Rosé",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Розовое",
+      "sugar": "Брют",
+      "abv": 11.5,
+      "retail_optional": true,
+      "product_scope": [
+        "Проверьте изготовителя на этикетке. Эта карточка относится к вину Bosio Family Estates S.r.l."
+      ]
+    },
+    {
+      "id": "bfe-antico-monastero-gavi-di-gavi-docg",
+      "name": "Antico Monastero Gavi di Gavi DOCG",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 12.5,
+      "retail_optional": true,
+      "product_scope": [
+        "Проверьте изготовителя на этикетке. Эта карточка относится к вину Bosio Family Estates S.r.l."
+      ]
+    },
+    {
+      "id": "bfe-antico-monastero-gavi-docg",
+      "name": "Antico Monastero Gavi DOCG",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 12.5,
+      "retail_optional": true,
+      "product_scope": [
+        "Проверьте изготовителя на этикетке. Эта карточка относится к вину Bosio Family Estates S.r.l."
+      ]
+    },
+    {
+      "id": "bfe-antico-monastero-langhe-doc-rosso",
+      "name": "Antico Monastero Langhe DOC Rosso",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "sugar": "Сухое",
+      "abv": 13,
+      "retail_optional": true,
+      "product_scope": [
+        "Проверьте изготовителя на этикетке. Эта карточка относится к вину Bosio Family Estates S.r.l."
+      ]
+    },
+    {
+      "id": "bfe-antico-monastero-moscato-dasti-docg",
+      "name": "Antico Monastero Moscato d’Asti DOCG",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "Табрис",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Белое",
+      "sugar": "Сладкое",
+      "abv": 5.5,
+      "volume_ml": 750,
+      "product_scope": [
+        "Проверьте изготовителя на этикетке. Эта карточка относится к вину Bosio Family Estates S.r.l."
+      ]
+    },
+    {
+      "id": "bfe-antico-monastero-moscato-spumante-dolce",
+      "name": "Antico Monastero Moscato Spumante Dolce",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Сладкое",
+      "abv": 7.5,
+      "retail_optional": true,
+      "product_scope": [
+        "Проверьте изготовителя на этикетке. Эта карточка относится к вину Bosio Family Estates S.r.l."
+      ]
+    },
+    {
+      "id": "bfe-antico-monastero-moscato-spumante-rose",
+      "name": "Antico Monastero Moscato Spumante Rosé",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Розовое",
+      "sugar": "Сладкое",
+      "abv": 7.5,
+      "retail_optional": true,
+      "product_scope": [
+        "Проверьте изготовителя на этикетке. Эта карточка относится к вину Bosio Family Estates S.r.l."
+      ]
+    },
+    {
+      "id": "bfe-antico-monastero-prosecco-extra-dry",
+      "name": "Antico Monastero Prosecco Extra Dry",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "Табрис",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Белое",
+      "volume_ml": 750,
+      "product_scope": [
+        "Проверьте изготовителя на этикетке. Эта карточка относится к вину Bosio Family Estates S.r.l."
+      ]
+    },
+    {
+      "id": "bfe-bel-colle-alta-langa-docg-cuvee-valentina-brut",
+      "name": "Bel Colle Alta Langa DOCG Cuvée Valentina Brut",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Брют",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bel-colle-alta-langa-docg-cuvee-valentina-extra-brut",
+      "name": "Bel Colle Alta Langa DOCG Cuvée Valentina Extra Brut",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bel-colle-alta-langa-docg-cuvee-valentina-rose",
+      "name": "Bel Colle Alta Langa DOCG Cuvée Valentina Rosé",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Розовое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bel-colle-barbaresco",
+      "name": "Bel Colle Barbaresco",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "sugar": "Сухое",
+      "abv": 14,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bel-colle-barbaresco-docg-convivio",
+      "name": "Bel Colle Barbaresco DOCG Convivio",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bel-colle-barbaresco-docg-gallina",
+      "name": "Bel Colle Barbaresco DOCG Gallina",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bel-colle-barbaresco-docg-pajore",
+      "name": "Bel Colle Barbaresco DOCG Pajorè",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bel-colle-barbera-dalba-doc-ape-reale",
+      "name": "Bel Colle Barbera d’Alba DOC Ape Reale",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bel-colle-barbera-dalba-superiore-doc-le-masche",
+      "name": "Bel Colle Barbera d’Alba Superiore DOC Le Masche",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bel-colle-barbera-dasti-superiore-docg-nuwanda",
+      "name": "Bel Colle Barbera d’Asti Superiore DOCG Nuwanda",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bel-colle-barolo-docg-2020",
+      "name": "Bel Colle Barolo DOCG 2020",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "SimpleWine",
+          "checked_at": "2026-12-29"
+        },
+        {
+          "network": "WineZone",
+          "checked_at": "2026-12-29"
+        },
+        {
+          "network": "WineCantina",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Красное",
+      "sugar": "Сухое",
+      "abv": 14.5,
+      "vintage": 2020,
+      "volume_ml": 750
+    },
+    {
+      "id": "bfe-bel-colle-barolo-docg-2021",
+      "name": "Bel Colle Barolo DOCG 2021",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "SimpleWine",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Красное",
+      "sugar": "Сухое",
+      "abv": 14.5,
+      "vintage": 2021,
+      "volume_ml": 750
+    },
+    {
+      "id": "bfe-bel-colle-barolo-docg-2022",
+      "name": "Bel Colle Barolo DOCG 2022",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "SimpleWine",
+          "checked_at": "2026-12-29"
+        },
+        {
+          "network": "Винотеки.ру",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Красное",
+      "sugar": "Сухое",
+      "abv": 14.5,
+      "vintage": 2022,
+      "volume_ml": 750
+    },
+    {
+      "id": "bfe-bel-colle-barolo-docg-bussia",
+      "name": "Bel Colle Barolo DOCG Bussia",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bel-colle-barolo-docg-monvigliero-2020",
+      "name": "Bel Colle Barolo DOCG Monvigliero 2020",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "SimpleWine",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Красное",
+      "abv": 15,
+      "vintage": 2020,
+      "sugar": "Сухое",
+      "volume_ml": 750
+    },
+    {
+      "id": "bfe-bel-colle-barolo-docg-monvigliero-2021",
+      "name": "Bel Colle Barolo DOCG Monvigliero 2021",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "SimpleWine",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Красное",
+      "abv": 15,
+      "vintage": 2021,
+      "sugar": "Сухое",
+      "volume_ml": 750
+    },
+    {
+      "id": "bfe-bel-colle-barolo-docg-monvigliero-2022",
+      "name": "Bel Colle Barolo DOCG Monvigliero 2022",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "SimpleWine",
+          "checked_at": "2026-12-29"
+        },
+        {
+          "network": "BestWine24",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Красное",
+      "abv": 15,
+      "vintage": 2022,
+      "sugar": "Сухое",
+      "volume_ml": 750
+    },
+    {
+      "id": "bfe-bel-colle-barolo-docg-monvigliero-riserva-2019",
+      "name": "Bel Colle Barolo DOCG Monvigliero Riserva 2019",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "vintage": 2019,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bel-colle-barolo-docg-riserva-10-years-2014",
+      "name": "Bel Colle Barolo DOCG Riserva 10 Years 2014",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "SimpleWine",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Красное",
+      "abv": 14,
+      "vintage": 2014,
+      "sugar": "Сухое",
+      "volume_ml": 750
+    },
+    {
+      "id": "bfe-bel-colle-barolo-docg-riserva-10-years-2015",
+      "name": "Bel Colle Barolo DOCG Riserva 10 Years 2015",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "SimpleWine",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Красное",
+      "abv": 14,
+      "vintage": 2015,
+      "sugar": "Сухое",
+      "volume_ml": 750
+    },
+    {
+      "id": "bfe-bel-colle-barolo-docg-riserva-10-years-2016",
+      "name": "Bel Colle Barolo DOCG Riserva 10 Years 2016",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "BestWine24",
+          "checked_at": "2026-12-29"
+        },
+        {
+          "network": "SimpleWine",
+          "checked_at": "2026-12-29"
+        },
+        {
+          "network": "Винотеки.ру",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Красное",
+      "abv": 14,
+      "vintage": 2016,
+      "sugar": "Сухое",
+      "volume_ml": 750
+    },
+    {
+      "id": "bfe-bel-colle-barolo-docg-riserva-10-years-2017",
+      "name": "Bel Colle Barolo DOCG Riserva 10 Years 2017",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "BestWine24",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Красное",
+      "abv": 14,
+      "vintage": 2017,
+      "sugar": "Сухое",
+      "volume_ml": 750
+    },
+    {
+      "id": "bfe-bel-colle-barolo-docg-simposio-2020",
+      "name": "Bel Colle Barolo DOCG Simposio 2020",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "SimpleWine",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Красное",
+      "abv": 14.5,
+      "vintage": 2020,
+      "sugar": "Сухое",
+      "volume_ml": 750
+    },
+    {
+      "id": "bfe-bel-colle-barolo-docg-simposio-2022",
+      "name": "Bel Colle Barolo DOCG Simposio 2022",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "SimpleWine",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Красное",
+      "abv": 14.5,
+      "vintage": 2022,
+      "sugar": "Сухое",
+      "volume_ml": 750
+    },
+    {
+      "id": "bfe-bel-colle-dolcetto-dalba-doc",
+      "name": "Bel Colle Dolcetto d’Alba DOC",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bel-colle-langhe-doc-chardonnay",
+      "name": "Bel Colle Langhe DOC Chardonnay",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bel-colle-langhe-doc-favorita",
+      "name": "Bel Colle Langhe DOC Favorita",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bel-colle-langhe-doc-nascetta",
+      "name": "Bel Colle Langhe DOC Nascetta",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bel-colle-langhe-doc-nebbiolo",
+      "name": "Bel Colle Langhe DOC Nebbiolo",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bel-colle-langhe-doc-rosato",
+      "name": "Bel Colle Langhe DOC Rosato",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Розовое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bel-colle-moscato-dasti-docg-turna-lunga",
+      "name": "Bel Colle Moscato d’Asti DOCG Turna Lunga",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Сладкое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bel-colle-nebbiolo-dalba-doc-la-reala",
+      "name": "Bel Colle Nebbiolo d’Alba DOC La Reala",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bel-colle-piemonte-doc-pinot-nero",
+      "name": "Bel Colle Piemonte DOC Pinot Nero",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bel-colle-piemonte-doc-spumante-metodo-classico",
+      "name": "Bel Colle Piemonte DOC Spumante Metodo Classico",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bel-colle-roero-arneis-docg",
+      "name": "Bel Colle Roero Arneis DOCG",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bel-colle-verduno-pelaverga-doc",
+      "name": "Bel Colle Verduno Pelaverga DOC",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bosio-asti-docg-dolce-millesimato",
+      "name": "Bosio Asti DOCG Dolce Millesimato",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "Ароматный Мир",
+          "checked_at": "2026-12-29"
+        },
+        {
+          "network": "BestWine24",
+          "checked_at": "2026-12-29"
+        },
+        {
+          "network": "WineCantina",
+          "checked_at": "2026-12-29"
+        },
+        {
+          "network": "Decanter",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Белое",
+      "sugar": "Сладкое",
+      "abv": 7.5,
+      "volume_ml": 750
+    },
+    {
+      "id": "bfe-bosio-asti-docg-secco",
+      "name": "Bosio Asti DOCG Secco",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "Ароматный Мир",
+          "checked_at": "2026-12-29"
+        },
+        {
+          "network": "BestWine24",
+          "checked_at": "2026-12-29"
+        },
+        {
+          "network": "Decanter",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 11.5,
+      "volume_ml": 750
+    },
+    {
+      "id": "bfe-bosio-autochtona-moscato-secco",
+      "name": "Bosio Autochtona Moscato Secco",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 13.5,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bosio-barbaresco-docg",
+      "name": "Bosio Barbaresco DOCG",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "sugar": "Сухое",
+      "abv": 14.0,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bosio-barbera-dalba-doc",
+      "name": "Bosio Barbera d’Alba DOC",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "sugar": "Сухое",
+      "abv": 14.0,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bosio-barbera-dalba-doc-egidio",
+      "name": "Bosio Barbera d’Alba DOC Egidio",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "sugar": "Сухое",
+      "abv": 14.5,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bosio-barbera-dasti-docg",
+      "name": "Bosio Barbera d’Asti DOCG",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "abv": 13.0,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bosio-barolo-docg",
+      "name": "Bosio Barolo DOCG",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "sugar": "Сухое",
+      "abv": 14.5,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bosio-blush-rose",
+      "name": "Bosio Blush Rosé",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Розовое",
+      "sugar": "Сладкое",
+      "abv": 5.5,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bosio-cuvee-brut",
+      "name": "Bosio Cuvée Brut",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "Ароматный Мир",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Белое",
+      "sugar": "Брют",
+      "abv": 11.5,
+      "volume_ml": 750
+    },
+    {
+      "id": "bfe-bosio-cuvee-brut-rose",
+      "name": "Bosio Cuvée Brut Rosé",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Розовое",
+      "sugar": "Брют",
+      "abv": 11.5,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bosio-gavi-di-gavi-docg",
+      "name": "Bosio Gavi di Gavi DOCG",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "Ароматный Мир",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Белое",
+      "sugar": "Сухое",
+      "volume_ml": 750
+    },
+    {
+      "id": "bfe-bosio-gavi-di-gavi-docg-2019",
+      "name": "Bosio Gavi di Gavi DOCG 2019",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "WineHelp",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 12,
+      "vintage": 2019,
+      "volume_ml": 750
+    },
+    {
+      "id": "bfe-bosio-gavi-docg",
+      "name": "Bosio Gavi DOCG",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "Ароматный Мир",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Белое",
+      "sugar": "Сухое",
+      "volume_ml": 750
+    },
+    {
+      "id": "bfe-bosio-langhe-arneis-doc",
+      "name": "Bosio Langhe Arneis DOC",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 13.5,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bosio-langhe-chardonnay-doc",
+      "name": "Bosio Langhe Chardonnay DOC",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 13.5,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bosio-langhe-favorita-doc",
+      "name": "Bosio Langhe Favorita DOC",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 13.5,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bosio-moscato-dasti-docg",
+      "name": "Bosio Moscato d’Asti DOCG",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Сладкое",
+      "abv": 5.5,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bosio-moscato-spumante-dolce",
+      "name": "Bosio Moscato Spumante Dolce",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "Ароматный Мир",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Белое",
+      "sugar": "Сладкое",
+      "abv": 7.5,
+      "volume_ml": 750
+    },
+    {
+      "id": "bfe-bosio-moscato-spumante-rose-dolce",
+      "name": "Bosio Moscato Spumante Rosé Dolce",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "Ароматный Мир",
+          "checked_at": "2026-12-29"
+        },
+        {
+          "network": "BestWine24",
+          "checked_at": "2026-12-29"
+        },
+        {
+          "network": "Decanter",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Розовое",
+      "sugar": "Сладкое",
+      "abv": 7.5,
+      "volume_ml": 750
+    },
+    {
+      "id": "bfe-bosio-nebbiolo-dalba-doc",
+      "name": "Bosio Nebbiolo d’Alba DOC",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "sugar": "Сухое",
+      "abv": 14.0,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bosio-piemonte-doc-barbera",
+      "name": "Bosio Piemonte DOC Barbera",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "abv": 13.0,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bosio-piemonte-doc-barbera-passita",
+      "name": "Bosio Piemonte DOC Barbera Passita",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "abv": 14.0,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bosio-piemonte-doc-rosso",
+      "name": "Bosio Piemonte DOC Rosso",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "abv": 13.5,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bosio-piemonte-doc-spumante",
+      "name": "Bosio Piemonte DOC Spumante",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "abv": 12.5,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bosio-piemonte-doc-spumante-rosato",
+      "name": "Bosio Piemonte DOC Spumante Rosato",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Розовое",
+      "abv": 12.5,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bosio-prosecco-doc-extra-dry",
+      "name": "Bosio Prosecco DOC Extra Dry",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "abv": 11.0,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bosio-prosecco-doc-rose-extra-dry",
+      "name": "Bosio Prosecco DOC Rosé Extra Dry",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Розовое",
+      "abv": 11.0,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bosio-roero-arneis",
+      "name": "Bosio Roero Arneis",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 13,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bosio-sweet-cuvee-red",
+      "name": "Bosio Sweet Cuvée Red",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "sugar": "Сладкое",
+      "abv": 5.0,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bosio-sweet-red-wine",
+      "name": "Bosio Sweet Red Wine",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "sugar": "Сладкое",
+      "abv": 5.0,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bosio-sweet-white-wine",
+      "name": "Bosio Sweet White Wine",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Сладкое",
+      "abv": 5.0,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bosio-verduno-doc-pelaverga",
+      "name": "Bosio Verduno DOC Pelaverga",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "sugar": "Сухое",
+      "abv": 14.0,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-bruni-asti",
+      "name": "Bruni Asti",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "Градусы",
+          "checked_at": "2026-12-29"
+        },
+        {
+          "network": "BestWine24",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Белое",
+      "sugar": "Сладкое",
+      "abv": 7.5,
+      "volume_ml": 750,
+      "product_scope": [
+        "Проверьте изготовителя на этикетке. Эта карточка относится к вину Bosio Family Estates S.r.l."
+      ]
+    },
+    {
+      "id": "bfe-bruni-asti-2022",
+      "name": "Bruni Asti 2022",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "SimpleWine",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Белое",
+      "sugar": "Сладкое",
+      "abv": 7.5,
+      "vintage": 2022,
+      "volume_ml": 750,
+      "product_scope": [
+        "Проверьте изготовителя на этикетке. Эта карточка относится к вину Bosio Family Estates S.r.l."
+      ]
+    },
+    {
+      "id": "bfe-bruni-asti-2023",
+      "name": "Bruni Asti 2023",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "SimpleWine",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Белое",
+      "sugar": "Сладкое",
+      "abv": 7.5,
+      "vintage": 2023,
+      "volume_ml": 750,
+      "product_scope": [
+        "Проверьте изготовителя на этикетке. Эта карточка относится к вину Bosio Family Estates S.r.l."
+      ]
+    },
+    {
+      "id": "bfe-bruni-asti-2024",
+      "name": "Bruni Asti 2024",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "SimpleWine",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Белое",
+      "sugar": "Сладкое",
+      "abv": 7.5,
+      "vintage": 2024,
+      "volume_ml": 750,
+      "product_scope": [
+        "Проверьте изготовителя на этикетке. Эта карточка относится к вину Bosio Family Estates S.r.l."
+      ]
+    },
+    {
+      "id": "bfe-bruni-asti-2025",
+      "name": "Bruni Asti 2025",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "SimpleWine",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Белое",
+      "sugar": "Сладкое",
+      "abv": 7.5,
+      "vintage": 2025,
+      "volume_ml": 750,
+      "product_scope": [
+        "Проверьте изготовителя на этикетке. Эта карточка относится к вину Bosio Family Estates S.r.l."
+      ]
+    },
+    {
+      "id": "bfe-bruni-asti-2026",
+      "name": "Bruni Asti 2026",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "SimpleWine",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Белое",
+      "sugar": "Сладкое",
+      "abv": 7.5,
+      "vintage": 2026,
+      "volume_ml": 750,
+      "product_scope": [
+        "Проверьте изготовителя на этикетке. Эта карточка относится к вину Bosio Family Estates S.r.l."
+      ]
+    },
+    {
+      "id": "bfe-bruni-cuvee-dolce-2021",
+      "name": "Bruni Cuvée Dolce 2021",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Сладкое",
+      "abv": 7.5,
+      "vintage": 2021,
+      "volume_ml": 750,
+      "retail_optional": true,
+      "product_scope": [
+        "Проверьте изготовителя на этикетке. Эта карточка относится к вину Bosio Family Estates S.r.l."
+      ]
+    },
+    {
+      "id": "bfe-bruni-cuvee-dolce-2023",
+      "name": "Bruni Cuvée Dolce 2023",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Сладкое",
+      "abv": 7.5,
+      "vintage": 2023,
+      "volume_ml": 750,
+      "retail_optional": true,
+      "product_scope": [
+        "Проверьте изготовителя на этикетке. Эта карточка относится к вину Bosio Family Estates S.r.l."
+      ]
+    },
+    {
+      "id": "bfe-bruni-cuvee-rose-2021",
+      "name": "Bruni Cuvée Rosé 2021",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Розовое",
+      "sugar": "Сладкое",
+      "abv": 7.5,
+      "vintage": 2021,
+      "volume_ml": 750,
+      "retail_optional": true,
+      "product_scope": [
+        "Проверьте изготовителя на этикетке. Эта карточка относится к вину Bosio Family Estates S.r.l."
+      ]
+    },
+    {
+      "id": "bfe-bruni-cuvee-rose-2023",
+      "name": "Bruni Cuvée Rosé 2023",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Розовое",
+      "sugar": "Сладкое",
+      "abv": 7.5,
+      "vintage": 2023,
+      "volume_ml": 750,
+      "retail_optional": true,
+      "product_scope": [
+        "Проверьте изготовителя на этикетке. Эта карточка относится к вину Bosio Family Estates S.r.l."
+      ]
+    },
+    {
+      "id": "bfe-diamante-prosecco-extra-dry",
+      "name": "Diamante Prosecco Extra Dry",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "Табрис",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Белое",
+      "volume_ml": 750,
+      "product_scope": [
+        "Проверьте изготовителя на этикетке. Эта карточка относится к вину Bosio Family Estates S.r.l."
+      ]
+    },
+    {
+      "id": "bfe-luca-bosio-appassimento-piemonte-doc",
+      "name": "Luca Bosio Appassimento Piemonte DOC",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-luca-bosio-asti-docg-dolce",
+      "name": "Luca Bosio Asti DOCG Dolce",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Сладкое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-luca-bosio-asti-docg-secco",
+      "name": "Luca Bosio Asti DOCG Secco",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Сухое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-luca-bosio-barbaresco",
+      "name": "Luca Bosio Barbaresco",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-luca-bosio-barbera-dalba-egidio",
+      "name": "Luca Bosio Barbera d’Alba Egidio",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-luca-bosio-barbera-dasti-2024",
+      "name": "Luca Bosio Barbera d’Asti 2024",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "SimpleWine",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Красное",
+      "abv": 13.5,
+      "vintage": 2024,
+      "sugar": "Сухое",
+      "volume_ml": 750
+    },
+    {
+      "id": "bfe-luca-bosio-barbera-dasti-2025",
+      "name": "Luca Bosio Barbera d’Asti 2025",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "SimpleWine",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Красное",
+      "abv": 13.5,
+      "vintage": 2025,
+      "sugar": "Сухое",
+      "volume_ml": 750
+    },
+    {
+      "id": "bfe-luca-bosio-barolo",
+      "name": "Luca Bosio Barolo",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-luca-bosio-blush-rose",
+      "name": "Luca Bosio Blush Rosé",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Розовое",
+      "sugar": "Сладкое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-luca-bosio-brut-cuvee",
+      "name": "Luca Bosio Brut Cuvée",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Брют",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-luca-bosio-brut-cuvee-rose",
+      "name": "Luca Bosio Brut Cuvée Rosé",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Розовое",
+      "sugar": "Брют",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-luca-bosio-dolcetto-dalba",
+      "name": "Luca Bosio Dolcetto d’Alba",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-luca-bosio-gavi-di-gavi-docg",
+      "name": "Luca Bosio Gavi di Gavi DOCG",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-luca-bosio-gavi-docg",
+      "name": "Luca Bosio Gavi DOCG",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-luca-bosio-langhe-arneis-doc",
+      "name": "Luca Bosio Langhe Arneis DOC",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-luca-bosio-langhe-chardonnay-doc",
+      "name": "Luca Bosio Langhe Chardonnay DOC",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-luca-bosio-langhe-doc-favorita-2024",
+      "name": "Luca Bosio Langhe DOC Favorita 2024",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "Decanter",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Белое",
+      "abv": 13.5,
+      "vintage": 2024,
+      "volume_ml": 750,
+      "sugar": "Сухое"
+    },
+    {
+      "id": "bfe-luca-bosio-langhe-doc-rosso",
+      "name": "Luca Bosio Langhe DOC Rosso",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-luca-bosio-moscato-dasti",
+      "name": "Luca Bosio Moscato d’Asti",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Сладкое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-luca-bosio-moscato-spumante",
+      "name": "Luca Bosio Moscato spumante",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-luca-bosio-nebbiolo-dalba",
+      "name": "Luca Bosio Nebbiolo d’Alba",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-luca-bosio-piemonte-doc-barbera",
+      "name": "Luca Bosio Piemonte DOC Barbera",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-luca-bosio-piemonte-doc-bianco-spumante",
+      "name": "Luca Bosio Piemonte DOC Bianco Spumante",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-luca-bosio-piemonte-doc-rosso",
+      "name": "Luca Bosio Piemonte DOC Rosso",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-luca-bosio-piemonte-doc-rose-spumante",
+      "name": "Luca Bosio Piemonte DOC Rosé Spumante",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Розовое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-luca-bosio-prosecco-doc",
+      "name": "Luca Bosio Prosecco DOC",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-luca-bosio-prosecco-doc-rose",
+      "name": "Luca Bosio Prosecco DOC Rosé",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Розовое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-luca-bosio-rose-moscato",
+      "name": "Luca Bosio Rosé Moscato",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Розовое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-luca-bosio-sweet-red-wine",
+      "name": "Luca Bosio Sweet Red Wine",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "sugar": "Сладкое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-luca-bosio-sweet-white-wine",
+      "name": "Luca Bosio Sweet White wine",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Сладкое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-passato-organic-barbaresco-docg",
+      "name": "Passato Organic Barbaresco DOCG",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-passato-organic-barbera-dalba-doc",
+      "name": "Passato Organic Barbera d’Alba DOC",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-passato-organic-barbera-dasti-superiore-docg",
+      "name": "Passato Organic Barbera d’Asti Superiore DOCG",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-passato-organic-barolo-docg",
+      "name": "Passato Organic Barolo DOCG",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-passato-organic-langhe-chardonnay-doc",
+      "name": "Passato Organic Langhe Chardonnay DOC",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-passato-organic-langhe-nebbiolo-doc",
+      "name": "Passato Organic Langhe Nebbiolo DOC",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-passato-organic-piemonte-doc-rosso",
+      "name": "Passato Organic Piemonte DOC Rosso",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-passato-organic-roero-arneis-docg",
+      "name": "Passato Organic Roero Arneis DOCG",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-tropical-moscato-iconic-black",
+      "name": "Tropical Moscato Iconic Black",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "abv": 5.5,
+      "retail_optional": true,
+      "product_scope": [
+        "Производитель описывает эту серию как вина с фруктовыми добавками. В ответе компания не перечисляла отдельные вкусы."
+      ]
+    },
+    {
+      "id": "bfe-tropical-moscato-iconic-blueberry",
+      "name": "Tropical Moscato Iconic Blueberry",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "abv": 5.5,
+      "retail_optional": true,
+      "product_scope": [
+        "Производитель описывает эту серию как вина с фруктовыми добавками. В ответе компания не перечисляла отдельные вкусы."
+      ]
+    },
+    {
+      "id": "bfe-tropical-moscato-iconic-cranberry",
+      "name": "Tropical Moscato Iconic Cranberry",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "abv": 5.5,
+      "retail_optional": true,
+      "product_scope": [
+        "Производитель описывает эту серию как вина с фруктовыми добавками. В ответе компания не перечисляла отдельные вкусы."
+      ]
+    },
+    {
+      "id": "bfe-tropical-moscato-iconic-dark-red",
+      "name": "Tropical Moscato Iconic Dark Red",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "abv": 5.5,
+      "retail_optional": true,
+      "product_scope": [
+        "Производитель описывает эту серию как вина с фруктовыми добавками. В ответе компания не перечисляла отдельные вкусы."
+      ]
+    },
+    {
+      "id": "bfe-tropical-moscato-iconic-ginger-lime",
+      "name": "Tropical Moscato Iconic Ginger Lime",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "abv": 5.5,
+      "retail_optional": true,
+      "product_scope": [
+        "Производитель описывает эту серию как вина с фруктовыми добавками. В ответе компания не перечисляла отдельные вкусы."
+      ]
+    },
+    {
+      "id": "bfe-tropical-moscato-iconic-grape-fruit",
+      "name": "Tropical Moscato Iconic Grape Fruit",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "abv": 5.5,
+      "retail_optional": true,
+      "product_scope": [
+        "Производитель описывает эту серию как вина с фруктовыми добавками. В ответе компания не перечисляла отдельные вкусы."
+      ]
+    },
+    {
+      "id": "bfe-tropical-moscato-iconic-mango",
+      "name": "Tropical Moscato Iconic Mango",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "abv": 5.5,
+      "retail_optional": true,
+      "product_scope": [
+        "Производитель описывает эту серию как вина с фруктовыми добавками. В ответе компания не перечисляла отдельные вкусы."
+      ]
+    },
+    {
+      "id": "bfe-tropical-moscato-iconic-passion-fruit",
+      "name": "Tropical Moscato Iconic Passion Fruit",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "abv": 5.5,
+      "retail_optional": true,
+      "product_scope": [
+        "Производитель описывает эту серию как вина с фруктовыми добавками. В ответе компания не перечисляла отдельные вкусы."
+      ]
+    },
+    {
+      "id": "bfe-tropical-moscato-iconic-peach",
+      "name": "Tropical Moscato Iconic Peach",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "abv": 5.5,
+      "retail_optional": true,
+      "product_scope": [
+        "Производитель описывает эту серию как вина с фруктовыми добавками. В ответе компания не перечисляла отдельные вкусы."
+      ]
+    },
+    {
+      "id": "bfe-tropical-moscato-iconic-strawberry",
+      "name": "Tropical Moscato Iconic Strawberry",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "abv": 5.5,
+      "retail_optional": true,
+      "product_scope": [
+        "Производитель описывает эту серию как вина с фруктовыми добавками. В ответе компания не перечисляла отдельные вкусы."
+      ]
+    },
+    {
+      "id": "bfe-tropical-moscato-lux-mango",
+      "name": "Tropical Moscato Lux Mango",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "retail_optional": true,
+      "product_scope": [
+        "Производитель описывает эту серию как вина с фруктовыми добавками. В ответе компания не перечисляла отдельные вкусы."
+      ]
+    },
+    {
+      "id": "bfe-tropical-moscato-lux-passion-fruit",
+      "name": "Tropical Moscato Lux Passion Fruit",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "retail_optional": true,
+      "product_scope": [
+        "Производитель описывает эту серию как вина с фруктовыми добавками. В ответе компания не перечисляла отдельные вкусы."
+      ]
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-appassimento",
+      "name": "Truffle Hunter Leda Appassimento",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-asti-docg-dolce",
+      "name": "Truffle Hunter Leda Asti DOCG Dolce",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Сладкое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-asti-docg-secco",
+      "name": "Truffle Hunter Leda Asti DOCG Secco",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Сухое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-barbaresco-docg",
+      "name": "Truffle Hunter Leda Barbaresco DOCG",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-barbera-dalba",
+      "name": "Truffle Hunter Leda Barbera d’Alba",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-barbera-dasti",
+      "name": "Truffle Hunter Leda Barbera d’Asti",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-barolo-docg",
+      "name": "Truffle Hunter Leda Barolo DOCG",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-blush-rose",
+      "name": "Truffle Hunter Leda Blush Rosé",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Розовое",
+      "sugar": "Сладкое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-brut-cuvee",
+      "name": "Truffle Hunter Leda Brut Cuvée",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Брют",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-brut-rose",
+      "name": "Truffle Hunter Leda Brut Rosé",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Розовое",
+      "sugar": "Брют",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-casa-rossa",
+      "name": "Truffle Hunter Leda Casa Rossa",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "sugar": "Сладкое",
+      "abv": 4.5,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-dolcetto-dalba",
+      "name": "Truffle Hunter Leda Dolcetto d’Alba",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-gavi-di-gavi-docg",
+      "name": "Truffle Hunter Leda Gavi di Gavi DOCG",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-gavi-docg",
+      "name": "Truffle Hunter Leda Gavi DOCG",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-langhe-doc-arneis",
+      "name": "Truffle Hunter Leda Langhe DOC Arneis",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-langhe-doc-chardonnay",
+      "name": "Truffle Hunter Leda Langhe DOC Chardonnay",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-langhe-doc-favorita",
+      "name": "Truffle Hunter Leda Langhe DOC Favorita",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-moscato-dasti-docg",
+      "name": "Truffle Hunter Leda Moscato d’Asti DOCG",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "BestWine24",
+          "checked_at": "2026-12-29"
+        },
+        {
+          "network": "Винотеки.ру",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Белое",
+      "sugar": "Сладкое",
+      "abv": 5.5,
+      "volume_ml": 750
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-moscato-dasti-docg-2025",
+      "name": "Truffle Hunter Leda Moscato d’Asti DOCG 2025",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "Decanter",
+          "checked_at": "2026-12-29"
+        },
+        {
+          "network": "SimpleWine",
+          "checked_at": "2026-12-29"
+        },
+        {
+          "network": "Vinela",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Белое",
+      "sugar": "Сладкое",
+      "abv": 5.5,
+      "vintage": 2025,
+      "volume_ml": 750
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-moscato-rose",
+      "name": "Truffle Hunter Leda Moscato Rosé",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Розовое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-moscato-spumante",
+      "name": "Truffle Hunter Leda Moscato Spumante",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-nebbiolo-dalba",
+      "name": "Truffle Hunter Leda Nebbiolo d’Alba",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-piemonte-bianco-doc-2024",
+      "name": "Truffle Hunter Leda Piemonte Bianco DOC 2024",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "SimpleWine",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Белое",
+      "abv": 13,
+      "vintage": 2024,
+      "sugar": "Полусухое",
+      "volume_ml": 750
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-piemonte-doc-barbera",
+      "name": "Truffle Hunter Leda Piemonte DOC Barbera",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-piemonte-doc-bianco-spumante",
+      "name": "Truffle Hunter Leda Piemonte DOC Bianco Spumante",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-piemonte-doc-rose-spumante",
+      "name": "Truffle Hunter Leda Piemonte DOC Rosé Spumante",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Розовое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-piemonte-rosso-doc-2024",
+      "name": "Truffle Hunter Leda Piemonte Rosso DOC 2024",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [
+        {
+          "network": "BestWine24",
+          "checked_at": "2026-12-29"
+        },
+        {
+          "network": "Vinela",
+          "checked_at": "2026-12-29"
+        }
+      ],
+      "color": "Красное",
+      "abv": 13.5,
+      "vintage": 2024,
+      "sugar": "Полусухое",
+      "volume_ml": 750
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-prosecco-doc",
+      "name": "Truffle Hunter Leda Prosecco DOC",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-prosecco-doc-rose",
+      "name": "Truffle Hunter Leda Prosecco DOC Rosé",
+      "category": "Игристое вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Розовое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-sweet-red-wine",
+      "name": "Truffle Hunter Leda Sweet Red Wine",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Красное",
+      "sugar": "Сладкое",
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-truffle-hunter-leda-sweet-white-wine",
+      "name": "Truffle Hunter Leda Sweet White Wine",
+      "category": "Вино",
+      "reply_id": "bosio-2026-12-28",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Сладкое",
+      "retail_optional": true
     }
   ]
 }

@@ -19779,7 +19779,7 @@
   },
   "rfa-2ba6e7fbe49d": {
     "level": 3,
-    "scale": "sparkling",
+    "scale": "wine",
     "volume_ml": 750,
     "observed_at": null,
     "market_estimate": true
@@ -21745,5 +21745,323 @@
     "scale": "na_wine",
     "volume_ml": 750,
     "observed_at": "2026-12-29"
+  },
+  "bfe-bosio-gavi-di-gavi-docg": {
+    "level": 3,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-bosio-gavi-docg": {
+    "level": 3,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-bosio-asti-docg-dolce-millesimato": {
+    "level": 3,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-bosio-moscato-spumante-dolce": {
+    "level": 3,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-bosio-cuvee-brut": {
+    "level": 3,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-bosio-asti-docg-secco": {
+    "level": 3,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-bosio-moscato-spumante-rose-dolce": {
+    "level": 3,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-truffle-hunter-leda-moscato-dasti-docg": {
+    "level": 4,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-antico-monastero-moscato-dasti-docg": {
+    "level": 3,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-antico-monastero-prosecco-extra-dry": {
+    "level": 3,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-antico-monastero-asti-dolce": {
+    "level": 4,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-diamante-prosecco-extra-dry": {
+    "level": 3,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-bruni-asti": {
+    "level": 3,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-luca-bosio-langhe-doc-favorita-2024": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-truffle-hunter-leda-moscato-dasti-docg-2025": {
+    "level": 4,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-luca-bosio-barbera-dasti-2024": {
+    "level": 3,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-luca-bosio-barbera-dasti-2025": {
+    "level": 3,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-bruni-asti-2022": {
+    "level": 3,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-bruni-asti-2023": {
+    "level": 3,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-bruni-asti-2024": {
+    "level": 3,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-bruni-asti-2025": {
+    "level": 3,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-bruni-asti-2026": {
+    "level": 3,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-truffle-hunter-leda-piemonte-bianco-doc-2024": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-bel-colle-barolo-docg-2020": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-bel-colle-barolo-docg-2021": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-bel-colle-barolo-docg-2022": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-bel-colle-barolo-docg-simposio-2020": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-bel-colle-barolo-docg-simposio-2022": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-bel-colle-barolo-docg-monvigliero-2020": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-bel-colle-barolo-docg-monvigliero-2021": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-bel-colle-barolo-docg-monvigliero-2022": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-truffle-hunter-leda-piemonte-rosso-doc-2024": {
+    "level": 3,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-bel-colle-barolo-docg-riserva-10-years-2017": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-bel-colle-barolo-docg-riserva-10-years-2016": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-bosio-gavi-di-gavi-docg-2019": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-bel-colle-barolo-docg-riserva-10-years-2014": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "bfe-bel-colle-barolo-docg-riserva-10-years-2015": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "na-oddbird-spumante": {
+    "level": 4,
+    "scale": "na_sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "na-oddbird-blanc-de-blancs": {
+    "level": 4,
+    "scale": "na_sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "na-oddbird-prade-chardonnay": {
+    "level": 5,
+    "scale": "na_wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "na-oddbird-prade-rouge": {
+    "level": 5,
+    "scale": "na_wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "na-oddbird-blanc-chardonnay": {
+    "level": 4,
+    "scale": "na_sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "na-erdinger-alkoholfrei": {
+    "level": 3,
+    "scale": "na_beer",
+    "volume_ml": 500,
+    "observed_at": "2026-12-29"
+  },
+  "na-disfrutando-blanco": {
+    "level": 2,
+    "scale": "na_wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "na-disfrutando-rosado": {
+    "level": 2,
+    "scale": "na_wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "na-disfrutando-tinto": {
+    "level": 2,
+    "scale": "na_wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "na-disfrutando-blanco-espumoso": {
+    "level": 3,
+    "scale": "na_sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "na-disfrutando-rosado-espumoso": {
+    "level": 3,
+    "scale": "na_sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "na-dr-lo-still": {
+    "level": 5,
+    "scale": "na_wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "na-dr-lo-sparkling": {
+    "level": 4,
+    "scale": "na_sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-29"
+  },
+  "na-carl-jung-cuvee-white": {
+    "level": 5,
+    "scale": "na_wine",
+    "volume_ml": 750,
+    "observed_at": "2026-10-30"
+  },
+  "na-carl-jung-cuvee-red": {
+    "level": 5,
+    "scale": "na_wine",
+    "volume_ml": 750,
+    "observed_at": "2026-10-30"
+  },
+  "na-codorniu-zero-blanco": {
+    "level": 3,
+    "scale": "na_sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-10-30"
   }
 }

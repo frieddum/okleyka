@@ -4,6 +4,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from privacy_guard import private_reference
 from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -15,7 +16,13 @@ original = json.loads(source.read_text(encoding="utf-8"))
 loaded = load_replies(source, ROOT / "site")
 data = json.loads((ROOT / "_site/data/verified.json").read_text(encoding="utf-8"))
 rows = {r[0]: r for r in data["records"]}
-assert len(loaded["items"]) == 267
+bosio = [i for i in loaded["items"] if i["reply_id"] == "bosio-2026-12-28"]
+assert len(loaded["items"]) - len(bosio) == 266
+assert len(bosio) == 176
+assert sum(bool(i["chains"]) for i in bosio) == 38
+assert all(i["id"] in data["price_levels"] for i in bosio if i["chains"])
+assert all(i["status"] == "vegan" for i in bosio)
+assert all((i["id"] in data["nonalcoholic"]) == (i["id"] == "na-bruni-zero-sparkling") for i in bosio)
 ararat = [i for i in loaded["items"] if i["id"].startswith("reply-ararat-")]
 assert len(ararat) == 25
 assert sum(i["status"] == "vegan" for i in ararat) == 24
@@ -28,7 +35,8 @@ ararat_page = (ROOT / "_site/ararat.html").read_text(encoding="utf-8")
 assert "distillate derived from natural Armenian honey" in ararat_page
 # JSON-LD reserves these keys; no other @ is allowed, including in JSON values.
 privacy_page = re.sub(r'"@(context|type|id|graph)"\s*:', '"schema-key":', ararat_page)
-assert not re.search(r"@|mail\.google", privacy_page)
+assert not re.search(r"@|mail\.google|signitic", privacy_page)
+assert not private_reference(privacy_page)
 for item in loaded["items"]:
     row = rows[item["id"]]
     assessment = data["assessments"][row[15]]
@@ -81,7 +89,7 @@ with TemporaryDirectory() as tmp:
     path = Path(tmp) / "replies.json"
     for change in (
         lambda d: d["replies"]["pjk-2026-10-26"].update(public_page="../private.html"),
-        lambda d: d["replies"]["pjk-2026-10-26"].update(public_page="https://mail.google.com/"),
+        lambda d: d["replies"]["pjk-2026-10-26"].update(public_page="https://mail.example.invalid/"),
         lambda d: d["replies"]["pjk-2026-10-26"].update(public_page="missing.html"),
         lambda d: d["items"][0].update(chains=[]),
         lambda d: d["items"][0].update(status="vegan"),
@@ -100,6 +108,7 @@ with TemporaryDirectory() as tmp:
 
 public = source.read_text(encoding="utf-8") + (ROOT / "_site/peter-jakob-kuehn.html").read_text(encoding="utf-8")
 assert not re.search(r"[\w.+-]+@[\w-]+\.[a-z]{2,}|mailto:|\b[A-Za-z]:[\\/]|\+\d[\d ()-]{8,}|₽|mail\.google", public, re.I)
+assert not private_reference(public)
 assert "Unsere Weine enthalten keine Zutaten tierischen Ursprungs" in public
 print("Direct replies: scoped statuses, retail presence, local sources, wine attributes and privacy passed")
 
@@ -131,6 +140,7 @@ assert 'Microcol Alpha' in myskhako_page
 assert 'Ответ можно опубликовать' not in myskhako_page
 assert 'не меняется. ?' not in myskhako_page
 assert not re.search(r"mailto:|mail\.google|[\w.+-]+@|\+7", myskhako_page)
+assert not private_reference(myskhako_page)
 myskhako_items = [i for i in loaded["items"] if i["reply_id"] == "myskhako-2026-11-05"]
 assert len(myskhako_items) == 48
 assert sum(rows[i["id"]][18] for i in myskhako_items) == 18
@@ -176,6 +186,7 @@ for item in pending:
 assert all(item_id in rows for item_id in ids)
 assert "<!-- PRODUCER_REPLIES -->" not in page
 assert not re.search(r"mail\.google|mailto:|(?<![A-Za-z])[A-Za-z]:[\\/]", page)
+assert not private_reference(page)
 translations = json.loads((ROOT / "data/translations_en.json").read_text(encoding="utf-8"))
 with TemporaryDirectory() as tmp:
     synthetic = copy.deepcopy(original)

@@ -36,6 +36,8 @@
     "Дата проверки каталога магазина":"Retail catalogue check date",
     "Источники":"Sources",
     "Пост в Telegram":"Telegram post",
+    "Сайт производителя":"Producer website",
+    "Снимок страницы":"Page captured",
     "Открыть скриншот":"Open screenshot",
     "нишевое веганство":"Nishevoe veganstvo",
     "Замечен в продаже":"Observed in retail",

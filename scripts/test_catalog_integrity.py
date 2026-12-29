@@ -15,6 +15,8 @@ read=lambda p:json.loads((root/p).read_text(encoding='utf-8'))
 data=read('_site/data/verified.json')
 rows={r[0]:r for r in data['records']}
 archive=read('_site/data/archive.json')
+for group in (data, archive):
+    assert {row[15] for row in group['records']} == set(range(len(group['assessments']))), 'Unreferenced assessment in published JSON'
 all_ids=set(rows)|{r[0] for r in archive['records']}
 aliases=data['aliases']
 direct_ids={i['id'] for i in read('data/producer_replies.json')['items']}
@@ -77,6 +79,8 @@ out,_=merge_cards.merge([row('a','Spirit',None,40),row('unknown','Spirit'),row('
 assert len(out)==2  # An unknown ABV must not bridge two different known strengths.
 out,_=merge_cards.merge([row('a','Fruitage 3.4%'),row('b','Fruitage',None,3.9)],assessment)
 assert len(out)==2
+out,_=merge_cards.merge([row(s,'Farmhouse Draught Cider '+s,None,6) for s in ('Dry','Sweet','Medium')],assessment)
+assert len(out)==3
 out,_=merge_cards.merge([row('a','Spirit 40%'),row('b','Spirit 43%')],assessment)
 assert len(out)==2
 assert abv_from_name('Fruitage 3.4–3.9%') is None

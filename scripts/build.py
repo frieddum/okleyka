@@ -21,6 +21,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import privacy_guard  # noqa: E402
 import wine_attrs as wa  # noqa: E402
 from producer_rules import RULES, RULE_ALIASES, color_key  # noqa: E402
 import merge_cards  # noqa: E402
@@ -72,6 +73,8 @@ PRIVACY_PATTERNS = [
 
 
 def fail(msg):
+    if privacy_guard.issue(str(msg)):
+        msg = "Обнаружены приватные данные. Подробности скрыты."
     print("ОШИБКА:", msg, file=sys.stderr)
     sys.exit(1)
 
@@ -80,14 +83,14 @@ def privacy_check(raw, data):
     for label, pat in PRIVACY_PATTERNS:
         m = pat.search(raw)
         if m:
-            fail(f"в исходном JSON найдено похожее на «{label}»: {m.group(0)!r}")
+            fail(f"в исходном JSON найдено похожее на «{label}». Значение скрыто.")
     allowed_urls = set()
     for r in data.get("verified", []):
         for ref in (r.get("assessment") or {}).get("references") or []:
             allowed_urls.add(ref.get("url"))
     for url in re.findall(r"https?://[^\s\"]+", raw):
         if url not in allowed_urls:
-            fail(f"ссылка вне поля источников: {url}")
+            fail("ссылка вне поля источников. Значение скрыто.")
 
 
 def clean(s):
@@ -247,9 +250,11 @@ def wine_attrs(name, category):
         if re.search(rf"(?<![а-яa-z/]){p}(?![а-яa-z])", low):
             sugar = lab
             break
+    # Barbera d’Asti is a still red wine. The appellation alone does not mean sparkling Asti.
+    style_text = re.sub(r"\b(?:barbera|барбера)\s+(?:d|д)[’\x27\s-]*(?:asti|асти)\b", "", low)
     sparkling = bool(re.search(r"игрист|шампанск|газированн|шипуч|фризанте|frizzante|spumante|спуманте|просекко|prosecco|"
                                r"\b(?:sparkling|alta langa)\b|креман|cremant|cava|кава|асти|(?<![a-z])asti(?![a-z])|ламбруско|lambrusco|petillant|петнат|pet.nat",
-                               low + " " + (category or "").lower()))
+                               style_text + " " + (category or "").lower()))
     return color, sugar, sparkling
 
 
@@ -289,12 +294,12 @@ def main():
     # Пересмотренные решения: data/overrides.json, запись ищется по сети и точному названию из снимка.
     overrides = {}
     if OVERRIDES.exists():
-        for o in json.loads(OVERRIDES.read_text(encoding="utf-8")).get("overrides", []):
+        for number, o in enumerate(json.loads(OVERRIDES.read_text(encoding="utf-8")).get("overrides", []), 1):
             if o.get("status") not in STATUS_CODE:
-                fail(f"overrides.json: неизвестный статус {o.get('status')!r}")
+                fail(f"overrides.json: неизвестный статус в записи {number}")
             for ref in o.get("refs") or []:
                 if ref.get("type") not in ALLOWED_REF_TYPES or not str(ref.get("url", "")).startswith("https://"):
-                    fail(f"overrides.json: недопустимый источник {ref!r}")
+                    fail(f"overrides.json: недопустимый источник в записи {number}")
             overrides[(o["network"], o["name"])] = o
     used_overrides = set()
     skipped = {"unclear": 0}
@@ -315,7 +320,7 @@ def main():
     def add(r, kind):
         a = r.get("assessment")
         if not a:
-            fail(f"запись без решения в разделе verified: {r.get('name')!r}")
+            fail("запись без решения в разделе verified")
         o = overrides.get((r.get("network"), r.get("name")))
         if o:
             used_overrides.add((r.get("network"), r.get("name")))
@@ -324,7 +329,7 @@ def main():
                      references=o.get("refs") or a.get("references"), revised_from=a["status"])
         status = STATUS_CODE.get(a["status"])
         if not status:
-            fail(f"неизвестный статус {a['status']!r}")
+            fail("неизвестный статус в разделе verified")
         # «Неясно» и «Противоречие» не публикуются: на сайте только позиции с однозначным ответом производителя.
         if status in ("u", "c"):
             skipped["unclear"] += 1
@@ -339,7 +344,7 @@ def main():
             refs = []
             for ref in a.get("references") or []:
                 if ref.get("type") not in ALLOWED_REF_TYPES:
-                    fail(f"неизвестный тип источника {ref.get('type')!r}")
+                    fail("неизвестный тип источника в разделе verified")
                 refs.append({"type": ref["type"], "url": ref["url"]})
             pub = {
                 "status": a["status"],
@@ -413,7 +418,7 @@ def main():
         for it in extra["items"]:
             if extra_path.name == "global_vegan.json" and (it["status"] != "vegan" or not it.get("scope_reviewed") or it.get("chains")):
                 fail(f"global_vegan: требуется проверенное веганское решение без привязки к сети {it['id']}")
-            if direct or extra_path.name == "azbuka_additions.json":
+            if direct or extra_path.name == "azbuka_additions.json" or it.get("attributes_reviewed") is True:
                 direct_attrs[it["id"]] = it
             name = clean_name(it["name"])
             if direct:
@@ -646,6 +651,9 @@ def main():
                    "assessment", "wine_color", "wine_sugar", "sparkling"],
     }
 
+    for asset in (ROOT / "site").rglob("*"):
+        if asset.is_file() or asset.is_symlink():
+            privacy_guard.check_source(asset.relative_to(ROOT))
     if OUT.exists():
         shutil.rmtree(OUT)
     shutil.copytree(ROOT / "site", OUT)
@@ -678,7 +686,7 @@ def main():
     for b in json.loads((ROOT / "data/ru_breweries.json").read_text(encoding="utf-8"))["breweries"]:
         for key in ("name", "city", "note", "kind"): collect(b.get(key))
     missing = visible - translations.keys()
-    if missing: fail(f"English translations missing: {sorted(missing)[:10]}")
+    if missing: fail(f"English translations missing: {len(missing)}")
     (OUT / "content-en.js").write_text("window.CONTENT_EN=" + json.dumps(translations, ensure_ascii=False, separators=(",", ":")) + ";", encoding="utf-8")
     # Версия в ссылках на скрипты и стили: после обновления браузер не возьмёт старый файл из кэша.
     for page in OUT.glob("*.html"):
@@ -846,12 +854,71 @@ def main():
                 fail(f"card_posts: missing producer source or duplicate post on {rid}")
             row[15] = len(assessments)
             assessments.append(dict(base, refs=[*base["refs"], ref]))
-    dump("verified.json", {"records": active_records, "assessments": assessments, "aliases": aliases,
+    # Attach a dated capture only to an existing reviewed URL on the specified cards.
+    captures = json.loads((ROOT / "data/source_captures.json").read_text(encoding="utf-8"))
+    seen_images = set()
+    for shot in captures:
+        filename = shot["file"]
+        if (not re.fullmatch(r"[a-z0-9][a-z0-9-]*[.]webp", filename)
+                or filename in seen_images or not shot["cards"]
+                or len(set(shot["cards"])) != len(shot["cards"])):
+            fail(f"source_captures: invalid screenshot {filename}")
+        seen_images.add(filename)
+        image = f"images/evidence/{filename}"
+        image_path = OUT / image
+        if not image_path.is_file() or image_path.read_bytes()[8:12] != b"WEBP":
+            fail(f"source_captures: invalid file {image}")
+        stamp = date.fromisoformat(shot["captured_at"]).isoformat()
+        for rid in shot["cards"]:
+            if rid not in active_ids:
+                fail(f"source_captures: unknown product {rid}")
+            row = by_id[rid]
+            base = assessments[row[15]]
+            links = [dict(x) for x in base["refs"]]
+            match = [x for x in links if x["url"] == shot["url"] and (x["type"] in ("manufacturer", "Barnivore")
+                     or (x["type"] == "VeganRussian" and x["url"].startswith("https://veganrussian.ru/")))]
+            if len(match) != 1 or "screenshot" in match[0] or not shot["url"].startswith("https://"):
+                fail(f"source_captures: link mismatch on {rid} for {filename}")
+            match[0].update(screenshot=image, captured_at=stamp)
+            row[15] = len(assessments)
+            assessments.append(dict(base, refs=links))
+    # Каждый файл включает только обоснования своих карточек.
+    # Порядок индексов локален для выгрузки, исходные записи остаются неизменными.
+    from urllib.parse import urlsplit
+
+    def public_section(rows):
+        used = sorted({row[15] for row in rows})
+        if any(index < 0 or index >= len(assessments) for index in used):
+            fail("у карточки отсутствует обоснование")
+        for index in used:
+            for ref in assessments[index]["refs"]:
+                url = ref.get("url")
+                if not isinstance(url, str) or re.search(r"[\s\\\x00-\x1f\x7f]", url):
+                    fail(f"некорректная ссылка в обосновании {index}")
+                if ref.get("type") == "producer_reply":
+                    if not re.fullmatch(r"[a-z0-9][a-z0-9-]*\.html", url) or not (OUT / url).is_file():
+                        fail(f"producer_reply: invalid local page in assessment {index}")
+                    continue
+                try:
+                    parsed = urlsplit(url)
+                    valid = (parsed.scheme == "https" and parsed.hostname and "." in parsed.hostname
+                             and parsed.username is None and parsed.port in (None, 443))
+                except ValueError:
+                    valid = False
+                if not valid:
+                    fail(f"требуется HTTPS-ссылка на внешний источник в обосновании {index}")
+        index_map = {old: new for new, old in enumerate(used)}
+        records = [row[:15] + [index_map[row[15]]] + row[16:] for row in rows]
+        return {"records": records, "assessments": [assessments[index] for index in used]}
+
+    current = public_section(active_records)
+    past = public_section(archived_records)
+    dump("verified.json", {**current, "aliases": aliases,
                            "nonalcoholic_only_networks": delivery_only,
                            "nonalcoholic": {rid: a for rid, a in nonalcoholic.items() if rid in active_ids},
                            "price_levels": {rid: band for rid, band in prices.items() if rid not in archived
                                             and (by_id[rid][2] or (rid in nonalcoholic and band.get("market_estimate")))}})
-    dump("archive.json", {"records": archived_records, "assessments": assessments, "price_levels": {}, "archived": archived,
+    dump("archive.json", {**past, "price_levels": {}, "archived": archived,
                           "nonalcoholic_only_networks": delivery_only,
                           "nonalcoholic": {rid: a for rid, a in nonalcoholic.items() if rid in {r[0] for r in archived_records}}})
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
@@ -860,17 +927,17 @@ def main():
 
     for rec in verified:
         if re.search(r"₽|руб\.?(?:\s|$)|В корзину|Цена за ", rec[3]):
-            fail(f"в названии осталась цена: {rec[3]!r}")
+            fail("в названии осталась цена")
 
     from search_pages import write_search_pages
     search_urls = write_search_pages(OUT)
 
     # Финальная проверка: в публикуемых файлах нет ссылок, кроме разрешённых источников.
-    allowed = {ref["url"] for a in assessments for ref in a["refs"]}
+    allowed = {ref["url"] for group in (current, past) for a in group["assessments"] for ref in a["refs"]}
     # Пивоварни: допускаются только ссылки на записи VeganRussian.
     for b in (json.loads(brew.read_text(encoding="utf-8"))["breweries"] if brew.exists() else []):
         if not b["url"].startswith("https://"):
-            fail(f"ru_breweries.json: ссылка на источник должна быть https: {b['url']}")
+            fail("ru_breweries.json: ссылка на источник должна быть https")
         allowed.add(b["url"])
     allowed |= {"https://veganrussian.ru/", "https://www.barnivore.com/", "https://www.barnivore.com/terms", "http://www.w3.org/2000/svg"}
     # Manufacturer catalogues linked from the reviewed producer summaries.
@@ -880,15 +947,22 @@ def main():
     allowed_files = {".html", ".js", ".css", ".json", ".woff2", ".svg", ".webp", ".txt", ".xml", ""}
 
     def check_file(f):
+        rel = f.relative_to(OUT)
+        privacy_guard.enforce(rel, privacy_guard.file_issue(rel))
+        if f.is_symlink():
+            fail("символическая ссылка в сборке")
         if f.is_dir():
             return
+        if not f.suffix and rel.as_posix() not in {".nojekyll", "CNAME"}:
+            fail("неизвестный файл без расширения в сборке")
         if f.suffix not in allowed_files and f != OUT / "favicon.ico":
             fail(f"неожиданный файл в публикации: {f.relative_to(OUT)}")
-        if f.suffix in {".json", ".html", ".js", ".css", ".svg", ".txt", ".xml"}:
+        if f.suffix in {".json", ".html", ".js", ".css", ".svg", ".txt", ".xml", ""}:
             text = f.read_text(encoding="utf-8")
+            privacy_guard.enforce(rel, privacy_guard.issue(text, rel.as_posix() == "method.html"))
             for url in re.findall(r"https?://[^\s\"'<>)`]+", text):
                 if url not in allowed and not url.startswith("https://github.com/"):
-                    fail(f"{f.name}: неожиданная ссылка {url}")
+                    fail(f"{f.name}: неожиданная ссылка. Значение скрыто.")
 
     # Check every finished file on disk. Overlap the many small reads on Windows.
     with ThreadPoolExecutor(max_workers=6) as pool:

@@ -725,13 +725,16 @@
       if (a.rationale) html += `<section class="section"><h2>Почему</h2><p class="rationale">${esc(a.rationale)}</p>${revised}</section>`;
       const src = [], posts = [];
       for (const ref of a.refs) {
-        if (ref.type === 'Telegram') {
+        if (ref.screenshot) {
+          const telegram = ref.type === 'Telegram';
+          const title = telegram ? ref.channel : ref.type === 'manufacturer' ? 'Сайт производителя' : ref.type;
+          const stamp = telegram ? ref.published_at : ref.captured_at;
           const image = esc(ref.screenshot);
           posts.push(`<figure class="post-proof">
             <a href="${image}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${image}" alt="" loading="lazy"></a>
             <figcaption>
-              <a href="${esc(ref.url)}" target="_blank" rel="noopener nofollow">${esc(ref.channel)}</a>
-              <span><span>Пост в Telegram</span> · <time datetime="${esc(ref.published_at)}">${esc(dateLabel(ref.published_at))}</time></span>
+              <a href="${esc(ref.url)}" target="_blank" rel="noopener nofollow">${esc(title)}</a>
+              <span><span>${telegram ? 'Пост в Telegram' : 'Снимок страницы'}</span> · <time datetime="${esc(stamp)}">${esc(dateLabel(stamp))}</time></span>
               <a href="${image}" target="_blank" rel="noopener">Открыть скриншот</a>
             </figcaption></figure>`);
           continue;

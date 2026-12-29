@@ -26268,6 +26268,4588 @@
    "volume_ml": 750,
    "abv": 0,
    "chains": []
+  },
+  {
+   "id": "na-oddbird-sparkling-orange-1",
+   "name": "Oddbird Low Intervention Sparkling Orange Nº 1",
+   "company": "Oddbird International AB",
+   "country": "Франция",
+   "category": "Игристое вино",
+   "status": "vegan",
+   "rationale": "В августе 2025 года Barnivore сохранил ответ из раздела вопросов и ответов Oddbird. Компания подтвердила, что все её вина подходят веганам и не имеют веганской сертификации.",
+   "scope": [
+    "Заявление относится ко всем винам Oddbird. На снимке видна цитата в Barnivore.",
+    "В составе деалкоголизированное вино, концентрированное виноградное сусло и сульфиты.",
+    "Оранжевое игристое из Эльзаса. Сорта винограда — пино гри, мускат, сильванер и гевюрцтраминер."
+   ],
+   "refs": [
+    {
+     "type": "Barnivore",
+     "url": "https://www.barnivore.com/products/69499-oddbird-wines"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://oddbird.com/products/low-intervention-sparkling-orange-n%C2%BA1"
+    }
+   ],
+   "evidence_date": "2025-08",
+   "reviewed_at": "2026-12-29",
+   "volume_ml": 750,
+   "chains": [],
+   "attributes_reviewed": true
+  },
+  {
+   "id": "na-oddbird-addiction",
+   "name": "Oddbird Addiction",
+   "company": "Oddbird International AB",
+   "country": "Испания",
+   "category": "Вино",
+   "status": "vegan",
+   "rationale": "В августе 2025 года Barnivore сохранил ответ из раздела вопросов и ответов Oddbird. Компания подтвердила, что все её вина подходят веганам и не имеют веганской сертификации.",
+   "scope": [
+    "Заявление относится ко всем винам Oddbird. На снимке видна цитата в Barnivore.",
+    "В составе деалкоголизированное вино, концентрированное виноградное сусло и сульфиты."
+   ],
+   "refs": [
+    {
+     "type": "Barnivore",
+     "url": "https://www.barnivore.com/products/69499-oddbird-wines"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://oddbird.com/products/addiction"
+    }
+   ],
+   "evidence_date": "2025-08",
+   "reviewed_at": "2026-12-29",
+   "volume_ml": 750,
+   "chains": [],
+   "attributes_reviewed": true,
+   "color": "Красное"
+  },
+  {
+   "id": "na-oddbird-presence",
+   "name": "Oddbird Presence",
+   "company": "Oddbird International AB",
+   "country": "Франция",
+   "category": "Вино",
+   "status": "vegan",
+   "rationale": "В августе 2025 года Barnivore сохранил ответ из раздела вопросов и ответов Oddbird. Компания подтвердила, что все её вина подходят веганам и не имеют веганской сертификации.",
+   "scope": [
+    "Заявление относится ко всем винам Oddbird. На снимке видна цитата в Barnivore.",
+    "В составе деалкоголизированное вино, концентрированное виноградное сусло, углекислый газ и сульфиты."
+   ],
+   "refs": [
+    {
+     "type": "Barnivore",
+     "url": "https://www.barnivore.com/products/69499-oddbird-wines"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://oddbird.com/products/presence"
+    }
+   ],
+   "evidence_date": "2025-08",
+   "reviewed_at": "2026-12-29",
+   "volume_ml": 750,
+   "chains": [],
+   "attributes_reviewed": true,
+   "color": "Белое"
+  },
+  {
+   "id": "na-oddbird-white-2",
+   "name": "Oddbird Low Intervention Organic White Nº 2",
+   "company": "Oddbird International AB",
+   "country": "Франция",
+   "category": "Вино",
+   "status": "vegan",
+   "rationale": "В августе 2025 года Barnivore сохранил ответ из раздела вопросов и ответов Oddbird. Компания подтвердила, что все её вина подходят веганам и не имеют веганской сертификации.",
+   "scope": [
+    "Заявление относится ко всем винам Oddbird. На снимке видна цитата в Barnivore.",
+    "В составе деалкоголизированное вино, концентрированное виноградное сусло, углекислый газ и сульфиты.",
+    "Вторая версия из Эльзаса. У итальянской Nº 1 другой состав."
+   ],
+   "refs": [
+    {
+     "type": "Barnivore",
+     "url": "https://www.barnivore.com/products/69499-oddbird-wines"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://oddbird.com/products/low-intervention-organic-white-n%C2%BA-2"
+    }
+   ],
+   "evidence_date": "2025-08",
+   "reviewed_at": "2026-12-29",
+   "volume_ml": 750,
+   "chains": [],
+   "attributes_reviewed": true,
+   "color": "Белое"
+  },
+  {
+   "id": "na-oddbird-spumante-rose",
+   "name": "Oddbird Spumante Rosé",
+   "company": "Oddbird International AB",
+   "country": "Италия",
+   "category": "Игристое вино",
+   "status": "vegan",
+   "rationale": "В августе 2025 года Barnivore сохранил ответ из раздела вопросов и ответов Oddbird. Компания подтвердила, что все её вина подходят веганам и не имеют веганской сертификации.",
+   "scope": [
+    "Заявление относится ко всем винам Oddbird. На снимке видна цитата в Barnivore.",
+    "В составе деалкоголизированное вино, сахар, углекислый газ и сульфиты.",
+    "Итальянское розовое игристое из глеры и пино нуара."
+   ],
+   "refs": [
+    {
+     "type": "Barnivore",
+     "url": "https://www.barnivore.com/products/69499-oddbird-wines"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://oddbird.com/products/spumante-rose"
+    }
+   ],
+   "evidence_date": "2025-08",
+   "reviewed_at": "2026-12-29",
+   "volume_ml": 750,
+   "chains": [],
+   "attributes_reviewed": true,
+   "color": "Розовое"
+  },
+  {
+   "id": "na-oddbird-gsm",
+   "name": "Oddbird GSM",
+   "company": "Oddbird International AB",
+   "country": "Франция",
+   "category": "Вино",
+   "status": "vegan",
+   "rationale": "В августе 2025 года Barnivore сохранил ответ из раздела вопросов и ответов Oddbird. Компания подтвердила, что все её вина подходят веганам и не имеют веганской сертификации.",
+   "scope": [
+    "Заявление относится ко всем винам Oddbird. На снимке видна цитата в Barnivore.",
+    "В составе деалкоголизированное вино, концентрированное виноградное сусло, сульфиты и танины."
+   ],
+   "refs": [
+    {
+     "type": "Barnivore",
+     "url": "https://www.barnivore.com/products/69499-oddbird-wines"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://oddbird.com/products/gsm"
+    }
+   ],
+   "evidence_date": "2025-08",
+   "reviewed_at": "2026-12-29",
+   "volume_ml": 750,
+   "chains": [],
+   "attributes_reviewed": true,
+   "color": "Красное"
+  },
+  {
+   "id": "na-oddbird-spumante",
+   "name": "Oddbird Spumante",
+   "company": "Oddbird International AB",
+   "country": "Италия",
+   "category": "Игристое вино",
+   "status": "vegan",
+   "rationale": "В августе 2025 года Barnivore сохранил ответ из раздела вопросов и ответов Oddbird. Компания подтвердила, что все её вина подходят веганам и не имеют веганской сертификации.",
+   "scope": [
+    "Заявление относится ко всем винам Oddbird. На снимке видна цитата в Barnivore.",
+    "В составе деалкоголизированное вино, сахар, углекислый газ и сульфиты.",
+    "Белое игристое из глеры, регион Венето."
+   ],
+   "refs": [
+    {
+     "type": "Barnivore",
+     "url": "https://www.barnivore.com/products/69499-oddbird-wines"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://oddbird.com/products/spumante"
+    }
+   ],
+   "evidence_date": "2025-08",
+   "reviewed_at": "2026-12-29",
+   "volume_ml": 750,
+   "chains": [
+    {
+     "network": "METRO",
+     "checked_at": "2026-12-29"
+    },
+    {
+     "network": "SimpleWine",
+     "checked_at": "2026-12-29"
+    },
+    {
+     "network": "WineHelp",
+     "checked_at": "2026-12-29"
+    },
+    {
+     "network": "Винотеки.ру",
+     "checked_at": "2026-12-29"
+    },
+    {
+     "network": "КРЮ ПРОФИ",
+     "checked_at": "2026-12-29"
+    },
+    {
+     "network": "BestWine24",
+     "checked_at": "2026-12-29"
+    }
+   ],
+   "attributes_reviewed": true,
+   "color": "Белое"
+  },
+  {
+   "id": "na-oddbird-sparkling-rose",
+   "name": "Oddbird Sparkling Rosé",
+   "company": "Oddbird International AB",
+   "country": "Франция",
+   "category": "Игристое вино",
+   "status": "vegan",
+   "rationale": "В августе 2025 года Barnivore сохранил ответ из раздела вопросов и ответов Oddbird. Компания подтвердила, что все её вина подходят веганам и не имеют веганской сертификации.",
+   "scope": [
+    "Заявление относится ко всем винам Oddbird. На снимке видна цитата в Barnivore.",
+    "В составе деалкоголизированное вино, сахар, углекислый газ и сульфиты.",
+    "Французская версия из винограда сорта сира."
+   ],
+   "refs": [
+    {
+     "type": "Barnivore",
+     "url": "https://www.barnivore.com/products/69499-oddbird-wines"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://oddbird.com/products/sparkling-rose"
+    }
+   ],
+   "evidence_date": "2025-08",
+   "reviewed_at": "2026-12-29",
+   "volume_ml": 750,
+   "chains": [],
+   "attributes_reviewed": true,
+   "color": "Розовое"
+  },
+  {
+   "id": "na-oddbird-blanc-de-blancs",
+   "name": "Oddbird Blanc de Blancs Chardonnay & Colombard",
+   "company": "Oddbird International AB",
+   "country": "Франция",
+   "category": "Игристое вино",
+   "status": "vegan",
+   "rationale": "В августе 2025 года Barnivore сохранил ответ из раздела вопросов и ответов Oddbird. Компания подтвердила, что все её вина подходят веганам и не имеют веганской сертификации.",
+   "scope": [
+    "Заявление относится ко всем винам Oddbird. На снимке видна цитата в Barnivore.",
+    "В составе деалкоголизированное вино, сахар, углекислый газ и сульфиты.",
+    "Эту версию делают из шардоне и коломбара. Мёд упомянут только в описании аромата."
+   ],
+   "refs": [
+    {
+     "type": "Barnivore",
+     "url": "https://www.barnivore.com/products/69499-oddbird-wines"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://oddbird.com/products/blanc-de-blancs"
+    }
+   ],
+   "evidence_date": "2025-08",
+   "reviewed_at": "2026-12-29",
+   "volume_ml": 750,
+   "chains": [
+    {
+     "network": "SimpleWine",
+     "checked_at": "2026-12-29"
+    },
+    {
+     "network": "BestWine24",
+     "checked_at": "2026-12-29"
+    },
+    {
+     "network": "WineHelp",
+     "checked_at": "2026-12-29"
+    },
+    {
+     "network": "Винотеки.ру",
+     "checked_at": "2026-12-29"
+    },
+    {
+     "network": "КРЮ ПРОФИ",
+     "checked_at": "2026-12-29"
+    },
+    {
+     "network": "Сабонис",
+     "checked_at": "2026-12-29"
+    },
+    {
+     "network": "Первый Нос",
+     "checked_at": "2026-12-29"
+    }
+   ],
+   "attributes_reviewed": true,
+   "color": "Белое"
+  },
+  {
+   "id": "na-oddbird-white-1",
+   "name": "Oddbird Low Intervention Organic White Nº 1",
+   "company": "Oddbird International AB",
+   "country": "Италия",
+   "category": "Вино",
+   "status": "vegan",
+   "rationale": "В августе 2025 года Barnivore сохранил ответ из раздела вопросов и ответов Oddbird. Компания подтвердила, что все её вина подходят веганам и не имеют веганской сертификации.",
+   "scope": [
+    "Заявление относится ко всем винам Oddbird. На снимке видна цитата в Barnivore.",
+    "В составе деалкоголизированное вино, сахар, углекислый газ и сульфиты.",
+    "Выпуск из Венето. Сорта винограда — гарганега и веспайола."
+   ],
+   "refs": [
+    {
+     "type": "Barnivore",
+     "url": "https://www.barnivore.com/products/69499-oddbird-wines"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://news.cision.com/se/oddbird/r/oddbird-lanserar-varldens-forsta-alkoholbefriade-naturviner%2Cc3344772"
+    }
+   ],
+   "evidence_date": "2025-08",
+   "reviewed_at": "2026-12-29",
+   "volume_ml": 750,
+   "chains": [],
+   "attributes_reviewed": true,
+   "color": "Белое",
+   "abv": 0
+  },
+  {
+   "id": "na-oddbird-red-1",
+   "name": "Oddbird Low Intervention Organic Red Nº 1",
+   "company": "Oddbird International AB",
+   "country": "Италия",
+   "category": "Вино",
+   "status": "vegan",
+   "rationale": "В августе 2025 года Barnivore сохранил ответ из раздела вопросов и ответов Oddbird. Компания подтвердила, что все её вина подходят веганам и не имеют веганской сертификации.",
+   "scope": [
+    "Заявление относится ко всем винам Oddbird. На снимке видна цитата в Barnivore.",
+    "В составе деалкоголизированное вино из мерло и пино нуара, сахар, метабисульфит натрия и диметилдикарбонат."
+   ],
+   "refs": [
+    {
+     "type": "Barnivore",
+     "url": "https://www.barnivore.com/products/69499-oddbird-wines"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://news.cision.com/se/oddbird/r/oddbird-lanserar-varldens-forsta-alkoholbefriade-naturviner%2Cc3344772"
+    }
+   ],
+   "evidence_date": "2025-08",
+   "reviewed_at": "2026-12-29",
+   "volume_ml": 750,
+   "chains": [],
+   "attributes_reviewed": true,
+   "color": "Красное",
+   "abv": 0
+  },
+  {
+   "id": "na-oddbird-prade-chardonnay",
+   "name": "Oddbird Domaine de la Prade Chardonnay",
+   "company": "Oddbird International AB",
+   "country": "Франция",
+   "category": "Вино",
+   "status": "vegan",
+   "rationale": "В августе 2025 года Barnivore сохранил ответ из раздела вопросов и ответов Oddbird. Компания подтвердила, что все её вина подходят веганам и не имеют веганской сертификации.",
+   "scope": [
+    "Заявление относится ко всем винам Oddbird. На снимке видна цитата в Barnivore.",
+    "В составе деалкоголизированное вино, сахар, углекислый газ и сульфиты."
+   ],
+   "refs": [
+    {
+     "type": "Barnivore",
+     "url": "https://www.barnivore.com/products/69499-oddbird-wines"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://oddbird.com/wp-content/themes/oddbird-web/assets/data/download/Oddbird_Technical_Sheet.pdf#page=7"
+    }
+   ],
+   "evidence_date": "2025-08",
+   "reviewed_at": "2026-12-29",
+   "volume_ml": 750,
+   "chains": [
+    {
+     "network": "КРЮ ПРОФИ",
+     "checked_at": "2026-12-29"
+    }
+   ],
+   "attributes_reviewed": true,
+   "color": "Белое",
+   "abv": 0
+  },
+  {
+   "id": "na-oddbird-prade-rouge",
+   "name": "Oddbird Domaine de la Prade Merlot / Shiraz",
+   "company": "Oddbird International AB",
+   "country": "Франция",
+   "category": "Вино",
+   "status": "vegan",
+   "rationale": "В августе 2025 года Barnivore сохранил ответ из раздела вопросов и ответов Oddbird. Компания подтвердила, что все её вина подходят веганам и не имеют веганской сертификации.",
+   "scope": [
+    "Заявление относится ко всем винам Oddbird. На снимке видна цитата в Barnivore.",
+    "Тихое красное из мерло и шираза. У разных выпусков отличаются содержание сахара и остаточная крепость."
+   ],
+   "refs": [
+    {
+     "type": "Barnivore",
+     "url": "https://www.barnivore.com/products/69499-oddbird-wines"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://oddbird.com/wp-content/themes/oddbird-web/assets/data/download/Oddbird_Technical_Sheet.pdf#page=6"
+    }
+   ],
+   "evidence_date": "2025-08",
+   "reviewed_at": "2026-12-29",
+   "volume_ml": 750,
+   "chains": [
+    {
+     "network": "SimpleWine",
+     "checked_at": "2026-12-29"
+    },
+    {
+     "network": "КРЮ ПРОФИ",
+     "checked_at": "2026-12-29"
+    },
+    {
+     "network": "WineHelp",
+     "checked_at": "2026-12-29"
+    }
+   ],
+   "attributes_reviewed": true,
+   "color": "Красное"
+  },
+  {
+   "id": "na-oddbird-blanc-chardonnay",
+   "name": "Oddbird Blanc de Blancs Chardonnay",
+   "company": "Oddbird International AB",
+   "country": "Франция",
+   "category": "Игристое вино",
+   "status": "vegan",
+   "rationale": "В августе 2025 года Barnivore сохранил ответ из раздела вопросов и ответов Oddbird. Компания подтвердила, что все её вина подходят веганам и не имеют веганской сертификации.",
+   "scope": [
+    "Заявление относится ко всем винам Oddbird. На снимке видна цитата в Barnivore.",
+    "Ранний вариант из 100% шардоне. У более позднего купажа с коломбаром отдельная карточка."
+   ],
+   "refs": [
+    {
+     "type": "Barnivore",
+     "url": "https://www.barnivore.com/products/69499-oddbird-wines"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://oddbird.com/wp-content/themes/oddbird-web/assets/data/download/Oddbird_Technical_Sheet.pdf#page=4"
+    }
+   ],
+   "evidence_date": "2025-08",
+   "reviewed_at": "2026-12-29",
+   "volume_ml": 750,
+   "chains": [
+    {
+     "network": "SimpleWine",
+     "checked_at": "2026-12-29"
+    }
+   ],
+   "attributes_reviewed": true,
+   "color": "Белое"
+  },
+  {
+   "id": "na-disfrutando-blanco",
+   "name": "Disfrutando 0,0 Blanco Verdejo",
+   "company": "Bodegas Juan Gil",
+   "country": "Испания",
+   "category": "Вино",
+   "status": "vegan",
+   "rationale": "В техническом листе этого вина Viñas Familia Gil прямо указала, что оно подходит веганам.",
+   "scope": [
+    "На электронной этикетке указаны деалкоголизированное вино, натуральные ароматизаторы, диметилдикарбонат (E242) и диоксид серы."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://store.gilfamily.es/products/item/49/disfrutand00--blanco/pdf"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.u-label.com/qr/322da5a7b3084"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "volume_ml": 750,
+   "chains": [
+    {
+     "network": "КуулКлевер / ОТДОХНИ",
+     "checked_at": "2026-12-29"
+    }
+   ],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Белое",
+   "sugar": "Сухое",
+   "abv": 0
+  },
+  {
+   "id": "na-disfrutando-rosado",
+   "name": "Disfrutando 0,0 Rosado Tempranillo & Syrah",
+   "company": "Bodegas Juan Gil",
+   "country": "Испания",
+   "category": "Вино",
+   "status": "vegan",
+   "rationale": "В техническом листе этого вина Viñas Familia Gil прямо указала, что оно подходит веганам.",
+   "scope": [
+    "На электронной этикетке указаны деалкоголизированное вино, натуральные ароматизаторы, диметилдикарбонат (E242) и диоксид серы."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://store.gilfamily.es/products/item/50/disfrutand00-rosado/pdf"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://u-label.io/qr/67a28e27cce8a/01/08436610930741/22/67a28e27cce8a"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "volume_ml": 750,
+   "chains": [
+    {
+     "network": "КуулКлевер / ОТДОХНИ",
+     "checked_at": "2026-12-29"
+    }
+   ],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Розовое",
+   "sugar": "Сухое",
+   "abv": 0
+  },
+  {
+   "id": "na-disfrutando-tinto",
+   "name": "Disfrutando 0,0 Tinto Monastrell & Syrah",
+   "company": "Bodegas Juan Gil",
+   "country": "Испания",
+   "category": "Вино",
+   "status": "vegan",
+   "rationale": "В техническом листе этого вина Viñas Familia Gil прямо указала, что оно подходит веганам.",
+   "scope": [
+    "На электронной этикетке указаны деалкоголизированное вино, натуральные ароматизаторы, диметилдикарбонат (E242) и диоксид серы."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://store.gilfamily.es/products/item/72/disfrutand00-tinto/pdf"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://u-label.io/qr/C0529cf1da28f"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "volume_ml": 750,
+   "chains": [
+    {
+     "network": "КуулКлевер / ОТДОХНИ",
+     "checked_at": "2026-12-29"
+    }
+   ],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Красное",
+   "sugar": "Сухое",
+   "abv": 0
+  },
+  {
+   "id": "na-disfrutando-blanco-espumoso",
+   "name": "Disfrutando 0,0 Blanco Espumoso Verdejo",
+   "company": "Bodegas Tridente",
+   "country": "Испания",
+   "category": "Игристое вино",
+   "status": "vegan",
+   "rationale": "В техническом листе этого вина Viñas Familia Gil прямо указала, что оно подходит веганам.",
+   "scope": [
+    "На электронной этикетке указаны виноград, сульфиты, диметилдикарбонат (E242) и углекислый газ."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://store.gilfamily.es/products/item/70/disfrutand00-blanco-espumoso/pdf"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://u-label.io/qr/8e06133c9b1ab"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "volume_ml": 750,
+   "chains": [
+    {
+     "network": "КуулКлевер / ОТДОХНИ",
+     "checked_at": "2026-12-29"
+    }
+   ],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Белое",
+   "sugar": "Сухое",
+   "abv": 0
+  },
+  {
+   "id": "na-disfrutando-rosado-espumoso",
+   "name": "Disfrutando 0,0 Rosado Espumoso Tempranillo & Syrah",
+   "company": "Bodegas Tridente",
+   "country": "Испания",
+   "category": "Игристое вино",
+   "status": "vegan",
+   "rationale": "В техническом листе этого вина Viñas Familia Gil прямо указала, что оно подходит веганам.",
+   "scope": [
+    "На электронной этикетке указаны виноград, сульфиты, диметилдикарбонат (E242) и углекислый газ."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://store.gilfamily.es/products/item/71/disfrutand00-rosado-espumoso/pdf"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://u-label.io/qr/8644f88c180ef"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "volume_ml": 750,
+   "chains": [
+    {
+     "network": "КуулКлевер / ОТДОХНИ",
+     "checked_at": "2026-12-29"
+    }
+   ],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Розовое",
+   "sugar": "Сухое",
+   "abv": 0
+  },
+  {
+   "id": "na-dr-lo-still",
+   "name": "Dr. Lo Riesling 0,0%",
+   "company": "Gebrüder Loosen GmbH",
+   "country": "Германия",
+   "category": "Вино",
+   "status": "vegan",
+   "rationale": "Винодельня отмечает это тихое вино как подходящее веганам на странице Dr. Lo Riesling.",
+   "scope": [
+    "В составе деалкоголизированный рислинг, сульфиты, карбоксиметилцеллюлоза и диметилдикарбонат."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://dr.lo.drloosen.de/?page_id=104"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://drloosen.de/products/dr-lo-riesling-entalkoholisiert"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "volume_ml": 750,
+   "chains": [
+    {
+     "network": "BestWine24",
+     "checked_at": "2026-12-29"
+    }
+   ],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Белое",
+   "abv": 0
+  },
+  {
+   "id": "na-dr-lo-sparkling",
+   "name": "Dr. Lo Riesling Sparkling 0,0%",
+   "company": "Gebrüder Loosen GmbH",
+   "country": "Германия",
+   "category": "Игристое вино",
+   "status": "vegan",
+   "rationale": "Винодельня отмечает это игристое вино как подходящее веганам на странице Dr. Lo Riesling Sparkling.",
+   "scope": [
+    "В составе деалкоголизированный рислинг, сульфиты, карбоксиметилцеллюлоза и диметилдикарбонат.",
+    "В игристое вино также добавлен углекислый газ."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://dr.lo.drloosen.de/?page_id=107"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://drloosen.de/products/dr-lo-schaumendes-getrank-aus-entalkoholisiertem-wein"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "volume_ml": 750,
+   "chains": [
+    {
+     "network": "BestWine24",
+     "checked_at": "2026-12-29"
+    }
+   ],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Белое",
+   "abv": 0
+  },
+  {
+   "id": "na-carl-jung-cuvee-white",
+   "name": "Carl Jung Cuvée White 0,0%",
+   "company": "Carl Jung GmbH",
+   "country": "Германия",
+   "category": "Вино",
+   "status": "vegan",
+   "rationale": "В техническом листе Carl Jung это вино отмечено как веганское.",
+   "scope": [
+    "В составе виноград, концентрированное виноградное сусло, винная кислота, сульфиты и диметилдикарбонат.",
+    "Для белой версии также указан углекислый газ."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.carl-jung.de/wp-content/uploads/2025/08/2025_Cuvee_White.pdf"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "volume_ml": 750,
+   "chains": [
+    {
+     "network": "Лента",
+     "checked_at": "2026-10-30"
+    }
+   ],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Белое",
+   "abv": 0
+  },
+  {
+   "id": "na-carl-jung-cuvee-red",
+   "name": "Carl Jung Cuvée Red 0,0%",
+   "company": "Carl Jung GmbH",
+   "country": "Германия",
+   "category": "Вино",
+   "status": "vegan",
+   "rationale": "В техническом листе Carl Jung это вино отмечено как веганское.",
+   "scope": [
+    "В составе виноград, концентрированное виноградное сусло, винная кислота, сульфиты и диметилдикарбонат."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.carl-jung.de/wp-content/uploads/2025/08/2025_Cuvee_Red.pdf"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "volume_ml": 750,
+   "chains": [
+    {
+     "network": "Лента",
+     "checked_at": "2026-10-30"
+    }
+   ],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Красное",
+   "abv": 0
+  },
+  {
+   "id": "na-codorniu-zero-blanco",
+   "name": "Codorníu Zero",
+   "company": "Codorníu",
+   "country": "Испания",
+   "category": "Игристое вино",
+   "status": "vegan",
+   "rationale": "В официальном магазине 15 Bodegas компания Codorníu указала, что это игристое вино подходит веганам.",
+   "scope": [
+    "Белое игристое из шардоне и чарелло. В составе также указаны концентрированное сусло, натуральный ароматизатор, E466, E220, E202 и E242."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.15bodegas.com/codorniu-zero"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "volume_ml": 750,
+   "chains": [
+    {
+     "network": "Магнит",
+     "checked_at": "2026-10-30"
+    }
+   ],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Белое"
+  },
+  {
+   "id": "na-natureo-muscat-2025",
+   "name": "Torres Natureo Muscat 0,0% 2025",
+   "company": "Miguel Torres",
+   "country": "Испания",
+   "category": "Вино",
+   "status": "vegan",
+   "rationale": "Familia Torres отмечает Natureo Muscat урожая 2025 года как сертифицированное веганское вино. В ответе 2020 года винодельня также исключила животные ингредиенты на всех этапах производства Natureo.",
+   "scope": [
+    "Белое безалкогольное вино из александрийского муската."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.torres.es/sites/default/files/2025-12/Torres_Icons_Natureo_Muscat_00__2025_ENG.pdf"
+    },
+    {
+     "type": "Barnivore",
+     "url": "https://www.barnivore.com/products/57167-torres-natureo-alcohol-free-wines"
+    }
+   ],
+   "evidence_date": "2025",
+   "reviewed_at": "2026-12-29",
+   "volume_ml": 750,
+   "chains": [],
+   "attributes_reviewed": true,
+   "color": "Белое",
+   "abv": 0,
+   "vintage": 2025
+  },
+  {
+   "id": "na-pentire-adrift",
+   "name": "Pentire Adrift",
+   "company": "Pentire",
+   "category": "Джин",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Pentire подтверждает, что все напитки марки подходят веганам. Adrift — растительная альтернатива джину с критмумом, шалфеем, цитрусовыми и морской солью.",
+   "scope": [
+    "В бутылке 700 мл. Алкоголя менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://pentiredrinks.com/pages/faqs"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://pentiredrinks.com/products/pentire-adrift"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://pentiredrinks.com/pages/give-the-gift-of-healthy-drinking"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 700
+  },
+  {
+   "id": "na-pentire-seaward",
+   "name": "Pentire Seaward",
+   "company": "Pentire",
+   "category": "Джин",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Pentire подтверждает, что все напитки марки подходят веганам. В Seaward добавляют розовый грейпфрут, облепиху и морские водоросли.",
+   "scope": [
+    "Растительная альтернатива джину в бутылке 700 мл. Алкоголя менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://pentiredrinks.com/pages/faqs"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://pentiredrinks.com/products/pentire-seaward-alcohol-free-spirit"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://pentiredrinks.com/pages/give-the-gift-of-healthy-drinking"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 700
+  },
+  {
+   "id": "na-pentire-coastal-spritz",
+   "name": "Pentire Coastal Spritz",
+   "company": "Pentire",
+   "category": "Аперитив",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Pentire подтверждает, что все напитки марки подходят веганам. В основе аперитива Coastal Spritz — апельсиновый сок, сироп агавы и дистиллят дуба.",
+   "scope": [
+    "Аперитив в бутылке 700 мл. У газированного коктейля в банке другая рецептура. Алкоголя менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://pentiredrinks.com/pages/faqs"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://pentiredrinks.com/products/pentire-coastal-spritz"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://pentiredrinks.com/pages/give-the-gift-of-healthy-drinking"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 700
+  },
+  {
+   "id": "na-pentire-margarita",
+   "name": "Pentire Margarita",
+   "company": "Pentire",
+   "category": "Коктейль",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Pentire подтверждает, что все напитки марки подходят веганам. В составе Margarita есть сок лайма, сироп агавы, смесь растений и морская соль.",
+   "scope": [
+    "Готовый коктейль в банке 200 мл. Алкоголя менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://pentiredrinks.com/pages/faqs"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://pentiredrinks.com/products/pentire-margarita-new-4-pack-version"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://pentiredrinks.com/pages/give-the-gift-of-healthy-drinking"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 200
+  },
+  {
+   "id": "na-pentire-coastal-spritz-ready-to-drink",
+   "name": "Pentire Coastal Spritz Ready to Drink",
+   "company": "Pentire",
+   "category": "Коктейль",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Pentire подтверждает, что все напитки марки подходят веганам. Коктейль Coastal Spritz готовят на газированной воде с апельсиновым соком, сиропом агавы и дистиллятом дуба.",
+   "scope": [
+    "Готовый коктейль в банке 200 мл. У аперитива в бутылке другая рецептура. Алкоголя менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://pentiredrinks.com/pages/faqs"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://pentiredrinks.com/products/coastal-spritz-200ml"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://pentiredrinks.com/pages/give-the-gift-of-healthy-drinking"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 200
+  },
+  {
+   "id": "na-pentire-paloma",
+   "name": "Pentire Paloma",
+   "company": "Pentire",
+   "category": "Коктейль",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Pentire подтверждает, что все напитки марки подходят веганам. В Paloma сочетаются розовый грейпфрут, лайм, сироп агавы и экстракт морских водорослей.",
+   "scope": [
+    "Газированный коктейль в банке 200 мл. Алкоголя менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://pentiredrinks.com/pages/faqs"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://pentiredrinks.com/products/pentire-paloma"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://pentiredrinks.com/pages/give-the-gift-of-healthy-drinking"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 200
+  },
+  {
+   "id": "na-everleaf-forest",
+   "name": "Everleaf Forest",
+   "company": "Everleaf",
+   "category": "Аперитив",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Everleaf подтверждает, что аперитивы марки подходят веганам. В аперитиве Forest с шафраном и ванилью за текстуру отвечают гуммиарабик и каррагинан.",
+   "scope": [
+    "Алкоголя менее 0,5%. По данным Everleaf, веганская сертификация есть у ингредиентов. У самого напитка отдельного сертификата нет."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.everleafdrinks.com/pages/everleaf-faqs"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.everleafdrinks.com/products/everleaf-forest"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated"
+  },
+  {
+   "id": "na-everleaf-marine",
+   "name": "Everleaf Marine",
+   "company": "Everleaf",
+   "category": "Аперитив",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Everleaf подтверждает, что аперитивы марки подходят веганам. В аперитиве Marine с бергамотом и облепихой за текстуру отвечают гуммиарабик и каррагинан.",
+   "scope": [
+    "Алкоголя менее 0,5%. По данным Everleaf, веганская сертификация есть у ингредиентов. У самого напитка отдельного сертификата нет."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.everleafdrinks.com/pages/everleaf-faqs"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.everleafdrinks.com/products/everleaf-marine"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated"
+  },
+  {
+   "id": "na-everleaf-mountain",
+   "name": "Everleaf Mountain",
+   "company": "Everleaf",
+   "category": "Аперитив",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Everleaf подтверждает, что аперитивы марки подходят веганам. В аперитиве Mountain с цветками вишни и клубникой за текстуру отвечают гуммиарабик и каррагинан.",
+   "scope": [
+    "Алкоголя менее 0,5%. По данным Everleaf, веганская сертификация есть у ингредиентов. У самого напитка отдельного сертификата нет."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.everleafdrinks.com/pages/everleaf-faqs"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.everleafdrinks.com/products/everleaf-mountain"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated"
+  },
+  {
+   "id": "na-lucky-saint-superior-unfiltered-lager",
+   "name": "Lucky Saint Superior Unfiltered Lager",
+   "company": "Lucky Saint",
+   "category": "Пиво",
+   "country": "Германия",
+   "status": "vegan",
+   "rationale": "Lucky Saint подтверждает, что пиво подходит веганам. Лагер варят из воды, ячменного солода, хмеля и дрожжей, без лактозы.",
+   "scope": [
+    "Нефильтрованный лагер немецкого производства, 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://luckysaint.co/products/mixed-lager-ipa-cans-1"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://luckysaint.co/products/lucky-saint-lager-cans"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "abv": 0.5,
+   "volume_ml": 330
+  },
+  {
+   "id": "na-lucky-saint-superior-hazy-ipa",
+   "name": "Lucky Saint Superior Hazy IPA",
+   "company": "Lucky Saint",
+   "category": "Пиво",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Lucky Saint подтверждает, что пиво подходит веганам. В составе этой IPA есть ячменный и пшеничный солод, овёс, хмель и дрожжи. Лактозу не добавляют.",
+   "scope": [
+    "Нефильтрованная IPA британского производства, 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://luckysaint.co/products/mixed-lager-ipa-cans-1"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://luckysaint.co/products/hazy-ipa-cans-330ml"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://luckysaint.co/pages/our-beer"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "abv": 0.5,
+   "volume_ml": 330
+  },
+  {
+   "id": "na-zero-point-look-around-ipa",
+   "name": "Zero Point Look Around IPA",
+   "company": "Zero Point",
+   "category": "Пиво",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "В ответе, опубликованном Vegan Russian в ноябре 2023 года, пивоварня Zero Point сообщила, что не использует животные продукты при производстве, фильтрации и осветлении пива. В составе Look Around — светлый и карамельный ячменный солод, хмель, дрожжи и вода.",
+   "scope": [
+    "Статус относится к составу за ноябрь 2023 года. Сверьте его с этикеткой своей партии."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/bezalkogolnoe-pivo-zero-point/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://zerobrew.ru/ipa-look-around"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://zerobrew.ru/faq"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "month",
+   "evidence_date": "2023-11"
+  },
+  {
+   "id": "na-zero-point-universal-lager",
+   "name": "Zero Point Universal Lager",
+   "company": "Zero Point",
+   "category": "Пиво",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "В ответе, опубликованном Vegan Russian в ноябре 2023 года, пивоварня Zero Point сообщила, что не использует животные продукты при производстве, фильтрации и осветлении пива. В составе Universal — светлый ячменный солод, хмель, дрожжи и вода.",
+   "scope": [
+    "Статус относится к составу за ноябрь 2023 года. Сверьте его с этикеткой своей партии."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/bezalkogolnoe-pivo-zero-point/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://zerobrew.ru/lager"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://zerobrew.ru/faq"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "month",
+   "evidence_date": "2023-11"
+  },
+  {
+   "id": "na-zero-point-good-vibe-pineapple-pale-ale",
+   "name": "Zero Point Good Vibe Pineapple Pale Ale",
+   "company": "Zero Point",
+   "category": "Пиво",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "В ответе, опубликованном Vegan Russian в ноябре 2023 года, пивоварня Zero Point сообщила, что не использует животные продукты при производстве, фильтрации и осветлении пива. В ананасовом эле Good Vibe использовали натуральный ананасовый сок.",
+   "scope": [
+    "Статус относится к составу за ноябрь 2023 года. Сверьте его с этикеткой своей партии."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/bezalkogolnoe-pivo-zero-point/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://zerobrew.ru/pineapple-pale-ale"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://zerobrew.ru/faq"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "month",
+   "evidence_date": "2023-11"
+  },
+  {
+   "id": "na-zero-point-sun-setting-mango-pale-ale",
+   "name": "Zero Point Sun Setting Mango Pale Ale",
+   "company": "Zero Point",
+   "category": "Пиво",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "В ответе, опубликованном Vegan Russian в ноябре 2023 года, пивоварня Zero Point сообщила, что не использует животные продукты при производстве, фильтрации и осветлении пива. В составе Sun Setting указаны пюре и сок манго.",
+   "scope": [
+    "Статус относится к составу за ноябрь 2023 года. Сверьте его с этикеткой своей партии."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/bezalkogolnoe-pivo-zero-point/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://zerobrew.ru/mango-pale-ale"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://zerobrew.ru/faq"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "month",
+   "evidence_date": "2023-11"
+  },
+  {
+   "id": "na-zero-point-sila-vetra-blueberry-sour",
+   "name": "Zero Point Сила Ветра Blueberry Sour",
+   "company": "Zero Point",
+   "category": "Пиво",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "В ответе, опубликованном Vegan Russian в ноябре 2023 года, пивоварня Zero Point сообщила, что не использует животные продукты при производстве, фильтрации и осветлении пива. В черничный сауэр «Сила Ветра» добавляли концентрат черничного сока.",
+   "scope": [
+    "Статус относится к составу за ноябрь 2023 года. Сверьте его с этикеткой своей партии."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/bezalkogolnoe-pivo-zero-point/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://zerobrew.ru/blueberry-sour"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://zerobrew.ru/faq"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "month",
+   "evidence_date": "2023-11"
+  },
+  {
+   "id": "na-zero-point-long-summer-days-raspberry-sour",
+   "name": "Zero Point Long Summer Days Raspberry Sour",
+   "company": "Zero Point",
+   "category": "Пиво",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "В ответе, опубликованном Vegan Russian в ноябре 2023 года, пивоварня Zero Point сообщила, что не использует животные продукты при производстве, фильтрации и осветлении пива. Для Long Summer Days использовали концентрат малинового сока.",
+   "scope": [
+    "Статус относится к составу за ноябрь 2023 года. Сверьте его с этикеткой своей партии."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/bezalkogolnoe-pivo-zero-point/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://zerobrew.ru/raspberry-sour"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://zerobrew.ru/faq"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "month",
+   "evidence_date": "2023-11"
+  },
+  {
+   "id": "na-zero-point-darkside-espresso-stout",
+   "name": "Zero Point Darkside Espresso Stout",
+   "company": "Zero Point",
+   "category": "Пиво",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "В ответе, опубликованном Vegan Russian в ноябре 2023 года, пивоварня Zero Point сообщила, что не использует животные продукты при производстве, фильтрации и осветлении пива. В составе Darkside указаны тёмный и жжёный ячменный солод и кофейный экстракт.",
+   "scope": [
+    "Статус относится к составу за ноябрь 2023 года. Сверьте его с этикеткой своей партии."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/bezalkogolnoe-pivo-zero-point/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://zerobrew.ru/espresso-stout"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://zerobrew.ru/faq"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "month",
+   "evidence_date": "2023-11"
+  },
+  {
+   "id": "na-zero-point-silk-road-milk-stout",
+   "name": "Zero Point Silk Road Milk Stout",
+   "company": "Zero Point",
+   "category": "Пиво",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "В ответе, опубликованном Vegan Russian в ноябре 2023 года, пивоварня Zero Point сообщила, что не использует животные продукты при производстве, фильтрации и осветлении пива. В опубликованном составе Silk Road Milk Stout лактозы нет.",
+   "scope": [
+    "Статус относится к составу за ноябрь 2023 года. Пивоварня убрала лактозу из одного сорта, но не назвала его. Проверьте состав на своей упаковке."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/bezalkogolnoe-pivo-zero-point/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://zerobrew.ru/milk-stout"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://zerobrew.ru/faq"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "month",
+   "evidence_date": "2023-11"
+  },
+  {
+   "id": "na-zero-point-porter-42-hazelnut-porter",
+   "name": "Zero Point Porter 42 Hazelnut Porter",
+   "company": "Zero Point",
+   "category": "Пиво",
+   "country": "Россия",
+   "status": "vegan",
+   "rationale": "В ответе, опубликованном Vegan Russian в ноябре 2023 года, пивоварня Zero Point сообщила, что не использует животные продукты при производстве, фильтрации и осветлении пива. Для Porter 42 указаны ячменный и пшеничный солод, хмель, дрожжи и вода.",
+   "scope": [
+    "Статус относится к составу за ноябрь 2023 года. Сверьте его с этикеткой своей партии."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/bezalkogolnoe-pivo-zero-point/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://zerobrew.ru/nut-porter"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://zerobrew.ru/faq"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "month",
+   "evidence_date": "2023-11"
+  },
+  {
+   "id": "na-zeno-viura-2024",
+   "name": "ZENO Viura 2024",
+   "company": "ZENO",
+   "category": "Вино",
+   "country": "Испания",
+   "status": "vegan",
+   "rationale": "В техническом листе ZENO это вино отмечено как подходящее для веганов.",
+   "scope": [
+    "Белое вино из виуры урожая 2024 года. Вино содержит сульфиты."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://zenowine.com/wp-content/uploads/2025/08/ZENO-tasting-notes-AUG25-Digital.pdf"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "month",
+   "evidence_date": "2025-08",
+   "vintage": 2024,
+   "color": "Белое",
+   "abv": 0.17
+  },
+  {
+   "id": "na-zeno-bobal-rose-2024",
+   "name": "ZENO Bobal Rosé 2024",
+   "company": "ZENO",
+   "category": "Вино",
+   "country": "Испания",
+   "status": "vegan",
+   "rationale": "В техническом листе ZENO это вино отмечено как подходящее для веганов.",
+   "scope": [
+    "Розовое вино из бобаля урожая 2024 года. Вино содержит сульфиты."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://zenowine.com/wp-content/uploads/2025/08/ZENO-tasting-notes-AUG25-Digital.pdf"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "month",
+   "evidence_date": "2025-08",
+   "vintage": 2024,
+   "color": "Розовое",
+   "abv": 0.23
+  },
+  {
+   "id": "na-zeno-tempranillo-cabernet-sauvignon-2024",
+   "name": "ZENO Tempranillo Cabernet Sauvignon 2024",
+   "company": "ZENO",
+   "category": "Вино",
+   "country": "Испания",
+   "status": "vegan",
+   "rationale": "В техническом листе ZENO это вино отмечено как подходящее для веганов.",
+   "scope": [
+    "Красное вино из темпранильо и каберне совиньона урожая 2024 года. Вино содержит сульфиты."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://zenowine.com/wp-content/uploads/2025/08/ZENO-tasting-notes-AUG25-Digital.pdf"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "month",
+   "evidence_date": "2025-08",
+   "vintage": 2024,
+   "color": "Красное",
+   "abv": 0.22
+  },
+  {
+   "id": "na-zeno-sparkling-white-nv",
+   "name": "ZENO Sparkling White NV",
+   "company": "ZENO",
+   "category": "Игристое вино",
+   "country": "Испания",
+   "status": "vegan",
+   "rationale": "В техническом листе ZENO это вино отмечено как подходящее для веганов.",
+   "scope": [
+    "Белое игристое из макабео без указания года урожая. Вино содержит сульфиты."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://zenowine.com/wp-content/uploads/2025/08/ZENO-tasting-notes-AUG25-Digital.pdf"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "month",
+   "evidence_date": "2025-08",
+   "color": "Белое",
+   "abv": 0.18
+  },
+  {
+   "id": "na-zeno-sparkling-rose-nv",
+   "name": "ZENO Sparkling Rosé NV",
+   "company": "ZENO",
+   "category": "Игристое вино",
+   "country": "Испания",
+   "status": "vegan",
+   "rationale": "В техническом листе ZENO это вино отмечено как подходящее для веганов.",
+   "scope": [
+    "Розовое игристое из макабео и гарначи без указания года урожая. Вино содержит сульфиты."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://zenowine.com/wp-content/uploads/2025/08/ZENO-tasting-notes-AUG25-Digital.pdf"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "month",
+   "evidence_date": "2025-08",
+   "color": "Розовое",
+   "abv": 0.2
+  },
+  {
+   "id": "na-noughty-sparkling-chardonnay-0-0",
+   "name": "Noughty Sparkling Chardonnay 0,0%",
+   "company": "Thomson & Scott",
+   "category": "Игристое вино",
+   "country": "Испания",
+   "status": "vegan",
+   "rationale": "Thomson & Scott указывает, что у этого безалкогольного игристого есть веганская сертификация.",
+   "scope": [
+    "Вино из испанского винограда сорта шардоне деалкоголизируют вакуумной дистилляцией и слегка газируют. Содержит сульфиты."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://noughtyaf.com/products/noughty-alcohol-free-sparkling-wine"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Белое",
+   "abv": 0
+  },
+  {
+   "id": "na-noughty-sparkling-rose-0-0",
+   "name": "Noughty Sparkling Rosé 0,0%",
+   "company": "Thomson & Scott",
+   "category": "Игристое вино",
+   "country": "Испания",
+   "status": "vegan",
+   "rationale": "Thomson & Scott указывает, что у этого безалкогольного игристого есть веганская сертификация.",
+   "scope": [
+    "Вино из испанского винограда сорта темпранильо деалкоголизируют вакуумной дистилляцией и слегка газируют. Содержит сульфиты."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://noughtyaf.com/products/noughty-alcohol-free-sparkling-rose"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Розовое",
+   "abv": 0
+  },
+  {
+   "id": "na-edenvale-premium-reserve-prosecco",
+   "name": "Edenvale Premium Reserve Prosecco",
+   "company": "Edenvale",
+   "category": "Игристое вино",
+   "country": "Австралия",
+   "status": "vegan",
+   "rationale": "В разделе состава Edenvale прямо указывает, что этот напиток подходит веганам.",
+   "scope": [
+    "В составе деалкоголизированное вино, концентрат виноградного сока, диоксид серы, аскорбиновая кислота. Крепость менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://edenvale.com.au/products/non-alcoholic-prosecco"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Белое"
+  },
+  {
+   "id": "na-edenvale-premium-reserve-selection-coonawarra-cabernet-sauvignon",
+   "name": "Edenvale Premium Reserve Selection Coonawarra Cabernet Sauvignon",
+   "company": "Edenvale",
+   "category": "Вино",
+   "country": "Австралия",
+   "status": "vegan",
+   "rationale": "В разделе состава Edenvale прямо указывает, что этот напиток подходит веганам.",
+   "scope": [
+    "В составе деалкоголизированное вино, концентрат виноградного сока, диоксид серы. Крепость менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://edenvale.com.au/products/coonawarra-cabernet-sauvignon"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Красное"
+  },
+  {
+   "id": "na-edenvale-sparkling-rose",
+   "name": "Edenvale Sparkling Rosé",
+   "company": "Edenvale",
+   "category": "Игристое вино",
+   "country": "Австралия",
+   "status": "vegan",
+   "rationale": "В разделе состава Edenvale прямо указывает, что этот напиток подходит веганам.",
+   "scope": [
+    "В составе деалкоголизированное вино, концентрат виноградного сока, диоксид серы. Крепость менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://edenvale.com.au/products/non-alcoholic-sparkling-rose"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Розовое"
+  },
+  {
+   "id": "na-edenvale-sparkling-cuvee",
+   "name": "Edenvale Sparkling Cuvée",
+   "company": "Edenvale",
+   "category": "Игристое вино",
+   "country": "Австралия",
+   "status": "vegan",
+   "rationale": "В разделе состава Edenvale прямо указывает, что этот напиток подходит веганам.",
+   "scope": [
+    "В составе деалкоголизированное вино, концентрат виноградного сока, диоксид серы, аскорбиновая кислота. Крепость менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://edenvale.com.au/products/non-alcoholic-sparkling-cuvee"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Белое"
+  },
+  {
+   "id": "na-edenvale-expedition-series-spanish-sparkling-cuvee",
+   "name": "Edenvale Expedition Series Spanish Sparkling Cuvée",
+   "company": "Edenvale",
+   "category": "Игристое вино",
+   "country": "Испания",
+   "status": "vegan",
+   "rationale": "В разделе состава Edenvale прямо указывает, что этот напиток подходит веганам.",
+   "scope": [
+    "Подтверждение относится к этой версии. На серию Expedition не распространяется заявление о веганской сертификации. Крепость менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://edenvale.com.au/products/non-alcoholic-sparkling-cuvee-spanish"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Белое"
+  },
+  {
+   "id": "na-edenvale-sparkling-aperitivo",
+   "name": "Edenvale Sparkling Aperitivo",
+   "company": "Edenvale",
+   "category": "Аперитив",
+   "country": "Австралия",
+   "status": "vegan",
+   "rationale": "В разделе состава Edenvale прямо указывает, что этот напиток подходит веганам.",
+   "scope": [
+    "В составе деалкоголизированное вино, сахар, натуральные ароматизаторы и красители, диоксид серы, аскорбиновая кислота. Крепость менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://edenvale.com.au/products/non-alcoholic-sparkling-aperitivo-750ml"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated"
+  },
+  {
+   "id": "na-edenvale-premium-reserve-blanc-de-blanc",
+   "name": "Edenvale Premium Reserve Blanc de Blanc",
+   "company": "Edenvale",
+   "category": "Игристое вино",
+   "country": "Австралия",
+   "status": "vegan",
+   "rationale": "В разделе состава Edenvale прямо указывает, что этот напиток подходит веганам.",
+   "scope": [
+    "В составе деалкоголизированное вино, концентрат виноградного сока, диоксид серы, аскорбиновая кислота. Крепость менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://edenvale.com.au/products/non-alcoholic-blanc-de-blanc"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Белое"
+  },
+  {
+   "id": "na-edenvale-premium-reserve-sparkling-shiraz",
+   "name": "Edenvale Premium Reserve Sparkling Shiraz",
+   "company": "Edenvale",
+   "category": "Игристое вино",
+   "country": "Австралия",
+   "status": "vegan",
+   "rationale": "В разделе состава Edenvale прямо указывает, что этот напиток подходит веганам.",
+   "scope": [
+    "В составе деалкоголизированное вино, концентрат виноградного сока, диоксид серы. Крепость менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://edenvale.com.au/products/non-alcoholic-sparkling-shiraz"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Красное"
+  },
+  {
+   "id": "na-edenvale-pinot-gris",
+   "name": "Edenvale Pinot Gris",
+   "company": "Edenvale",
+   "category": "Вино",
+   "country": "Австралия",
+   "status": "vegan",
+   "rationale": "В разделе состава Edenvale прямо указывает, что этот напиток подходит веганам.",
+   "scope": [
+    "В составе деалкоголизированное вино, концентрат виноградного сока, диоксид серы, аскорбиновая кислота. Крепость менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://edenvale.com.au/products/non-alcoholic-pinot-gris"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Белое"
+  },
+  {
+   "id": "na-edenvale-sauvignon-blanc",
+   "name": "Edenvale Sauvignon Blanc",
+   "company": "Edenvale",
+   "category": "Вино",
+   "country": "Австралия",
+   "status": "vegan",
+   "rationale": "В разделе состава Edenvale прямо указывает, что этот напиток подходит веганам.",
+   "scope": [
+    "В составе деалкоголизированное вино, концентрат виноградного сока, диоксид серы, аскорбиновая кислота. Крепость менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://edenvale.com.au/products/non-alcoholic-sauvignon-blanc"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Белое"
+  },
+  {
+   "id": "na-edenvale-chardonnay",
+   "name": "Edenvale Chardonnay",
+   "company": "Edenvale",
+   "category": "Вино",
+   "country": "Австралия",
+   "status": "vegan",
+   "rationale": "В разделе состава Edenvale прямо указывает, что этот напиток подходит веганам.",
+   "scope": [
+    "В составе деалкоголизированное вино, концентрат виноградного сока, диоксид серы, аскорбиновая кислота. Крепость менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://edenvale.com.au/products/non-alcoholic-chardonnay"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Белое"
+  },
+  {
+   "id": "na-edenvale-expedition-series-verdejo-sauvignon-blanc",
+   "name": "Edenvale Expedition Series Verdejo Sauvignon Blanc",
+   "company": "Edenvale",
+   "category": "Вино",
+   "country": "Испания",
+   "status": "vegan",
+   "rationale": "В разделе состава Edenvale прямо указывает, что этот напиток подходит веганам.",
+   "scope": [
+    "Подтверждение относится к этой версии. На серию Expedition не распространяется заявление о веганской сертификации. Крепость менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://edenvale.com.au/products/non-alcoholic-verdejo-sauvignon-blanc"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Белое"
+  },
+  {
+   "id": "na-edenvale-premium-reserve-selection-marlborough-sauvignon-blanc-fume",
+   "name": "Edenvale Premium Reserve Selection Marlborough Sauvignon Blanc Fumé",
+   "company": "Edenvale",
+   "category": "Вино",
+   "country": "Новая Зеландия",
+   "status": "vegan",
+   "rationale": "В разделе состава Edenvale прямо указывает, что этот напиток подходит веганам.",
+   "scope": [
+    "В составе деалкоголизированное вино, диоксид серы, аскорбиновая кислота. Крепость менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://edenvale.com.au/products/non-alcoholic-marlborough-sauvignon-blanc-fume"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Белое"
+  },
+  {
+   "id": "na-edenvale-premium-reserve-selection-adelaide-hills-chardonnay",
+   "name": "Edenvale Premium Reserve Selection Adelaide Hills Chardonnay",
+   "company": "Edenvale",
+   "category": "Вино",
+   "country": "Австралия",
+   "status": "vegan",
+   "rationale": "В разделе состава Edenvale прямо указывает, что этот напиток подходит веганам.",
+   "scope": [
+    "В составе деалкоголизированное вино, диоксид серы, аскорбиновая кислота. Крепость менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://edenvale.com.au/products/non-alcoholic-chardonnay-premium"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Белое"
+  },
+  {
+   "id": "na-edenvale-premium-reserve-selection-semillon-sauvignon-blanc",
+   "name": "Edenvale Premium Reserve Selection Semillon Sauvignon Blanc",
+   "company": "Edenvale",
+   "category": "Вино",
+   "country": "Австралия",
+   "status": "vegan",
+   "rationale": "В разделе состава Edenvale прямо указывает, что этот напиток подходит веганам.",
+   "scope": [
+    "В составе деалкоголизированное вино, виноградный сахар, гуммиарабик, диоксид серы, аскорбиновая кислота. Крепость менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://edenvale.com.au/products/non-alcoholic-semillon-sauvignon-blanc"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Белое"
+  },
+  {
+   "id": "na-edenvale-rose",
+   "name": "Edenvale Rosé",
+   "company": "Edenvale",
+   "category": "Вино",
+   "country": "Австралия",
+   "status": "vegan",
+   "rationale": "В разделе состава Edenvale прямо указывает, что этот напиток подходит веганам.",
+   "scope": [
+    "В составе деалкоголизированное вино, концентрат виноградного сока, диоксид серы. Крепость менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://edenvale.com.au/products/non-alcoholic-rose"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Розовое"
+  },
+  {
+   "id": "na-edenvale-pink-moscato",
+   "name": "Edenvale Pink Moscato",
+   "company": "Edenvale",
+   "category": "Игристое вино",
+   "country": "Австралия",
+   "status": "vegan",
+   "rationale": "В разделе состава Edenvale прямо указывает, что этот напиток подходит веганам.",
+   "scope": [
+    "В составе деалкоголизированное вино, концентрат виноградного сока, диоксид серы. Крепость менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://edenvale.com.au/products/non-alcoholic-pink-moscato"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Розовое"
+  },
+  {
+   "id": "na-edenvale-premium-reserve-pinot-noir",
+   "name": "Edenvale Premium Reserve Pinot Noir",
+   "company": "Edenvale",
+   "category": "Вино",
+   "country": "Австралия",
+   "status": "vegan",
+   "rationale": "В разделе состава Edenvale прямо указывает, что этот напиток подходит веганам.",
+   "scope": [
+    "В составе деалкоголизированное вино, концентрат виноградного сока, диоксид серы. Крепость менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://edenvale.com.au/products/non-alcoholic-pinot-noir"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Красное"
+  },
+  {
+   "id": "na-edenvale-cabernet-sauvignon",
+   "name": "Edenvale Cabernet Sauvignon",
+   "company": "Edenvale",
+   "category": "Вино",
+   "country": "Австралия",
+   "status": "vegan",
+   "rationale": "В разделе состава Edenvale прямо указывает, что этот напиток подходит веганам.",
+   "scope": [
+    "В составе деалкоголизированное вино, концентрат виноградного сока, диоксид серы. Крепость менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://edenvale.com.au/products/non-alcoholic-cabernet-sauvignon"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Красное"
+  },
+  {
+   "id": "na-edenvale-shiraz",
+   "name": "Edenvale Shiraz",
+   "company": "Edenvale",
+   "category": "Вино",
+   "country": "Австралия",
+   "status": "vegan",
+   "rationale": "В разделе состава Edenvale прямо указывает, что этот напиток подходит веганам.",
+   "scope": [
+    "В составе деалкоголизированное вино, концентрат виноградного сока, диоксид серы. Крепость менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://edenvale.com.au/products/non-alcoholic-shiraz"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Красное"
+  },
+  {
+   "id": "na-edenvale-premium-reserve-selection-grenache-shiraz-mataro",
+   "name": "Edenvale Premium Reserve Selection Grenache Shiraz Mataro",
+   "company": "Edenvale",
+   "category": "Вино",
+   "country": "Австралия",
+   "status": "vegan",
+   "rationale": "В разделе состава Edenvale прямо указывает, что этот напиток подходит веганам.",
+   "scope": [
+    "В составе деалкоголизированное вино, виноградный сахар, гуммиарабик, диоксид серы. Крепость менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://edenvale.com.au/products/non-alcoholic-grenache-shiraz-mataro"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Красное"
+  },
+  {
+   "id": "na-edenvale-expedition-series-tempranillo-cabernet-sauvignon",
+   "name": "Edenvale Expedition Series Tempranillo Cabernet Sauvignon",
+   "company": "Edenvale",
+   "category": "Вино",
+   "country": "Испания",
+   "status": "vegan",
+   "rationale": "В разделе состава Edenvale прямо указывает, что этот напиток подходит веганам.",
+   "scope": [
+    "Подтверждение относится к этой версии. На серию Expedition не распространяется заявление о веганской сертификации. Крепость менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://edenvale.com.au/products/non-alcoholic-tempranillo-cabernet-sauvignon"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Красное"
+  },
+  {
+   "id": "na-edenvale-hearth-mulled-wine",
+   "name": "Edenvale Hearth Mulled Wine",
+   "company": "Edenvale",
+   "category": "Вино",
+   "country": "Австралия",
+   "status": "vegan",
+   "rationale": "В разделе состава Edenvale прямо указывает, что этот напиток подходит веганам.",
+   "scope": [
+    "Безалкогольный глинтвейн. В составе деалкоголизированное вино, концентрат виноградного сока, натуральные ароматизаторы, диоксид серы. Крепость менее 0,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://edenvale.com.au/products/non-alcoholic-hearth-mulled-wine"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated"
+  },
+  {
+   "id": "g-avaline-white",
+   "name": "Avaline White",
+   "company": "Avaline",
+   "category": "Вино",
+   "country": "Испания",
+   "status": "vegan",
+   "rationale": "Avaline подтверждает, что вина марки подходят веганам. Для осветления не используют вещества животного происхождения, в том числе яичный белок, рыбий клей и казеин.",
+   "scope": [
+    "Подтверждение касается вин под маркой Avaline. Для этого вина указан производитель Familia Torres."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://drinkavaline.com/pages/faq"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://drinkavaline.com/products/white-wine"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Белое",
+   "sugar": "Сухое",
+   "abv": 11.8
+  },
+  {
+   "id": "g-avaline-red",
+   "name": "Avaline Red",
+   "company": "Avaline",
+   "category": "Вино",
+   "country": "Франция",
+   "status": "vegan",
+   "rationale": "Avaline подтверждает, что вина марки подходят веганам. Для осветления не используют вещества животного происхождения, в том числе яичный белок, рыбий клей и казеин.",
+   "scope": [
+    "Подтверждение касается вин под маркой Avaline. Для этого вина указан производитель EthicDrinks."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://drinkavaline.com/pages/faq"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://drinkavaline.com/products/red"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Красное",
+   "abv": 13.5
+  },
+  {
+   "id": "g-avaline-rose",
+   "name": "Avaline Rosé",
+   "company": "Avaline",
+   "category": "Вино",
+   "country": "Франция",
+   "status": "vegan",
+   "rationale": "Avaline подтверждает, что вина марки подходят веганам. Для осветления не используют вещества животного происхождения, в том числе яичный белок, рыбий клей и казеин.",
+   "scope": [
+    "Подтверждение касается вин под маркой Avaline. Для этого вина указан производитель EthicDrinks."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://drinkavaline.com/pages/faq"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://drinkavaline.com/products/rose-wine"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Розовое",
+   "abv": 12.5
+  },
+  {
+   "id": "g-avaline-sparkling",
+   "name": "Avaline Sparkling",
+   "company": "Avaline",
+   "category": "Игристое вино",
+   "country": "Испания",
+   "status": "vegan",
+   "rationale": "Avaline подтверждает, что вина марки подходят веганам. Для осветления не используют вещества животного происхождения, в том числе яичный белок, рыбий клей и казеин.",
+   "scope": [
+    "Подтверждение касается вин под маркой Avaline. Для этого вина указан производитель Raventós i Blanc."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://drinkavaline.com/pages/faq"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://drinkavaline.com/products/sparkling"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Белое",
+   "sugar": "Сухое",
+   "abv": 12
+  },
+  {
+   "id": "g-avaline-pinot-noir",
+   "name": "Avaline Pinot Noir",
+   "company": "Avaline",
+   "category": "Вино",
+   "country": "Франция",
+   "status": "vegan",
+   "rationale": "Avaline подтверждает, что вина марки подходят веганам. Для осветления не используют вещества животного происхождения, в том числе яичный белок, рыбий клей и казеин.",
+   "scope": [
+    "Подтверждение касается вин под маркой Avaline. Для этого вина указан производитель EthicDrinks."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://drinkavaline.com/pages/faq"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://drinkavaline.com/products/pinot-noir"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Красное",
+   "abv": 13
+  },
+  {
+   "id": "g-avaline-cabernet-sauvignon",
+   "name": "Avaline Cabernet Sauvignon",
+   "company": "Avaline",
+   "category": "Вино",
+   "country": "Франция",
+   "status": "vegan",
+   "rationale": "Avaline подтверждает, что вина марки подходят веганам. Для осветления не используют вещества животного происхождения, в том числе яичный белок, рыбий клей и казеин.",
+   "scope": [
+    "Подтверждение касается вин под маркой Avaline. Для этого вина указан производитель Maison Carrel."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://drinkavaline.com/pages/faq"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://drinkavaline.com/products/cabernet-sauvignon-new"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Красное",
+   "abv": 12.8
+  },
+  {
+   "id": "g-avaline-grenache",
+   "name": "Avaline Grenache",
+   "company": "Avaline",
+   "category": "Вино",
+   "country": "Франция",
+   "status": "vegan",
+   "rationale": "Avaline подтверждает, что вина марки подходят веганам. Для осветления не используют вещества животного происхождения, в том числе яичный белок, рыбий клей и казеин.",
+   "scope": [
+    "Подтверждение касается вин под маркой Avaline. Для этого вина указан производитель Jacques Frelin Vignobles."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://drinkavaline.com/pages/faq"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://drinkavaline.com/products/grenache"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Красное",
+   "abv": 13
+  },
+  {
+   "id": "g-avaline-chardonnay",
+   "name": "Avaline Chardonnay",
+   "company": "Avaline",
+   "category": "Вино",
+   "country": "Франция",
+   "status": "vegan",
+   "rationale": "Avaline подтверждает, что вина марки подходят веганам. Для осветления не используют вещества животного происхождения, в том числе яичный белок, рыбий клей и казеин.",
+   "scope": [
+    "Подтверждение касается вин под маркой Avaline. Для этого вина указан производитель Famille Fabre."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://drinkavaline.com/pages/faq"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://drinkavaline.com/products/chardonnay-1"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Белое",
+   "abv": 13
+  },
+  {
+   "id": "g-avaline-syrah",
+   "name": "Avaline Syrah",
+   "company": "Avaline",
+   "category": "Вино",
+   "country": "Франция",
+   "status": "vegan",
+   "rationale": "Avaline подтверждает, что вина марки подходят веганам. Для осветления не используют вещества животного происхождения, в том числе яичный белок, рыбий клей и казеин.",
+   "scope": [
+    "Подтверждение касается вин под маркой Avaline. Для этого вина указан производитель Domaine La Grange."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://drinkavaline.com/pages/faq"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://drinkavaline.com/products/syrah-1"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Красное",
+   "abv": 14.5
+  },
+  {
+   "id": "g-avaline-sauvignon-blanc",
+   "name": "Avaline Sauvignon Blanc",
+   "company": "Avaline",
+   "category": "Вино",
+   "country": "Франция",
+   "status": "vegan",
+   "rationale": "Avaline подтверждает, что вина марки подходят веганам. Для осветления не используют вещества животного происхождения, в том числе яичный белок, рыбий клей и казеин.",
+   "scope": [
+    "Подтверждение касается вин под маркой Avaline. Для этого вина указан производитель EthicDrinks."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://drinkavaline.com/pages/faq"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://drinkavaline.com/products/sauvignon-blanc-wine"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Белое",
+   "abv": 12
+  },
+  {
+   "id": "g-avaline-pinot-grigio",
+   "name": "Avaline Pinot Grigio",
+   "company": "Avaline",
+   "category": "Вино",
+   "country": "Италия",
+   "status": "vegan",
+   "rationale": "Avaline подтверждает, что вина марки подходят веганам. Для осветления не используют вещества животного происхождения, в том числе яичный белок, рыбий клей и казеин.",
+   "scope": [
+    "Подтверждение касается вин под маркой Avaline. Для этого вина указан производитель Fasoli Gino."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://drinkavaline.com/pages/faq"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://drinkavaline.com/products/pinot-grigio"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Белое",
+   "abv": 12
+  },
+  {
+   "id": "g-avaline-riesling",
+   "name": "Avaline Riesling",
+   "company": "Avaline",
+   "category": "Вино",
+   "country": "Германия",
+   "status": "vegan",
+   "rationale": "Avaline подтверждает, что вина марки подходят веганам. Для осветления не используют вещества животного происхождения, в том числе яичный белок, рыбий клей и казеин.",
+   "scope": [
+    "Подтверждение касается вин под маркой Avaline. Для этого вина указан производитель Weingut Kaufmann."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://drinkavaline.com/pages/faq"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://drinkavaline.com/products/riesling"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Белое",
+   "sugar": "Сухое",
+   "abv": 12
+  },
+  {
+   "id": "g-avaline-prosecco",
+   "name": "Avaline Prosecco",
+   "company": "Avaline",
+   "category": "Игристое вино",
+   "country": "Италия",
+   "status": "vegan",
+   "rationale": "Avaline подтверждает, что вина марки подходят веганам. Для осветления не используют вещества животного происхождения, в том числе яичный белок, рыбий клей и казеин.",
+   "scope": [
+    "Подтверждение касается вин под маркой Avaline. Для этого вина указан производитель Fasoli Gino."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://drinkavaline.com/pages/faq"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://drinkavaline.com/products/prosecco"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "color": "Белое",
+   "abv": 11
+  },
+  {
+   "id": "g-hogg-norton-strawberry-liqueur",
+   "name": "Hogg Norton Strawberry Liqueur",
+   "company": "Hogg Norton",
+   "category": "Ликёр",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Hogg Norton подтверждает, что все ликёры марки подходят веганам и не содержат молочных продуктов.",
+   "scope": [
+    "Производитель включает клубничный ликёр в линейку крепостью 30%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://hoggnorton.co.uk/pages/about-us"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "abv": 30
+  },
+  {
+   "id": "g-hogg-norton-raspberry-liqueur",
+   "name": "Hogg Norton Raspberry Liqueur",
+   "company": "Hogg Norton",
+   "category": "Ликёр",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Hogg Norton подтверждает, что все ликёры марки подходят веганам и не содержат молочных продуктов.",
+   "scope": [
+    "Производитель включает малиновый ликёр в линейку крепостью 30%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://hoggnorton.co.uk/pages/about-us"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "abv": 30
+  },
+  {
+   "id": "g-hogg-norton-blackberry-liqueur",
+   "name": "Hogg Norton Blackberry Liqueur",
+   "company": "Hogg Norton",
+   "category": "Ликёр",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Hogg Norton подтверждает, что все ликёры марки подходят веганам и не содержат молочных продуктов.",
+   "scope": [
+    "Производитель включает ежевичный ликёр в линейку крепостью 30%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://hoggnorton.co.uk/pages/about-us"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "abv": 30
+  },
+  {
+   "id": "g-hogg-norton-mixed-berries-liqueur",
+   "name": "Hogg Norton Mixed Berries Liqueur",
+   "company": "Hogg Norton",
+   "category": "Ликёр",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Hogg Norton подтверждает, что все ликёры марки подходят веганам и не содержат молочных продуктов.",
+   "scope": [
+    "Производитель включает ликёр из смеси ягод в линейку крепостью 30%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://hoggnorton.co.uk/pages/about-us"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "abv": 30
+  },
+  {
+   "id": "g-hogg-norton-gooseberry-liqueur",
+   "name": "Hogg Norton Gooseberry Liqueur",
+   "company": "Hogg Norton",
+   "category": "Ликёр",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Hogg Norton подтверждает, что все ликёры марки подходят веганам и не содержат молочных продуктов.",
+   "scope": [
+    "Производитель включает крыжовниковый ликёр в линейку крепостью 30%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://hoggnorton.co.uk/pages/about-us"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "abv": 30
+  },
+  {
+   "id": "g-hogg-norton-spiced-plum-liqueur",
+   "name": "Hogg Norton Spiced Plum Liqueur",
+   "company": "Hogg Norton",
+   "category": "Ликёр",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Hogg Norton подтверждает, что все ликёры марки подходят веганам и не содержат молочных продуктов.",
+   "scope": [
+    "Производитель включает сливовый ликёр со специями в линейку крепостью 30%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://hoggnorton.co.uk/pages/about-us"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "abv": 30
+  },
+  {
+   "id": "g-hogg-norton-rhubarb-liqueur",
+   "name": "Hogg Norton Rhubarb Liqueur",
+   "company": "Hogg Norton",
+   "category": "Ликёр",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Hogg Norton подтверждает, что все ликёры марки подходят веганам и не содержат молочных продуктов.",
+   "scope": [
+    "Производитель включает ревеневый ликёр в линейку крепостью 30%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://hoggnorton.co.uk/pages/about-us"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "abv": 30
+  },
+  {
+   "id": "g-hogg-norton-seville-orange-liqueur",
+   "name": "Hogg Norton Seville Orange Liqueur",
+   "company": "Hogg Norton",
+   "category": "Ликёр",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Hogg Norton подтверждает, что все ликёры марки подходят веганам и не содержат молочных продуктов.",
+   "scope": [
+    "Производитель включает ликёр из севильских апельсинов в линейку крепостью 30%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://hoggnorton.co.uk/pages/about-us"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "abv": 30
+  },
+  {
+   "id": "g-hogg-norton-sour-cherry-liqueur",
+   "name": "Hogg Norton Sour Cherry Liqueur",
+   "company": "Hogg Norton",
+   "category": "Ликёр",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Hogg Norton подтверждает, что все ликёры марки подходят веганам и не содержат молочных продуктов.",
+   "scope": [
+    "Производитель включает вишнёвый ликёр в линейку крепостью 30%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://hoggnorton.co.uk/pages/about-us"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "abv": 30
+  },
+  {
+   "id": "g-hogg-norton-passion-fruit-liqueur",
+   "name": "Hogg Norton Passion Fruit Liqueur",
+   "company": "Hogg Norton",
+   "category": "Ликёр",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Hogg Norton подтверждает, что все ликёры марки подходят веганам и не содержат молочных продуктов.",
+   "scope": [
+    "Производитель включает ликёр из маракуйи в линейку крепостью 30%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://hoggnorton.co.uk/pages/about-us"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "abv": 30
+  },
+  {
+   "id": "g-hogg-norton-coffee-liqueur",
+   "name": "Hogg Norton Coffee Liqueur",
+   "company": "Hogg Norton",
+   "category": "Ликёр",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Hogg Norton подтверждает, что все ликёры марки подходят веганам и не содержат молочных продуктов.",
+   "scope": [
+    "Производитель включает кофейный ликёр в линейку крепостью 30%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://hoggnorton.co.uk/pages/about-us"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "abv": 30
+  },
+  {
+   "id": "g-hogg-norton-sloe-liqueur",
+   "name": "Hogg Norton Sloe Liqueur",
+   "company": "Hogg Norton",
+   "category": "Ликёр",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Hogg Norton подтверждает, что все ликёры марки подходят веганам и не содержат молочных продуктов.",
+   "scope": [
+    "Производитель включает ликёр из ягод тёрна в линейку крепостью 30%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://hoggnorton.co.uk/pages/about-us"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "abv": 30
+  },
+  {
+   "id": "g-hogg-norton-chocolate-liqueur",
+   "name": "Hogg Norton Chocolate Liqueur",
+   "company": "Hogg Norton",
+   "category": "Ликёр",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Hogg Norton указывает, что шоколадный ликёр подходит веганам и не содержит молочных продуктов.",
+   "scope": [
+    "Ликёр делают из какао-бобов. Молоко и сливки на странице производителя упомянуты в советах по подаче."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://hoggnorton.co.uk/products/hogg-norton-chocolate-liqueur"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://hoggnorton.co.uk/pages/about-us"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "abv": 30
+  },
+  {
+   "id": "g-hogg-norton-elderflower-liqueur",
+   "name": "Hogg Norton Elderflower Liqueur",
+   "company": "Hogg Norton",
+   "category": "Ликёр",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Hogg Norton подтверждает веганский статус ликёра из цветков бузины.",
+   "scope": [
+    "Для этого ликёра крепостью 30% цветки бузины собирают вручную."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://hoggnorton.co.uk/products/hogg-norton-elderflower-liqueur"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://hoggnorton.co.uk/pages/about-us"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "abv": 30
+  },
+  {
+   "id": "g-hogg-norton-limoncello-liqueur",
+   "name": "Hogg Norton Limoncello Liqueur",
+   "company": "Hogg Norton",
+   "category": "Ликёр",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "На странице Limoncello компания Hogg Norton подтверждает, что ликёр подходит веганам.",
+   "scope": [
+    "Для этого ликёра используют лимоны ручного сбора и свежую цедру."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://hoggnorton.co.uk/products/hogg-norton-limon-cello-fruit-liqueur"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://hoggnorton.co.uk/pages/about-us"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "abv": 30
+  },
+  {
+   "id": "g-brighton-gin-pavilion-strength",
+   "name": "Brighton Gin Pavilion Strength",
+   "company": "Brighton Spirits Company",
+   "category": "Джин",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Brighton Spirits Company подтверждает, что джин Pavilion Strength крепостью 40% подходит веганам.",
+   "scope": [
+    "В состав входят лайм, расторопша и семена кориандра."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://brightongin.com/products/brighton-gin-700ml-pavilion-strength-40-abv"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "abv": 40
+  },
+  {
+   "id": "g-brighton-gin-seaside-navy-strength",
+   "name": "Brighton Gin Seaside Navy Strength",
+   "company": "Brighton Spirits Company",
+   "category": "Джин",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "По данным Brighton Spirits Company, джин Seaside Navy Strength крепостью 57% сертифицирован как веганский.",
+   "scope": [
+    "Производитель отдельно уточняет, что воск на горлышке бутылки тоже веганский."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://brightongin.com/products/brighton-gin-700ml-seaside-navy-strength-gin-57-abv"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "abv": 57
+  },
+  {
+   "id": "g-brighton-gin-spice-circuit-46",
+   "name": "Brighton Gin Spice Circuit 46%",
+   "company": "Brighton Spirits Company",
+   "category": "Джин",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Brighton Spirits Company подтверждает, что джин Spice Circuit подходит веганам. Воск на горлышке и клей для этикеток тоже веганские.",
+   "scope": [
+    "Крепость 46% указана для бутылки 700 мл. В бутылках 350 и 50 мл этот джин имеет крепость 40%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://brightongin.com/products/spice-circuit-gin"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "abv": 46,
+   "volume_ml": 700
+  },
+  {
+   "id": "g-brighton-gin-spice-circuit-40",
+   "name": "Brighton Gin Spice Circuit 40%",
+   "company": "Brighton Spirits Company",
+   "category": "Джин",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Brighton Spirits Company подтверждает, что джин Spice Circuit подходит веганам. Воск на горлышке и клей для этикеток тоже веганские.",
+   "scope": [
+    "Крепость 40% указана для бутылок 350 и 50 мл. В бутылке 700 мл этот джин имеет крепость 46%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://brightongin.com/products/spice-circuit-gin"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "abv": 40
+  },
+  {
+   "id": "g-mermaid-gin",
+   "name": "Mermaid Gin",
+   "company": "Isle of Wight Distillery",
+   "category": "Джин",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "11 июля 2022 года Isle of Wight Distillery подтвердила, что классический Mermaid Gin подходит веганам.",
+   "scope": [
+    "Ответ относится к классическому джину крепостью 42%. Другие версии Mermaid в нём не упоминаются."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://isleofwightdistillery.com/blogs/latest-news/frequently-asked-questions-mermaid-gin"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://isleofwightdistillery.com/products/mermaid-gin-70cl"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date": "2022-07-11",
+   "abv": 42
+  },
+  {
+   "id": "g-sharps-toffee-liqueur",
+   "name": "Sharp’s Toffee Liqueur",
+   "company": "Maidstone Distillery",
+   "category": "Ликёр",
+   "country": "Великобритания",
+   "status": "vegan",
+   "rationale": "Maidstone Distillery подтверждает, что ликёр Sharp’s Toffee со вкусом ириски подходит веганам.",
+   "scope": [
+    "При дистилляции используют апельсин, ваниль, имбирь, мускатный орех и корицу."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://themaidstonedistillery.com/shop/all/sharps-toffee-liqueur-multi/"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated"
+  },
+  {
+   "id": "g-xoriguer-ginimel-macer",
+   "name": "Xoriguer Ginimel Macer",
+   "company": "Destilerías Xoriguer",
+   "category": "Ликёр",
+   "country": "Испания",
+   "status": "nonvegan",
+   "rationale": "В состав Ginimel Macer входит мёд, поэтому ликёр не подходит веганам.",
+   "scope": [
+    "По рецепту производителя мёд и травы настаивают на джине Xoriguer при нагревании."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://xoriguer.es/producto/ginimel-macer/"
+    }
+   ],
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "retail_optional": true,
+   "ref_type": "manufacturer",
+   "ref_url": "https://xoriguer.es/producto/ginimel-macer/",
+   "evidence_date_precision": "undated",
+   "abv": 30
+  },
+  {
+   "id": "g-sheppys-gold-medal-heritage-cider",
+   "name": "Sheppy's Gold Medal Heritage Cider",
+   "company": "Sheppy's Cider",
+   "country": "Великобритания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "По словам Sheppy’s, все сидры марки подходят веганам. В производстве не используют продукты животного происхождения и их производные.",
+   "scope": [
+    "Сидр Gold Medal Heritage крепостью 7,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/about-sheppys/faq-s/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/online-shop/ciders/sheppy-s-gold-medal-heritage-cider-6-x-750-ml/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 750,
+   "abv": 7.5
+  },
+  {
+   "id": "g-sheppys-200-cider",
+   "name": "Sheppy's 200 Cider",
+   "company": "Sheppy's Cider",
+   "country": "Великобритания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "По словам Sheppy’s, все сидры марки подходят веганам. В производстве не используют продукты животного происхождения и их производные.",
+   "scope": [
+    "Одна версия крепостью 4,8% в бутылках 500 мл и банках 440 мл."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/about-sheppys/faq-s/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/online-shop/ciders/200-cider-12-x-500ml/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/online-shop/ciders/new-200-cider-12-x-440ml-can/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 500,
+   "abv": 4.8
+  },
+  {
+   "id": "g-sheppys-winter-spiced-cider",
+   "name": "Sheppy's Winter Spiced Cider",
+   "company": "Sheppy's Cider",
+   "country": "Великобритания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "По словам Sheppy’s, все сидры марки подходят веганам. В производстве не используют продукты животного происхождения и их производные.",
+   "scope": [
+    "Зимний сидр с пряностями, 4%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/about-sheppys/faq-s/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/online-shop/ciders/winter-spiced-cider-6-x-750ml/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/online-shop/ciders/winter-spiced-cider-5l/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 750,
+   "abv": 4
+  },
+  {
+   "id": "g-sheppys-redstreak-cider",
+   "name": "Sheppy's Redstreak Cider",
+   "company": "Sheppy's Cider",
+   "country": "Великобритания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "По словам Sheppy’s, все сидры марки подходят веганам. В производстве не используют продукты животного происхождения и их производные.",
+   "scope": [
+    "Версия Redstreak крепостью 4%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/about-sheppys/faq-s/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/online-shop/ciders/redstreak-cider-12-x-500ml/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 500,
+   "abv": 4
+  },
+  {
+   "id": "g-sheppys-original-cloudy-cider",
+   "name": "Sheppy's Original Cloudy Cider",
+   "company": "Sheppy's Cider",
+   "country": "Великобритания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "По словам Sheppy’s, все сидры марки подходят веганам. В производстве не используют продукты животного происхождения и их производные.",
+   "scope": [
+    "Мутный яблочный сидр Original Cloudy крепостью 4,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/about-sheppys/faq-s/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/online-shop/ciders/original-cloudy-cider-12-x-500ml/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 500,
+   "abv": 4.5
+  },
+  {
+   "id": "g-sheppys-classic-draught-cider",
+   "name": "Sheppy's Classic Draught Cider",
+   "company": "Sheppy's Cider",
+   "country": "Великобритания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "По словам Sheppy’s, все сидры марки подходят веганам. В производстве не используют продукты животного происхождения и их производные.",
+   "scope": [
+    "Сидр Classic Draught крепостью 5,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/about-sheppys/faq-s/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/online-shop/ciders/classic-draught-cider-12-x-500ml/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 500,
+   "abv": 5.5
+  },
+  {
+   "id": "g-sheppys-dabinett-cider",
+   "name": "Sheppy's Dabinett Cider",
+   "company": "Sheppy's Cider",
+   "country": "Великобритания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "По словам Sheppy’s, все сидры марки подходят веганам. В производстве не используют продукты животного происхождения и их производные.",
+   "scope": [
+    "Яблочный сидр Dabinett крепостью 6,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/about-sheppys/faq-s/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/online-shop/ciders/dabinett-cider-12-x-500-ml/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 500,
+   "abv": 6.5
+  },
+  {
+   "id": "g-sheppys-kingston-black-cider",
+   "name": "Sheppy's Kingston Black Cider",
+   "company": "Sheppy's Cider",
+   "country": "Великобритания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "По словам Sheppy’s, все сидры марки подходят веганам. В производстве не используют продукты животного происхождения и их производные.",
+   "scope": [
+    "Яблочный сидр Kingston Black крепостью 6,5%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/about-sheppys/faq-s/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/online-shop/ciders/kingston-black-cider-12-x-500ml/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 500,
+   "abv": 6.5
+  },
+  {
+   "id": "g-sheppys-vintage-reserve-cider",
+   "name": "Sheppy's Vintage Reserve Cider",
+   "company": "Sheppy's Cider",
+   "country": "Великобритания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "По словам Sheppy’s, все сидры марки подходят веганам. В производстве не используют продукты животного происхождения и их производные.",
+   "scope": [
+    "Версия Vintage Reserve крепостью 7,4%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/about-sheppys/faq-s/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/online-shop/ciders/vintage-reserve-cider-12-x-500ml/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/online-shop/ciders/new-vintage-reserve-cider-bib/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 500,
+   "abv": 7.4
+  },
+  {
+   "id": "na-sheppys-alcohol-free-cider-with-raspberry",
+   "name": "Sheppy's Alcohol Free Cider with Raspberry",
+   "company": "Sheppy's Cider",
+   "country": "Великобритания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "По словам Sheppy’s, все сидры марки подходят веганам. В производстве не используют продукты животного происхождения и их производные.",
+   "scope": [
+    "Безалкогольный яблочный сидр с малиной. Производитель указывает 0,5% алкоголя."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/about-sheppys/faq-s/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/online-shop/ciders/alcohol-free-cider-with-raspberry-12-x-500ml/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/online-shop/ciders/alcohol-free-mixed-range-12-x-500ml/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 500,
+   "abv": 0.5
+  },
+  {
+   "id": "na-sheppys-alcohol-free-classic-cider",
+   "name": "Sheppy's Alcohol Free Classic Cider",
+   "company": "Sheppy's Cider",
+   "country": "Великобритания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "По словам Sheppy’s, все сидры марки подходят веганам. В производстве не используют продукты животного происхождения и их производные.",
+   "scope": [
+    "Безалкогольная версия из сидровых и десертных яблок Сомерсета. Производитель указывает 0,5% алкоголя."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/about-sheppys/faq-s/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/online-shop/ciders/alcohol-free-cider-12-x-500ml/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/online-shop/ciders/alcohol-free-mixed-range-12-x-500ml/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 500,
+   "abv": 0.5
+  },
+  {
+   "id": "g-sheppys-cider-with-raspberry",
+   "name": "Sheppy's Cider with Raspberry",
+   "company": "Sheppy's Cider",
+   "country": "Великобритания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "По словам Sheppy’s, все сидры марки подходят веганам. В производстве не используют продукты животного происхождения и их производные.",
+   "scope": [
+    "Яблочный сидр с малиной крепостью 3,4%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/about-sheppys/faq-s/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/online-shop/ciders/cider-with-raspberry-12-x-500ml/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/online-shop/ciders/raspberry-bib/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 500,
+   "abv": 3.4
+  },
+  {
+   "id": "g-sheppys-cider-with-elderflower",
+   "name": "Sheppy's Cider with Elderflower",
+   "company": "Sheppy's Cider",
+   "country": "Великобритания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "По словам Sheppy’s, все сидры марки подходят веганам. В производстве не используют продукты животного происхождения и их производные.",
+   "scope": [
+    "Яблочный сидр с цветками бузины крепостью 4%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/about-sheppys/faq-s/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/online-shop/ciders/cider-with-elderflower-12-x-500ml/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 500,
+   "abv": 4
+  },
+  {
+   "id": "g-sheppys-cider-with-blackberry-elderflower-3-4",
+   "name": "Sheppy's Cider with Blackberry & Elderflower 3.4%",
+   "company": "Sheppy's Cider",
+   "country": "Великобритания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "По словам Sheppy’s, все сидры марки подходят веганам. В производстве не используют продукты животного происхождения и их производные.",
+   "scope": [
+    "Версия с ежевикой и цветками бузины в бутылках по 500 мл. Производитель снизил её крепость до 3,4%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/about-sheppys/faq-s/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/online-shop/ciders/cider-with-blackberry-elderflower-12-x-500ml/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 500,
+   "abv": 3.4
+  },
+  {
+   "id": "g-sheppys-farmhouse-draught-cider-medium",
+   "name": "Sheppy's Farmhouse Draught Cider Medium",
+   "company": "Sheppy's Cider",
+   "country": "Великобритания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "По словам Sheppy’s, все сидры марки подходят веганам. В производстве не используют продукты животного происхождения и их производные.",
+   "scope": [
+    "Тихий фильтрованный сидр Farmhouse средней сладости."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/about-sheppys/faq-s/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/online-shop/ciders/farmhouse-draught-cider-medium/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 5000,
+   "abv": 6
+  },
+  {
+   "id": "g-sheppys-farmhouse-draught-cider-sweet",
+   "name": "Sheppy's Farmhouse Draught Cider Sweet",
+   "company": "Sheppy's Cider",
+   "country": "Великобритания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "По словам Sheppy’s, все сидры марки подходят веганам. В производстве не используют продукты животного происхождения и их производные.",
+   "scope": [
+    "Сладкая версия тихого фильтрованного сидра Farmhouse."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/about-sheppys/faq-s/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/online-shop/ciders/farmhouse-draught-cider-sweet/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 5000,
+   "abv": 6
+  },
+  {
+   "id": "g-sheppys-farmhouse-draught-cider-dry",
+   "name": "Sheppy's Farmhouse Draught Cider Dry",
+   "company": "Sheppy's Cider",
+   "country": "Великобритания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "По словам Sheppy’s, все сидры марки подходят веганам. В производстве не используют продукты животного происхождения и их производные.",
+   "scope": [
+    "Сухая версия тихого фильтрованного сидра Farmhouse."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/about-sheppys/faq-s/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/online-shop/ciders/farmhouse-draught-cider-dry/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 5000,
+   "abv": 6
+  },
+  {
+   "id": "g-sheppys-orchard-dew-cloudy",
+   "name": "Sheppy's Orchard Dew (Cloudy)",
+   "company": "Sheppy's Cider",
+   "country": "Великобритания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "По словам Sheppy’s, все сидры марки подходят веганам. В производстве не используют продукты животного происхождения и их производные.",
+   "scope": [
+    "Мутный сидр Orchard Dew средней сладости, 6%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/about-sheppys/faq-s/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/online-shop/ciders/orchard-dew-cloudy/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 5000,
+   "abv": 6
+  },
+  {
+   "id": "g-sheppys-cider-with-blackberry-elderflower-4",
+   "name": "Sheppy's Cider with Blackberry & Elderflower 4%",
+   "company": "Sheppy's Cider",
+   "country": "Великобритания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "По словам Sheppy’s, все сидры марки подходят веганам. В производстве не используют продукты животного происхождения и их производные.",
+   "scope": [
+    "Сидр с ежевичным соком и настоем цветков бузины. Для разливной версии в коробке на 20 л указана крепость 4%."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/about-sheppys/faq-s/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sheppyscider.com/online-shop/ciders/blackberry-and-elderflower/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 20000,
+   "abv": 4
+  },
+  {
+   "id": "g-bulmers-uk-original",
+   "name": "Bulmers UK Original",
+   "company": "Bulmers UK",
+   "country": "Великобритания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "На британском сайте Bulmers указано, что все сидры марки подходят веганам.",
+   "scope": [
+    "Британский яблочный сидр Original крепостью 4,5%.",
+    "Заявление относится к британской линейке Bulmers. Ирландская марка с тем же названием в него не входит."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.bulmers.co.uk/faqs"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.bulmers.co.uk/ciders"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.bulmers.co.uk/nutritional-values"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "abv": 4.5
+  },
+  {
+   "id": "g-bulmers-uk-crushed-red-berries-lime",
+   "name": "Bulmers UK Crushed Red Berries & Lime",
+   "company": "Bulmers UK",
+   "country": "Великобритания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "На британском сайте Bulmers указано, что все сидры марки подходят веганам.",
+   "scope": [
+    "Британский яблочный сидр со вкусом красных ягод и лайма, 4%.",
+    "Заявление относится к британской линейке Bulmers. Ирландская марка с тем же названием в него не входит."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.bulmers.co.uk/faqs"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.bulmers.co.uk/ciders"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.bulmers.co.uk/nutritional-values"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "abv": 4
+  },
+  {
+   "id": "g-pagan-apple-cider",
+   "name": "Pagan Apple Cider",
+   "company": "Pagan Cider",
+   "country": "Австралия",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "Pagan Cider подтверждает, что все сидры марки подходят веганам.",
+   "scope": [
+    "Игристый сидр из четырёх сортов тасманийских яблок."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.pagancider.com.au/ciders/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://shop.pagancider.com.au/collections/apple/products/copy-of-apple-cider-24-x-330ml-bottle-carton-4-5-alc-vol"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 330,
+   "abv": 4.5
+  },
+  {
+   "id": "g-pagan-pear-cider",
+   "name": "Pagan Pear Cider",
+   "company": "Pagan Cider",
+   "country": "Австралия",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "Pagan Cider подтверждает, что все сидры марки подходят веганам.",
+   "scope": [
+    "Грушевый сидр с небольшим количеством яблочного."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.pagancider.com.au/ciders/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://shop.pagancider.com.au/collections/pear/products/pear-cider-24-x-330ml-bottle-carton-4-5-alc-vol"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 330,
+   "abv": 4.5
+  },
+  {
+   "id": "g-pagan-cerise-cherry-cider",
+   "name": "Pagan Cerise (Cherry) Cider",
+   "company": "Pagan Cider",
+   "country": "Австралия",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "Pagan Cider подтверждает, что все сидры марки подходят веганам.",
+   "scope": [
+    "Сухой яблочный сидр с вишнёвым соком."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.pagancider.com.au/ciders/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://shop.pagancider.com.au/collections/cherry/products/cerise-cherry-24-x-330ml-bottle-carton-8-alc-vol"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 330,
+   "abv": 8
+  },
+  {
+   "id": "g-pagan-quince-cider",
+   "name": "Pagan Quince Cider",
+   "company": "Pagan Cider",
+   "country": "Австралия",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "Pagan Cider подтверждает, что все сидры марки подходят веганам.",
+   "scope": [
+    "Сезонный выпуск из сухого яблочного сидра и айвы."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.pagancider.com.au/ciders/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://shop.pagancider.com.au/collections/limited-release-range/products/quince-limited-release-cider-750ml-8-alc-vol"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 750,
+   "abv": 8
+  },
+  {
+   "id": "g-pagan-blueberry-small-batch-cider",
+   "name": "Pagan Blueberry Small Batch Cider",
+   "company": "Pagan Cider",
+   "country": "Австралия",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "Pagan Cider подтверждает, что все сидры марки подходят веганам.",
+   "scope": [
+    "Сезонный выпуск из сухого яблочного сидра и тасманийской голубики."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.pagancider.com.au/ciders/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://shop.pagancider.com.au/collections/limited-release-range/products/blueberry"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 330,
+   "abv": 8
+  },
+  {
+   "id": "g-sunshine-coast-cider-cheeky-tiki-dry-apple-cider",
+   "name": "Sunshine Coast Cider Cheeky Tiki Dry Apple Cider",
+   "company": "Sunshine Coast Cider",
+   "country": "Австралия",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "Sunshine Coast Cider подтверждает, что при производстве сидров не использует продукты животного происхождения.",
+   "scope": [
+    "Сидр из яблок Роял Гала, Фуджи и Гренни Смит из Квинсленда."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sunshinecoastcider.com.au/faq/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sunshinecoastcider.com.au/product/cheeky-tiki-dry/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 330,
+   "abv": 6.2
+  },
+  {
+   "id": "g-sunshine-coast-cider-cheeky-tiki-pineapple-apple-cider",
+   "name": "Sunshine Coast Cider Cheeky Tiki Pineapple Apple Cider",
+   "company": "Sunshine Coast Cider",
+   "country": "Австралия",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "Sunshine Coast Cider подтверждает, что при производстве сидров не использует продукты животного происхождения.",
+   "scope": [
+    "Сидр из яблок Стэнторпа со свежим ананасом из Квинсленда."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sunshinecoastcider.com.au/faq/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sunshinecoastcider.com.au/product/cheeky-tiki-pinapple-apple-cider/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 330,
+   "abv": 4.2
+  },
+  {
+   "id": "g-sunshine-coast-cider-dry-still-apple-cider",
+   "name": "Sunshine Coast Cider Dry & Still Apple Cider",
+   "company": "Sunshine Coast Cider",
+   "country": "Австралия",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "Sunshine Coast Cider подтверждает, что при производстве сидров не использует продукты животного происхождения.",
+   "scope": [
+    "Сухой негазированный яблочный сидр. Мёд упомянут в описании вкуса."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sunshinecoastcider.com.au/faq/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sunshinecoastcider.com.au/product/dry-still-apple-cider/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 330,
+   "abv": 8
+  },
+  {
+   "id": "g-sunshine-coast-cider-sunshine-cider",
+   "name": "Sunshine Coast Cider Sunshine Cider",
+   "company": "Sunshine Coast Cider",
+   "country": "Австралия",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "Sunshine Coast Cider подтверждает, что при производстве сидров не использует продукты животного происхождения.",
+   "scope": [
+    "Слегка газированный яблочный сидр. Дыня и мёд упомянуты в описании вкуса."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sunshinecoastcider.com.au/faq/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sunshinecoastcider.com.au/product/sunshine-cider-apple-cider/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 330,
+   "abv": 6
+  },
+  {
+   "id": "g-sunshine-coast-cider-sunset-cider",
+   "name": "Sunshine Coast Cider Sunset Cider",
+   "company": "Sunshine Coast Cider",
+   "country": "Австралия",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "Sunshine Coast Cider подтверждает, что при производстве сидров не использует продукты животного происхождения.",
+   "scope": [
+    "Слегка газированный яблочный сидр с нотами ананаса и маракуйи во вкусе."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sunshinecoastcider.com.au/faq/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sunshinecoastcider.com.au/product/sunset-cider-apple-cider/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 330,
+   "abv": 4.8
+  },
+  {
+   "id": "g-sunshine-coast-cider-cheeky-tiki-original-apple-cider",
+   "name": "Sunshine Coast Cider Cheeky Tiki Original Apple Cider",
+   "company": "Sunshine Coast Cider",
+   "country": "Австралия",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "Sunshine Coast Cider подтверждает, что при производстве сидров не использует продукты животного происхождения.",
+   "scope": [
+    "Классический сидр из свежих яблок Стэнторпа."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sunshinecoastcider.com.au/faq/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sunshinecoastcider.com.au/product/cheeky-tiki-original-apple-cider/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 330,
+   "abv": 5.3
+  },
+  {
+   "id": "g-sunshine-coast-cider-bottle-fermented-apple-cider",
+   "name": "Sunshine Coast Cider Bottle Fermented Apple Cider",
+   "company": "Sunshine Coast Cider",
+   "country": "Австралия",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "Sunshine Coast Cider подтверждает, что при производстве сидров не использует продукты животного происхождения.",
+   "scope": [
+    "Сухой яблочный сидр с дображиванием в бутылке."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sunshinecoastcider.com.au/faq/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sunshinecoastcider.com.au/product/bottle-fermented-apple-cider/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 330,
+   "abv": 7.2
+  },
+  {
+   "id": "g-sunshine-coast-cider-brut-plus-cider-methode-traditionelle",
+   "name": "Sunshine Coast Cider Brut+ Cider Méthode Traditionelle",
+   "company": "Sunshine Coast Cider",
+   "country": "Австралия",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "Sunshine Coast Cider подтверждает, что при производстве сидров не использует продукты животного происхождения.",
+   "scope": [
+    "Игристый сидр из яблок региона Гранитный пояс в Квинсленде. Вторичное брожение проходит в бутылке."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sunshinecoastcider.com.au/faq/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sunshinecoastcider.com.au/product/brut-cider-methode-traditionelle/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 750,
+   "abv": 8.5
+  },
+  {
+   "id": "g-sunshine-coast-cider-unfiltered-organic-apple-cider",
+   "name": "Sunshine Coast Cider Unfiltered Organic Apple Cider",
+   "company": "Sunshine Coast Cider",
+   "country": "Австралия",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "Sunshine Coast Cider подтверждает, что при производстве сидров не использует продукты животного происхождения.",
+   "scope": [
+    "Нефильтрованный сидр из органических яблок."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sunshinecoastcider.com.au/faq/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sunshinecoastcider.com.au/product/unfiltered-organic-apple-cider/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 330,
+   "abv": 5.7
+  },
+  {
+   "id": "g-sunshine-coast-cider-swiss-kiss-apple-cider",
+   "name": "Sunshine Coast Cider Swiss Kiss Apple Cider",
+   "company": "Sunshine Coast Cider",
+   "country": "Австралия",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "Sunshine Coast Cider подтверждает, что при производстве сидров не использует продукты животного происхождения.",
+   "scope": [
+    "Ограниченный выпуск из яблок RedLove с красной мякотью, выращенных в Квинсленде."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sunshinecoastcider.com.au/faq/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sunshinecoastcider.com.au/product/swiss-kiss-apple-cider/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 330,
+   "abv": 5.4
+  },
+  {
+   "id": "g-sunshine-coast-cider-cheeky-tiki-passionfruit-cider",
+   "name": "Sunshine Coast Cider Cheeky Tiki Passionfruit Cider",
+   "company": "Sunshine Coast Cider",
+   "country": "Австралия",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "Sunshine Coast Cider подтверждает, что при производстве сидров не использует продукты животного происхождения.",
+   "scope": [
+    "Яблочный сидр с маракуйей из Квинсленда."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sunshinecoastcider.com.au/faq/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://www.sunshinecoastcider.com.au/product/cheeky-tiki-passionfruit-cider/"
+    }
+   ],
+   "evidence_date": null,
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "evidence_date_precision": "undated",
+   "volume_ml": 330,
+   "abv": 4.3
+  },
+  {
+   "id": "g-el-gaitero-sidra-de-hielo-1898",
+   "name": "El Gaitero Sidra de Hielo 1898",
+   "company": "Grupo El Gaitero",
+   "country": "Испания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "12 сентября 2025 года Grupo El Gaitero сообщила, что заменила осветлители животного происхождения растительными и получила веганскую сертификацию для всех своих сидров.",
+   "scope": [
+    "Ледяной сидр из замороженных яблок. Число 1898 входит в название.",
+    "Подтверждение относится к партиям, выпущенным после смены технологии. В старых партиях применяли осветлители животного происхождения."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sidraelgaitero.com/en/nuestras-sidras-ya-son-100-veganas/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://sidraelgaitero.com/producto/sidra-de-hielo-1898/"
+    }
+   ],
+   "evidence_date": "2025-09-12",
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "volume_ml": 375,
+   "abv": 9
+  },
+  {
+   "id": "g-el-gaitero-etiqueta-negra",
+   "name": "El Gaitero Etiqueta Negra",
+   "company": "Grupo El Gaitero",
+   "country": "Испания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "12 сентября 2025 года Grupo El Gaitero сообщила, что заменила осветлители животного происхождения растительными и получила веганскую сертификацию для всех своих сидров.",
+   "scope": [
+    "Игристый сидр из астурийских яблок. При розливе сохраняют углекислый газ, образовавшийся при брожении.",
+    "Подтверждение относится к партиям, выпущенным после смены технологии. В старых партиях применяли осветлители животного происхождения."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sidraelgaitero.com/en/nuestras-sidras-ya-son-100-veganas/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://sidraelgaitero.com/producto/el-gaitero-etiqueta-negra/"
+    }
+   ],
+   "evidence_date": "2025-09-12",
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "volume_ml": 750,
+   "abv": 7
+  },
+  {
+   "id": "g-pomarina-brut",
+   "name": "Pomarina Brut",
+   "company": "Grupo El Gaitero",
+   "country": "Испания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "12 сентября 2025 года Grupo El Gaitero сообщила, что заменила осветлители животного происхождения растительными и получила веганскую сертификацию для всех своих сидров.",
+   "scope": [
+    "Органический игристый сидр из яблок Астурии.",
+    "Подтверждение относится к партиям, выпущенным после смены технологии. В старых партиях применяли осветлители животного происхождения."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sidraelgaitero.com/en/nuestras-sidras-ya-son-100-veganas/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://sidraelgaitero.com/producto/pomarina-brut/"
+    }
+   ],
+   "evidence_date": "2025-09-12",
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "volume_ml": 750,
+   "abv": 7
+  },
+  {
+   "id": "g-valle-ballina-y-fernandez-brut-nature-edicion-limitada",
+   "name": "Valle, Ballina y Fernández Brut Nature (Edición Limitada)",
+   "company": "Grupo El Gaitero",
+   "country": "Испания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "12 сентября 2025 года Grupo El Gaitero сообщила, что заменила осветлители животного происхождения растительными и получила веганскую сертификацию для всех своих сидров.",
+   "scope": [
+    "Ограниченный выпуск органического сидра с выдержкой не менее 11 месяцев после второго брожения.",
+    "Подтверждение относится к партиям, выпущенным после смены технологии. В старых партиях применяли осветлители животного происхождения."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sidraelgaitero.com/en/nuestras-sidras-ya-son-100-veganas/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://sidraelgaitero.com/producto/valle-ballina-y-fernandez-brut-nature-edicion-limitada/"
+    }
+   ],
+   "evidence_date": "2025-09-12",
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "volume_ml": 750,
+   "abv": 7.5
+  },
+  {
+   "id": "g-el-gaitero-rose",
+   "name": "El Gaitero Rosé",
+   "company": "Grupo El Gaitero",
+   "country": "Испания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "12 сентября 2025 года Grupo El Gaitero сообщила, что заменила осветлители животного происхождения растительными и получила веганскую сертификацию для всех своих сидров.",
+   "scope": [
+    "Полусухой сидр приобретает розовый оттенок при контакте с кожицей яблок.",
+    "Подтверждение относится к партиям, выпущенным после смены технологии. В старых партиях применяли осветлители животного происхождения."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sidraelgaitero.com/en/nuestras-sidras-ya-son-100-veganas/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://sidraelgaitero.com/producto/el-gaitero-rose/"
+    }
+   ],
+   "evidence_date": "2025-09-12",
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "volume_ml": 750,
+   "abv": 4.1
+  },
+  {
+   "id": "g-el-gaitero-extra",
+   "name": "El Gaitero Extra",
+   "company": "Grupo El Gaitero",
+   "country": "Испания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "12 сентября 2025 года Grupo El Gaitero сообщила, что заменила осветлители животного происхождения растительными и получила веганскую сертификацию для всех своих сидров.",
+   "scope": [
+    "Сладкий яблочный сидр крепостью 5%.",
+    "Подтверждение относится к партиям, выпущенным после смены технологии. В старых партиях применяли осветлители животного происхождения."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sidraelgaitero.com/en/nuestras-sidras-ya-son-100-veganas/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://sidraelgaitero.com/producto/el-gaitero-extra-2/"
+    }
+   ],
+   "evidence_date": "2025-09-12",
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "volume_ml": 750,
+   "abv": 5
+  },
+  {
+   "id": "g-el-gaitero-clasica",
+   "name": "El Gaitero Clásica",
+   "company": "Grupo El Gaitero",
+   "country": "Испания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "12 сентября 2025 года Grupo El Gaitero сообщила, что заменила осветлители животного происхождения растительными и получила веганскую сертификацию для всех своих сидров.",
+   "scope": [
+    "Полусухой яблочный сидр крепостью 4,1%. В бутылках 250 мл давление ниже, чем в бутылках 750 мл.",
+    "Подтверждение относится к партиям, выпущенным после смены технологии. В старых партиях применяли осветлители животного происхождения."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sidraelgaitero.com/en/nuestras-sidras-ya-son-100-veganas/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://sidraelgaitero.com/producto/el-gaitero-clasica-2/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://sidraelgaitero.com/producto/sidra-el-gaitero-25cl/"
+    }
+   ],
+   "evidence_date": "2025-09-12",
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "volume_ml": 750,
+   "abv": 4.1
+  },
+  {
+   "id": "g-spring-cider-manzana",
+   "name": "Spring Cider Manzana",
+   "company": "Grupo El Gaitero",
+   "country": "Испания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "12 сентября 2025 года Grupo El Gaitero сообщила, что заменила осветлители животного происхождения растительными и получила веганскую сертификацию для всех своих сидров.",
+   "scope": [
+    "Яблочная версия Spring Cider в бутылке 250 мл.",
+    "Подтверждение относится к партиям, выпущенным после смены технологии. В старых партиях применяли осветлители животного происхождения."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sidraelgaitero.com/en/nuestras-sidras-ya-son-100-veganas/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://sidraelgaitero.com/producto/spring-cider-manzana/"
+    }
+   ],
+   "evidence_date": "2025-09-12",
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "volume_ml": 250,
+   "abv": 4.5
+  },
+  {
+   "id": "g-sidra-natural-tradicional-el-gaitero-dop",
+   "name": "Sidra Natural Tradicional El Gaitero DOP",
+   "company": "Grupo El Gaitero",
+   "country": "Испания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "12 сентября 2025 года Grupo El Gaitero сообщила, что заменила осветлители животного происхождения растительными и получила веганскую сертификацию для всех своих сидров.",
+   "scope": [
+    "Нефильтрованный астурийский сидр. В бутылке возможен естественный осадок.",
+    "Подтверждение относится к партиям, выпущенным после смены технологии. В старых партиях применяли осветлители животного происхождения."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sidraelgaitero.com/en/nuestras-sidras-ya-son-100-veganas/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://sidraelgaitero.com/producto/sidra-natural-tradicional-el-gaitero-dop/"
+    }
+   ],
+   "evidence_date": "2025-09-12",
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "volume_ml": 700,
+   "abv": 6
+  },
+  {
+   "id": "g-sidra-natural-filtrada-ecologica-el-gaitero-dop",
+   "name": "Sidra Natural Filtrada Ecológica El Gaitero DOP",
+   "company": "Grupo El Gaitero",
+   "country": "Испания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "12 сентября 2025 года Grupo El Gaitero сообщила, что заменила осветлители животного происхождения растительными и получила веганскую сертификацию для всех своих сидров.",
+   "scope": [
+    "Органический астурийский сидр с холодной фильтрацией.",
+    "Подтверждение относится к партиям, выпущенным после смены технологии. В старых партиях применяли осветлители животного происхождения."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sidraelgaitero.com/en/nuestras-sidras-ya-son-100-veganas/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://sidraelgaitero.com/producto/sidra-natural-filtrada-el-gaitero-dop/"
+    }
+   ],
+   "evidence_date": "2025-09-12",
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "volume_ml": 750,
+   "abv": 6
+  },
+  {
+   "id": "na-el-gaitero-0-0",
+   "name": "El Gaitero 0,0",
+   "company": "Grupo El Gaitero",
+   "country": "Испания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "12 сентября 2025 года Grupo El Gaitero сообщила, что заменила осветлители животного происхождения растительными и получила веганскую сертификацию для всех своих сидров.",
+   "scope": [
+    "Безалкогольный сидр в бутылках 250 и 750 мл. Спирт удаляют обратным осмосом. Для обеих версий указано 0,0%.",
+    "Подтверждение относится к партиям, выпущенным после смены технологии. В старых партиях применяли осветлители животного происхождения."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sidraelgaitero.com/en/nuestras-sidras-ya-son-100-veganas/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://sidraelgaitero.com/producto/el-gaitero-00/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://sidraelgaitero.com/producto/sidra-el-gaitero-00-25cl-sin-alcohol/"
+    }
+   ],
+   "evidence_date": "2025-09-12",
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "volume_ml": 750,
+   "abv": 0
+  },
+  {
+   "id": "na-el-gaitero-spanish-cider-0-0",
+   "name": "El Gaitero Spanish Cider 0,0",
+   "company": "Grupo El Gaitero",
+   "country": "Испания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "12 сентября 2025 года Grupo El Gaitero сообщила, что заменила осветлители животного происхождения растительными и получила веганскую сертификацию для всех своих сидров.",
+   "scope": [
+    "Для Spanish Cider в бутылке 330 мл производитель указывает крепость менее 0,5%, хотя в названии стоит 0,0.",
+    "Подтверждение относится к партиям, выпущенным после смены технологии. В старых партиях применяли осветлители животного происхождения."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sidraelgaitero.com/en/nuestras-sidras-ya-son-100-veganas/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://sidraelgaitero.com/producto/gaitero-spanish-cider-00/"
+    }
+   ],
+   "evidence_date": "2025-09-12",
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "volume_ml": 330
+  },
+  {
+   "id": "g-el-gaitero-spanish-cider-red-grape",
+   "name": "El Gaitero Spanish Cider Red Grape",
+   "company": "Grupo El Gaitero",
+   "country": "Испания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "12 сентября 2025 года Grupo El Gaitero сообщила, что заменила осветлители животного происхождения растительными и получила веганскую сертификацию для всех своих сидров.",
+   "scope": [
+    "Яблочный сидр с добавлением сусла из красного винограда.",
+    "Подтверждение относится к партиям, выпущенным после смены технологии. В старых партиях применяли осветлители животного происхождения."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sidraelgaitero.com/en/nuestras-sidras-ya-son-100-veganas/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://sidraelgaitero.com/producto/spanish-cider-red-grape/"
+    }
+   ],
+   "evidence_date": "2025-09-12",
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "volume_ml": 330,
+   "abv": 4
+  },
+  {
+   "id": "g-el-gaitero-spanish-cider-100-apple",
+   "name": "El Gaitero Spanish Cider 100% Apple",
+   "company": "Grupo El Gaitero",
+   "country": "Испания",
+   "category": "Сидр",
+   "status": "vegan",
+   "rationale": "12 сентября 2025 года Grupo El Gaitero сообщила, что заменила осветлители животного происхождения растительными и получила веганскую сертификацию для всех своих сидров.",
+   "scope": [
+    "Яблочная версия Spanish Cider крепостью 5%.",
+    "Подтверждение относится к партиям, выпущенным после смены технологии. В старых партиях применяли осветлители животного происхождения."
+   ],
+   "refs": [
+    {
+     "type": "manufacturer",
+     "url": "https://www.sidraelgaitero.com/en/nuestras-sidras-ya-son-100-veganas/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://sidraelgaitero.com/producto/spanish-cider-100-apple/"
+    }
+   ],
+   "evidence_date": "2025-09-12",
+   "reviewed_at": "2026-12-29",
+   "chains": [],
+   "attributes_reviewed": true,
+   "volume_ml": 330,
+   "abv": 5
   }
  ]
 }

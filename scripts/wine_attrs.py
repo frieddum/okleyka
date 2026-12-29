@@ -69,6 +69,7 @@ def color_from_name(name, sparkling=False):
 
 def sugar_from_name(name):
     s = name.lower().replace("ё", "е")
+    s = re.sub(r"\b(?:barbera|барбера)\s+(?:d|д)[’\x27\s-]*(?:asti|асти)\b", "", s)
     for label, pat in SUGAR:
         if _has(pat, s):
             return label

@@ -146,6 +146,45 @@
           "checked_at": "2026-10-30"
         }
       ]
+    },
+    {
+      "id": "na-erdinger-alkoholfrei",
+      "name": "ERDINGER Alkoholfrei",
+      "company": "Privatbrauerei Erdinger Weißbräu Werner Brombach GmbH",
+      "country": "Германия",
+      "category": "Пиво",
+      "volume_ml": 500,
+      "abv": null,
+      "status": "vegan",
+      "rationale": "В августе 2016 года пивоварня прямо подтвердила, что ERDINGER Alkoholfrei подходит веганам. В декабре 2022 года она уточнила, что при варке и фильтрации своего пива не использует животные компоненты.",
+      "scope": [
+        "Классическое светлое пшеничное, сваренное в Эрдинге. Крепость менее 0,5%.",
+        "В составе вода, пшеничный и ячменный солод, хмель, дрожжи и углекислый газ, полученный при брожении."
+      ],
+      "packaging": "Банка и стеклянная бутылка по 500 мл. В ответе 2016 года пивоварня упомянула казеин в клее для бутылочных этикеток.",
+      "evidence_date": "2022-12",
+      "reviewed_at": "2026-12-29",
+      "barnivore_url": "https://www.barnivore.com/products/30095-erdinger-alkoholfrei",
+      "refs": [
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/products/30095-erdinger-alkoholfrei"
+        },
+        {
+          "type": "manufacturer",
+          "url": "https://erdinger.de/de-DE/biersorten/alkoholfreies-weissbier"
+        }
+      ],
+      "chains": [
+        {
+          "network": "METRO",
+          "checked_at": "2026-12-29"
+        },
+        {
+          "network": "Табрис",
+          "checked_at": "2026-12-29"
+        }
+      ]
     }
   ]
 }

@@ -132,5 +132,173 @@
   "na-light-live-gluhpunsch-rose": {},
   "na-light-live-gluhpunsch-red": {},
   "na-bruni-zero-sparkling": {},
-  "na-deinhard-green-label-riesling": {}
+  "na-deinhard-green-label-riesling": {},
+  "na-oddbird-sparkling-orange-1": {},
+  "na-oddbird-addiction": {},
+  "na-oddbird-presence": {},
+  "na-oddbird-white-2": {},
+  "na-oddbird-spumante-rose": {},
+  "na-oddbird-gsm": {},
+  "na-oddbird-spumante": {},
+  "na-oddbird-sparkling-rose": {},
+  "na-oddbird-blanc-de-blancs": {},
+  "na-oddbird-white-1": {},
+  "na-oddbird-red-1": {},
+  "na-oddbird-prade-chardonnay": {},
+  "na-oddbird-prade-rouge": {},
+  "na-oddbird-blanc-chardonnay": {},
+  "na-erdinger-alkoholfrei": {
+    "abv_max": 0.5
+  },
+  "na-disfrutando-blanco": {},
+  "na-disfrutando-rosado": {},
+  "na-disfrutando-tinto": {},
+  "na-disfrutando-blanco-espumoso": {},
+  "na-disfrutando-rosado-espumoso": {},
+  "na-dr-lo-still": {},
+  "na-dr-lo-sparkling": {},
+  "na-carl-jung-cuvee-white": {},
+  "na-carl-jung-cuvee-red": {},
+  "na-codorniu-zero-blanco": {
+    "abv_max": 0.5
+  },
+  "na-natureo-muscat-2025": {},
+  "na-pentire-adrift": {
+    "abv_max": 0.5
+  },
+  "na-pentire-seaward": {
+    "abv_max": 0.5
+  },
+  "na-pentire-coastal-spritz": {
+    "abv_max": 0.5
+  },
+  "na-pentire-margarita": {
+    "abv_max": 0.5
+  },
+  "na-pentire-coastal-spritz-ready-to-drink": {
+    "abv_max": 0.5
+  },
+  "na-pentire-paloma": {
+    "abv_max": 0.5
+  },
+  "na-everleaf-forest": {
+    "abv_max": 0.5
+  },
+  "na-everleaf-marine": {
+    "abv_max": 0.5
+  },
+  "na-everleaf-mountain": {
+    "abv_max": 0.5
+  },
+  "na-lucky-saint-superior-unfiltered-lager": {},
+  "na-lucky-saint-superior-hazy-ipa": {},
+  "na-zero-point-look-around-ipa": {
+    "abv_max": 0.5
+  },
+  "na-zero-point-universal-lager": {
+    "abv_max": 0.5
+  },
+  "na-zero-point-good-vibe-pineapple-pale-ale": {
+    "abv_max": 0.5
+  },
+  "na-zero-point-sun-setting-mango-pale-ale": {
+    "abv_max": 0.5
+  },
+  "na-zero-point-sila-vetra-blueberry-sour": {
+    "abv_max": 0.5
+  },
+  "na-zero-point-long-summer-days-raspberry-sour": {
+    "abv_max": 0.5
+  },
+  "na-zero-point-darkside-espresso-stout": {
+    "abv_max": 0.5
+  },
+  "na-zero-point-silk-road-milk-stout": {
+    "abv_max": 0.5
+  },
+  "na-zero-point-porter-42-hazelnut-porter": {
+    "abv_max": 0.5
+  },
+  "na-zeno-viura-2024": {},
+  "na-zeno-bobal-rose-2024": {},
+  "na-zeno-tempranillo-cabernet-sauvignon-2024": {},
+  "na-zeno-sparkling-white-nv": {},
+  "na-zeno-sparkling-rose-nv": {},
+  "na-noughty-sparkling-chardonnay-0-0": {},
+  "na-noughty-sparkling-rose-0-0": {},
+  "na-edenvale-premium-reserve-prosecco": {
+    "abv_max": 0.5
+  },
+  "na-edenvale-premium-reserve-selection-coonawarra-cabernet-sauvignon": {
+    "abv_max": 0.5
+  },
+  "na-edenvale-sparkling-rose": {
+    "abv_max": 0.5
+  },
+  "na-edenvale-sparkling-cuvee": {
+    "abv_max": 0.5
+  },
+  "na-edenvale-expedition-series-spanish-sparkling-cuvee": {
+    "abv_max": 0.5
+  },
+  "na-edenvale-sparkling-aperitivo": {
+    "abv_max": 0.5
+  },
+  "na-edenvale-premium-reserve-blanc-de-blanc": {
+    "abv_max": 0.5
+  },
+  "na-edenvale-premium-reserve-sparkling-shiraz": {
+    "abv_max": 0.5
+  },
+  "na-edenvale-pinot-gris": {
+    "abv_max": 0.5
+  },
+  "na-edenvale-sauvignon-blanc": {
+    "abv_max": 0.5
+  },
+  "na-edenvale-chardonnay": {
+    "abv_max": 0.5
+  },
+  "na-edenvale-expedition-series-verdejo-sauvignon-blanc": {
+    "abv_max": 0.5
+  },
+  "na-edenvale-premium-reserve-selection-marlborough-sauvignon-blanc-fume": {
+    "abv_max": 0.5
+  },
+  "na-edenvale-premium-reserve-selection-adelaide-hills-chardonnay": {
+    "abv_max": 0.5
+  },
+  "na-edenvale-premium-reserve-selection-semillon-sauvignon-blanc": {
+    "abv_max": 0.5
+  },
+  "na-edenvale-rose": {
+    "abv_max": 0.5
+  },
+  "na-edenvale-pink-moscato": {
+    "abv_max": 0.5
+  },
+  "na-edenvale-premium-reserve-pinot-noir": {
+    "abv_max": 0.5
+  },
+  "na-edenvale-cabernet-sauvignon": {
+    "abv_max": 0.5
+  },
+  "na-edenvale-shiraz": {
+    "abv_max": 0.5
+  },
+  "na-edenvale-premium-reserve-selection-grenache-shiraz-mataro": {
+    "abv_max": 0.5
+  },
+  "na-edenvale-expedition-series-tempranillo-cabernet-sauvignon": {
+    "abv_max": 0.5
+  },
+  "na-edenvale-hearth-mulled-wine": {
+    "abv_max": 0.5
+  },
+  "na-sheppys-alcohol-free-cider-with-raspberry": {},
+  "na-sheppys-alcohol-free-classic-cider": {},
+  "na-el-gaitero-0-0": {},
+  "na-el-gaitero-spanish-cider-0-0": {
+    "abv_max": 0.5
+  }
 }

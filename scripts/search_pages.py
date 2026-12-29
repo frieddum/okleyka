@@ -54,12 +54,15 @@ def price_badge(band, bottle_ml):
 
 def post_figure(ref):
     image = escape(ref["screenshot"], quote=True)
-    day = ref["published_at"]
+    telegram = ref["type"] == "Telegram"
+    day = ref["published_at"] if telegram else ref["captured_at"]
+    label = ref["channel"] if telegram else ("Сайт производителя" if ref["type"] == "manufacturer" else ref["type"])
+    caption = "Пост в Telegram" if telegram else "Снимок страницы"
     return (
         f'<figure class="post-proof"><a href="{image}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">'
         f'<img src="{image}" alt="" loading="lazy"></a><figcaption>'
-        f'<a href="{escape(ref["url"], quote=True)}" target="_blank" rel="noopener nofollow">{escape(ref["channel"])}</a>'
-        f'<span><span>Пост в Telegram</span> · <time datetime="{day}">{".".join(day.split("-")[::-1])}</time></span>'
+        f'<a href="{escape(ref["url"], quote=True)}" target="_blank" rel="noopener nofollow">{escape(label)}</a>'
+        f'<span><span>{caption}</span> · <time datetime="{day}">{".".join(day.split("-")[::-1])}</time></span>'
         f'<a href="{image}" target="_blank" rel="noopener">Открыть скриншот</a></figcaption></figure>'
     )
 
@@ -105,6 +108,9 @@ def write_search_pages(out):
         url = BASE + name
         status = STATUS[r[1]]
         refs = [{"type": ref["type"], "url": urljoin(BASE, ref["url"])} for ref in a.get("refs", [])]
+        for source, original in zip(refs, a.get("refs", [])):
+            if original.get("captured_at"):
+                source.update(screenshot=urljoin(BASE, original["screenshot"]), captured_at=original["captured_at"])
         if not refs:
             refs = [{"type": "producer_reply", "url": u} for u in reply_pages.get(r[0], [])]
             # An already published summary is not a link to the original letter.
@@ -143,7 +149,7 @@ def write_search_pages(out):
         body += section("Дата подтверждения источника", a.get("evidence_date"))
         body += section("Дата проверки записи", a.get("reviewed_at"))
         body += "<h2>Источники</h2><ul>" + "".join(f'<li><a href="{escape(ref["url"], quote=True)}">{escape(SOURCE_LABELS.get(ref["type"], ref["type"]))} — {escape(ref["url"])}</a></li>' for ref in refs if ref["type"] != "Telegram") + "</ul>"
-        body += "".join(post_figure(ref) for ref in a["refs"] if ref["type"] == "Telegram")
+        body += "".join(post_figure(ref) for ref in a["refs"] if ref.get("screenshot"))
         if not refs:
             body += '<p>Публичная ссылка на исходный ответ отсутствует.</p>'
         if r[2]:
@@ -314,4 +320,5 @@ def write_search_pages(out):
         encoding="utf-8")
     allowed |= {BASE + "sitemap.xml", BASE + "data/catalog.json"}
     allowed |= {ref["url"] for item in public for ref in item["sources"]}
+    allowed |= {ref["screenshot"] for item in public for ref in item["sources"] if "screenshot" in ref}
     return allowed

@@ -56,6 +56,10 @@ def strength(record):
 
 
 def skeleton(name):
+    # Gavi di Gavi and Gavi are distinct bottlings. Keep the subzone even
+    # when the preposition and repeated words are removed below.
+    name = re.sub(r"\bgavi\s+di\s+gavi\b", "Gavi gavicomune", name, flags=re.I)
+    name = re.sub(r"\bгави[ \-]+ди[ \-]+гави\b", "Gavi gavicomune", name, flags=re.I)
     s = name.lower().replace('ё', 'е')
     s = re.sub(r'(?<!\*)\*{3,5}(?!\*)', lambda m: f' {len(m[0])} stars ', s)
     s = re.sub(r'\d+[.,]?\d*\s*(?:мл|л|ml|l|cl)(?![a-zа-я])', ' ', s)
@@ -112,7 +116,11 @@ def merge(records, assessments, threshold=0.82):
         ck = company_key(r, assessments)
         if ck is None:
             continue
-        buckets[(ck, r[8], r[1], r[12], r[16], r[17])].append(i)
+        # У сидров поле сахара часто пустое. В названии Dry и Sweet различают версии.
+        style = ()
+        if re.search(r'\b(?:cider|сидр)\b', r[3], re.I):
+            style = tuple(sorted(set(re.findall(r'\b(?:dry|sweet|medium|brut)\b', r[3].lower()))))
+        buckets[(ck, r[8], r[1], r[12], r[16], r[17], style)].append(i)
     parent = list(range(len(records)))
     strengths = [{v for v in (strength(r),) if v is not None} for r in records]
 
