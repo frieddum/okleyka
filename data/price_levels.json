@@ -22126,5 +22126,53 @@
     "scale": "cider",
     "volume_ml": 330,
     "observed_at": "2026-12-30"
+  },
+  "g-vagrus-liebmajamilch": {
+    "level": 1,
+    "scale": "wine",
+    "volume_ml": 700,
+    "observed_at": null
+  },
+  "g-vagrus-1857-red-semisweet": {
+    "level": 1,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": null
+  },
+  "g-vagrus-1857-red-dry": {
+    "level": 1,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": null
+  },
+  "g-vagrus-1857-white-semisweet": {
+    "level": 1,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": null
+  },
+  "g-vagrus-1857-white-dry": {
+    "level": 1,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": null
+  },
+  "g-vagrus-chessu": {
+    "level": 1,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": null
+  },
+  "g-vagrus-tsitsa-sparkling-white-semisweet": {
+    "level": 1,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": null
+  },
+  "g-vagrus-tsitsa-sparkling-red-semisweet": {
+    "level": 1,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": null
   }
 }

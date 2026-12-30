@@ -126,6 +126,13 @@ const noChain = meta.dicts.networks.find(n => !data.nonalcoholic_only_networks.i
       assert.equal(new URL(page.url()).pathname, '/nonalcoholic.html');
       await load({p:'99999'});
       assert.equal(get('p'), (await page.innerText('#pager .cur')).replace(/\D/g, ''));
+      for (const q of ['Цица белое шампанское', 'белое шампанское цица']) {
+        await query(q);
+        const wine = page.locator('#results a[data-id="g-vagrus-tsitsa-sparkling-white-semisweet"]');
+        assert.equal(await wine.count(), 1, q);
+        assert.doesNotMatch(await wine.locator('.name').innerText(), /шампанское|champagne/i);
+        assert.equal(await page.locator('#results a[data-id="kb-27640007b8"]').count(), 0, q);
+      }
       assert.deepEqual(errors, []);
       await page.close();
       console.log(lang + ' catalogue: category shortcuts, search, reset, modal, hidden matches, focus, recovery counts, sources, prices, URLs passed');

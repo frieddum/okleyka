@@ -8092,59 +8092,112 @@
    "abv": 11.0,
    "status": "vegan",
    "company": "Вагрус",
-   "ref_type": "VeganRussian",
-   "ref_url": "https://veganrussian.ru/wines-vagrus-adygea/",
-   "rationale": "Производитель (октябрь 2020, ответ опубликован VeganRussian): в списке веганских вин «Вагрус» — Цица, Шушук, Четук, Пшиш, Псий и др.",
-   "scope": [],
-   "evidence_date": "2020-10",
+   "rationale": "«Вагрус» сообщил, что при осветлении и фильтрации алкоголя не использует перечисленные в вопросе животные материалы, в том числе желатин, альбумин, костный уголь, рыбий клей и молоко.",
+   "scope": [
+    "В октябре 2020 года завод ответил о своей продукции в целом. Отдельные названия в письме не перечислены.",
+    "Завод указывает крепость 10–12%."
+   ],
+   "evidence_date": "2020-10-21",
    "chains": [
     {
      "network": "Красное&Белое",
      "checked_at": "2026-10-25"
     }
-   ]
+   ],
+   "color": "Красное",
+   "sugar": "Полусладкое",
+   "attributes_reviewed": true,
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/wines-vagrus-adygea/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://vagrus.ru/assortiment/tproduct/395551542-974873224961-tsitsa"
+    }
+   ],
+   "reviewed_at": "2026-12-30"
   },
   {
    "id": "kb-384649bc32",
-   "name": "Вино Шушук красное полусладкое 11%, 750мл",
+   "name": "Шушук красное полусладкое",
    "category": "Вино",
    "country": "Россия",
    "volume_ml": 750.0,
-   "abv": 11.0,
    "status": "vegan",
    "company": "Вагрус",
-   "ref_type": "VeganRussian",
-   "ref_url": "https://veganrussian.ru/wines-vagrus-adygea/",
-   "rationale": "Производитель (октябрь 2020, ответ опубликован VeganRussian): в списке веганских вин «Вагрус» — Цица, Шушук, Четук, Пшиш, Псий и др.",
-   "scope": [],
-   "evidence_date": "2020-10",
+   "rationale": "«Вагрус» сообщил, что при осветлении и фильтрации алкоголя не использует перечисленные в вопросе животные материалы, в том числе желатин, альбумин, костный уголь, рыбий клей и молоко.",
+   "scope": [
+    "В октябре 2020 года завод ответил о своей продукции в целом. Отдельные названия в письме не перечислены.",
+    "Завод указывает крепость 10–12%.",
+    "В каталогах магазинов встречаются варианты 11% и 12%."
+   ],
+   "evidence_date": "2020-10-21",
    "chains": [
     {
      "network": "Красное&Белое",
      "checked_at": "2026-10-25"
+    },
+    {
+     "network": "Перекрёсток",
+     "checked_at": "2026-12-30"
     }
-   ]
+   ],
+   "color": "Красное",
+   "sugar": "Полусладкое",
+   "attributes_reviewed": true,
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/wines-vagrus-adygea/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://vagrus.ru/assortiment/tproduct/395551542-340324133391-shushuk"
+    }
+   ],
+   "reviewed_at": "2026-12-30"
   },
   {
    "id": "kb-f60996c71f",
-   "name": "Вино Четук красное сухое 12%, 750мл",
+   "name": "Четук красное сухое",
    "category": "Вино",
    "country": "Россия",
    "volume_ml": 750.0,
-   "abv": 12.0,
    "status": "vegan",
    "company": "Вагрус",
-   "ref_type": "VeganRussian",
-   "ref_url": "https://veganrussian.ru/wines-vagrus-adygea/",
-   "rationale": "Производитель (октябрь 2020, ответ опубликован VeganRussian): в списке веганских вин «Вагрус» — Цица, Шушук, Четук, Пшиш, Псий и др.",
-   "scope": [],
-   "evidence_date": "2020-10",
+   "rationale": "«Вагрус» сообщил, что при осветлении и фильтрации алкоголя не использует перечисленные в вопросе животные материалы, в том числе желатин, альбумин, костный уголь, рыбий клей и молоко.",
+   "scope": [
+    "В октябре 2020 года завод ответил о своей продукции в целом. Отдельные названия в письме не перечислены.",
+    "Завод указывает крепость 11–13%.",
+    "В каталогах магазинов встречаются варианты 12% и 13%."
+   ],
+   "evidence_date": "2020-10-21",
    "chains": [
     {
      "network": "Красное&Белое",
      "checked_at": "2026-10-25"
+    },
+    {
+     "network": "Перекрёсток",
+     "checked_at": "2026-12-30"
     }
-   ]
+   ],
+   "color": "Красное",
+   "sugar": "Сухое",
+   "attributes_reviewed": true,
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/wines-vagrus-adygea/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://vagrus.ru/assortiment/tproduct/395551542-343335305731-chetuk"
+    }
+   ],
+   "reviewed_at": "2026-12-30"
   },
   {
    "id": "kb-24f4aa57a4",
@@ -8155,38 +8208,72 @@
    "abv": 11.0,
    "status": "vegan",
    "company": "Вагрус",
-   "ref_type": "VeganRussian",
-   "ref_url": "https://veganrussian.ru/wines-vagrus-adygea/",
-   "rationale": "Производитель (октябрь 2020, ответ опубликован VeganRussian): в списке веганских вин «Вагрус» — Цица, Шушук, Четук, Пшиш, Псий и др.",
-   "scope": [],
-   "evidence_date": "2020-10",
+   "rationale": "«Вагрус» сообщил, что при осветлении и фильтрации алкоголя не использует перечисленные в вопросе животные материалы, в том числе желатин, альбумин, костный уголь, рыбий клей и молоко.",
+   "scope": [
+    "В октябре 2020 года завод ответил о своей продукции в целом. Отдельные названия в письме не перечислены.",
+    "Завод указывает крепость 10–12%."
+   ],
+   "evidence_date": "2020-10-21",
    "chains": [
     {
      "network": "Красное&Белое",
      "checked_at": "2026-10-25"
     }
-   ]
+   ],
+   "color": "Белое",
+   "sugar": "Полусладкое",
+   "attributes_reviewed": true,
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/wines-vagrus-adygea/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://vagrus.ru/assortiment/tproduct/395551542-339036470151-pshish"
+    }
+   ],
+   "reviewed_at": "2026-12-30"
   },
   {
    "id": "kb-671fc5d997",
-   "name": "Вино Псий белое сухое 12%, 750мл",
+   "name": "Псий белое сухое",
    "category": "Вино",
    "country": "Россия",
    "volume_ml": 750.0,
-   "abv": 12.0,
    "status": "vegan",
    "company": "Вагрус",
-   "ref_type": "VeganRussian",
-   "ref_url": "https://veganrussian.ru/wines-vagrus-adygea/",
-   "rationale": "Производитель (октябрь 2020, ответ опубликован VeganRussian): в списке веганских вин «Вагрус» — Цица, Шушук, Четук, Пшиш, Псий и др.",
-   "scope": [],
-   "evidence_date": "2020-10",
+   "rationale": "«Вагрус» сообщил, что при осветлении и фильтрации алкоголя не использует перечисленные в вопросе животные материалы, в том числе желатин, альбумин, костный уголь, рыбий клей и молоко.",
+   "scope": [
+    "В октябре 2020 года завод ответил о своей продукции в целом. Отдельные названия в письме не перечислены.",
+    "Завод указывает крепость 11–13%.",
+    "В каталогах магазинов встречаются варианты 12% и 13%."
+   ],
+   "evidence_date": "2020-10-21",
    "chains": [
     {
      "network": "Красное&Белое",
      "checked_at": "2026-10-25"
+    },
+    {
+     "network": "Перекрёсток",
+     "checked_at": "2026-12-30"
     }
-   ]
+   ],
+   "color": "Белое",
+   "sugar": "Сухое",
+   "attributes_reviewed": true,
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/wines-vagrus-adygea/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://vagrus.ru/assortiment/tproduct/395551542-377721109281-psii"
+    }
+   ],
+   "reviewed_at": "2026-12-30"
   },
   {
    "id": "kb-5c58d50382",
@@ -31274,6 +31361,505 @@
    "abv": null,
    "attributes_reviewed": true,
    "chains": []
+  },
+  {
+   "id": "g-vagrus-tserkovnoe",
+   "name": "Церковное красное сладкое",
+   "company": "Вагрус",
+   "category": "Вино",
+   "country": "Россия",
+   "status": "vegan",
+   "volume_ml": 700,
+   "chains": [],
+   "color": "Красное",
+   "sugar": "Сладкое",
+   "attributes_reviewed": true,
+   "rationale": "«Вагрус» сообщил, что при осветлении и фильтрации алкоголя не использует перечисленные в вопросе животные материалы, в том числе желатин, альбумин, костный уголь, рыбий клей и молоко.",
+   "scope": [
+    "В октябре 2020 года завод ответил о своей продукции в целом. Отдельные названия в письме не перечислены.",
+    "Завод указывает крепость 9–11%."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/wines-vagrus-adygea/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://vagrus.ru/assortiment/tproduct/395551542-160834217411-tserkovnoe"
+    }
+   ],
+   "evidence_date": "2020-10-21",
+   "reviewed_at": "2026-12-30"
+  },
+  {
+   "id": "g-vagrus-saperavi-semisweet",
+   "name": "Саперави красное полусладкое",
+   "company": "Вагрус",
+   "category": "Вино",
+   "country": "Россия",
+   "status": "vegan",
+   "volume_ml": 750,
+   "chains": [],
+   "color": "Красное",
+   "sugar": "Полусладкое",
+   "attributes_reviewed": true,
+   "rationale": "«Вагрус» сообщил, что при осветлении и фильтрации алкоголя не использует перечисленные в вопросе животные материалы, в том числе желатин, альбумин, костный уголь, рыбий клей и молоко.",
+   "scope": [
+    "В октябре 2020 года завод ответил о своей продукции в целом. Отдельные названия в письме не перечислены.",
+    "Завод указывает крепость 10–12%."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/wines-vagrus-adygea/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://vagrus.ru/assortiment/tproduct/395551542-311494910291-saperavi"
+    }
+   ],
+   "evidence_date": "2020-10-21",
+   "reviewed_at": "2026-12-30"
+  },
+  {
+   "id": "g-vagrus-saperavi-dry",
+   "name": "Саперави красное сухое",
+   "company": "Вагрус",
+   "category": "Вино",
+   "country": "Россия",
+   "status": "vegan",
+   "volume_ml": 750,
+   "chains": [],
+   "color": "Красное",
+   "sugar": "Сухое",
+   "attributes_reviewed": true,
+   "rationale": "«Вагрус» сообщил, что при осветлении и фильтрации алкоголя не использует перечисленные в вопросе животные материалы, в том числе желатин, альбумин, костный уголь, рыбий клей и молоко.",
+   "scope": [
+    "В октябре 2020 года завод ответил о своей продукции в целом. Отдельные названия в письме не перечислены.",
+    "Завод указывает крепость 11–13%."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/wines-vagrus-adygea/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://vagrus.ru/assortiment/tproduct/395551542-153461202481-saperavi"
+    }
+   ],
+   "evidence_date": "2020-10-21",
+   "reviewed_at": "2026-12-30"
+  },
+  {
+   "id": "g-vagrus-liebmajamilch",
+   "name": "Либмаямильх (Liebmajamilch) белое полусладкое",
+   "company": "Вагрус",
+   "category": "Вино",
+   "country": "Россия",
+   "status": "vegan",
+   "volume_ml": 700,
+   "chains": [
+    {
+     "network": "Перекрёсток",
+     "checked_at": "2026-12-30"
+    }
+   ],
+   "color": "Белое",
+   "sugar": "Полусладкое",
+   "attributes_reviewed": true,
+   "rationale": "«Вагрус» сообщил, что при осветлении и фильтрации алкоголя не использует перечисленные в вопросе животные материалы, в том числе желатин, альбумин, костный уголь, рыбий клей и молоко.",
+   "scope": [
+    "В октябре 2020 года завод ответил о своей продукции в целом. Отдельные названия в письме не перечислены.",
+    "Завод указывает крепость 9–11%."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/wines-vagrus-adygea/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://vagrus.ru/assortiment/tproduct/395551542-652366464491-libmayamilh"
+    }
+   ],
+   "evidence_date": "2020-10-21",
+   "reviewed_at": "2026-12-30",
+   "abv": 11
+  },
+  {
+   "id": "g-vagrus-1857-red-semisweet",
+   "name": "1857 красное полусладкое",
+   "company": "Вагрус",
+   "category": "Вино",
+   "country": "Россия",
+   "status": "vegan",
+   "volume_ml": 750,
+   "chains": [
+    {
+     "network": "Перекрёсток",
+     "checked_at": "2026-12-30"
+    }
+   ],
+   "color": "Красное",
+   "sugar": "Полусладкое",
+   "attributes_reviewed": true,
+   "rationale": "«Вагрус» сообщил, что при осветлении и фильтрации алкоголя не использует перечисленные в вопросе животные материалы, в том числе желатин, альбумин, костный уголь, рыбий клей и молоко.",
+   "scope": [
+    "В октябре 2020 года завод ответил о своей продукции в целом. Отдельные названия в письме не перечислены.",
+    "Завод указывает крепость 10–12%."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/wines-vagrus-adygea/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://vagrus.ru/assortiment/tproduct/395551542-813674459031-1857"
+    }
+   ],
+   "evidence_date": "2020-10-21",
+   "reviewed_at": "2026-12-30",
+   "abv": 12
+  },
+  {
+   "id": "g-vagrus-1857-red-dry",
+   "name": "1857 красное сухое",
+   "company": "Вагрус",
+   "category": "Вино",
+   "country": "Россия",
+   "status": "vegan",
+   "volume_ml": 750,
+   "chains": [
+    {
+     "network": "Перекрёсток",
+     "checked_at": "2026-12-30"
+    }
+   ],
+   "color": "Красное",
+   "sugar": "Сухое",
+   "attributes_reviewed": true,
+   "rationale": "«Вагрус» сообщил, что при осветлении и фильтрации алкоголя не использует перечисленные в вопросе животные материалы, в том числе желатин, альбумин, костный уголь, рыбий клей и молоко.",
+   "scope": [
+    "В октябре 2020 года завод ответил о своей продукции в целом. Отдельные названия в письме не перечислены.",
+    "Завод указывает крепость 11–13%."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/wines-vagrus-adygea/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://vagrus.ru/assortiment/tproduct/395551542-391475623531-1857"
+    }
+   ],
+   "evidence_date": "2020-10-21",
+   "reviewed_at": "2026-12-30",
+   "abv": 13
+  },
+  {
+   "id": "g-vagrus-1857-white-semisweet",
+   "name": "1857 белое полусладкое",
+   "company": "Вагрус",
+   "category": "Вино",
+   "country": "Россия",
+   "status": "vegan",
+   "volume_ml": 750,
+   "chains": [
+    {
+     "network": "Перекрёсток",
+     "checked_at": "2026-12-30"
+    }
+   ],
+   "color": "Белое",
+   "sugar": "Полусладкое",
+   "attributes_reviewed": true,
+   "rationale": "«Вагрус» сообщил, что при осветлении и фильтрации алкоголя не использует перечисленные в вопросе животные материалы, в том числе желатин, альбумин, костный уголь, рыбий клей и молоко.",
+   "scope": [
+    "В октябре 2020 года завод ответил о своей продукции в целом. Отдельные названия в письме не перечислены.",
+    "Завод указывает крепость 10–12%."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/wines-vagrus-adygea/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://vagrus.ru/assortiment/tproduct/395551542-808353414451-1857"
+    }
+   ],
+   "evidence_date": "2020-10-21",
+   "reviewed_at": "2026-12-30",
+   "abv": 12
+  },
+  {
+   "id": "g-vagrus-1857-white-dry",
+   "name": "1857 белое сухое",
+   "company": "Вагрус",
+   "category": "Вино",
+   "country": "Россия",
+   "status": "vegan",
+   "volume_ml": 750,
+   "chains": [
+    {
+     "network": "Перекрёсток",
+     "checked_at": "2026-12-30"
+    }
+   ],
+   "color": "Белое",
+   "sugar": "Сухое",
+   "attributes_reviewed": true,
+   "rationale": "«Вагрус» сообщил, что при осветлении и фильтрации алкоголя не использует перечисленные в вопросе животные материалы, в том числе желатин, альбумин, костный уголь, рыбий клей и молоко.",
+   "scope": [
+    "В октябре 2020 года завод ответил о своей продукции в целом. Отдельные названия в письме не перечислены.",
+    "Завод указывает крепость 11–13%."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/wines-vagrus-adygea/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://vagrus.ru/assortiment/tproduct/395551542-414378020061-1857"
+    }
+   ],
+   "evidence_date": "2020-10-21",
+   "reviewed_at": "2026-12-30",
+   "abv": 13
+  },
+  {
+   "id": "g-vagrus-chessu",
+   "name": "Чессу белое полусладкое",
+   "company": "Вагрус",
+   "category": "Вино",
+   "country": "Россия",
+   "status": "vegan",
+   "volume_ml": 750,
+   "chains": [
+    {
+     "network": "Перекрёсток",
+     "checked_at": "2026-12-30"
+    }
+   ],
+   "color": "Белое",
+   "sugar": "Полусладкое",
+   "attributes_reviewed": true,
+   "rationale": "«Вагрус» сообщил, что при осветлении и фильтрации алкоголя не использует перечисленные в вопросе животные материалы, в том числе желатин, альбумин, костный уголь, рыбий клей и молоко.",
+   "scope": [
+    "В октябре 2020 года завод ответил о своей продукции в целом. Отдельные названия в письме не перечислены.",
+    "Завод указывает крепость 10–12%."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/wines-vagrus-adygea/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://vagrus.ru/assortiment/tproduct/395551542-987752289191-chessu"
+    }
+   ],
+   "evidence_date": "2020-10-21",
+   "reviewed_at": "2026-12-30",
+   "abv": 12
+  },
+  {
+   "id": "g-vagrus-pomegranate",
+   "name": "Гранатовое, плодовый полусладкий напиток",
+   "company": "Вагрус",
+   "category": "Напитки",
+   "country": "Россия",
+   "status": "vegan",
+   "volume_ml": 750,
+   "chains": [],
+   "color": "Красное",
+   "sugar": "Полусладкое",
+   "attributes_reviewed": true,
+   "rationale": "«Вагрус» сообщил, что при осветлении и фильтрации алкоголя не использует перечисленные в вопросе животные материалы, в том числе желатин, альбумин, костный уголь, рыбий клей и молоко.",
+   "scope": [
+    "В октябре 2020 года завод ответил о своей продукции в целом. Отдельные названия в письме не перечислены.",
+    "По описанию завода напиток изготовлен из сока граната сорта «Гюлоша».",
+    "Завод указывает крепость 11–13%."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/wines-vagrus-adygea/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://vagrus.ru/assortiment/tproduct/395551542-705919830401-granatovoe"
+    }
+   ],
+   "evidence_date": "2020-10-21",
+   "reviewed_at": "2026-12-30"
+  },
+  {
+   "id": "g-vagrus-cherry",
+   "name": "Вишнёвое, плодовый полусладкий напиток",
+   "company": "Вагрус",
+   "category": "Напитки",
+   "country": "Россия",
+   "status": "vegan",
+   "volume_ml": 750,
+   "chains": [],
+   "color": "Красное",
+   "sugar": "Полусладкое",
+   "attributes_reviewed": true,
+   "rationale": "«Вагрус» сообщил, что при осветлении и фильтрации алкоголя не использует перечисленные в вопросе животные материалы, в том числе желатин, альбумин, костный уголь, рыбий клей и молоко.",
+   "scope": [
+    "В октябре 2020 года завод ответил о своей продукции в целом. Отдельные названия в письме не перечислены.",
+    "По описанию завода напиток изготовлен из вишнёвого сока.",
+    "Завод указывает крепость 9–11%."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/wines-vagrus-adygea/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://vagrus.ru/assortiment/tproduct/395551542-107692673851-vishnevoe"
+    }
+   ],
+   "evidence_date": "2020-10-21",
+   "reviewed_at": "2026-12-30"
+  },
+  {
+   "id": "g-vagrus-vinalia-brut",
+   "name": "Виналия (Vinalia) белое игристое брют",
+   "company": "Вагрус",
+   "category": "Игристое вино",
+   "country": "Россия",
+   "status": "vegan",
+   "volume_ml": 750,
+   "chains": [],
+   "color": "Белое",
+   "sugar": "Брют",
+   "attributes_reviewed": true,
+   "rationale": "«Вагрус» сообщил, что при осветлении и фильтрации алкоголя не использует перечисленные в вопросе животные материалы, в том числе желатин, альбумин, костный уголь, рыбий клей и молоко.",
+   "scope": [
+    "В октябре 2020 года завод ответил о своей продукции в целом. Отдельные названия в письме не перечислены."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/wines-vagrus-adygea/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://vagrus.ru/assortiment/tproduct/395551542-118735068082-vinalia-bryut"
+    }
+   ],
+   "evidence_date": "2020-10-21",
+   "reviewed_at": "2026-12-30",
+   "abv": 11
+  },
+  {
+   "id": "g-vagrus-vinalia-semisweet",
+   "name": "Виналия (Vinalia) белое игристое полусладкое",
+   "company": "Вагрус",
+   "category": "Игристое вино",
+   "country": "Россия",
+   "status": "vegan",
+   "volume_ml": 750,
+   "chains": [],
+   "color": "Белое",
+   "sugar": "Полусладкое",
+   "attributes_reviewed": true,
+   "rationale": "«Вагрус» сообщил, что при осветлении и фильтрации алкоголя не использует перечисленные в вопросе животные материалы, в том числе желатин, альбумин, костный уголь, рыбий клей и молоко.",
+   "scope": [
+    "В октябре 2020 года завод ответил о своей продукции в целом. Отдельные названия в письме не перечислены."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/wines-vagrus-adygea/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://vagrus.ru/assortiment/tproduct/395551542-662374254452-vinalia-polusladkoe"
+    }
+   ],
+   "evidence_date": "2020-10-21",
+   "reviewed_at": "2026-12-30",
+   "abv": 11
+  },
+  {
+   "id": "g-vagrus-tsitsa-sparkling-white-semisweet",
+   "name": "Цица белое полусладкое игристое",
+   "company": "Вагрус",
+   "category": "Игристое вино",
+   "country": "Россия",
+   "status": "vegan",
+   "volume_ml": 750,
+   "chains": [
+    {
+     "network": "Красное&Белое",
+     "checked_at": "2026-10-25"
+    }
+   ],
+   "color": "Белое",
+   "sugar": "Полусладкое",
+   "attributes_reviewed": true,
+   "rationale": "«Вагрус» сообщил, что при осветлении и фильтрации алкоголя не использует перечисленные в вопросе животные материалы, в том числе желатин, альбумин, костный уголь, рыбий клей и молоко.",
+   "scope": [
+    "В октябре 2020 года завод ответил о своей продукции в целом. Отдельные названия в письме не перечислены.",
+    "В составе белой игристой «Цицы» урожая 2024 года указаны винная основа, сахар и диоксид серы."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/wines-vagrus-adygea/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://vagrus.ru/assortiment/tproduct/395551542-791007144712-tsitsa-beloe-polusladkoe"
+    }
+   ],
+   "evidence_date": "2020-10-21",
+   "reviewed_at": "2026-12-30",
+   "abv": 11
+  },
+  {
+   "id": "g-vagrus-tsitsa-sparkling-red-semisweet",
+   "name": "Цица красное полусладкое игристое",
+   "company": "Вагрус",
+   "category": "Игристое вино",
+   "country": "Россия",
+   "status": "vegan",
+   "volume_ml": 750,
+   "chains": [
+    {
+     "network": "Красное&Белое",
+     "checked_at": "2026-10-25"
+    }
+   ],
+   "color": "Красное",
+   "sugar": "Полусладкое",
+   "attributes_reviewed": true,
+   "rationale": "«Вагрус» сообщил, что при осветлении и фильтрации алкоголя не использует перечисленные в вопросе животные материалы, в том числе желатин, альбумин, костный уголь, рыбий клей и молоко.",
+   "scope": [
+    "В октябре 2020 года завод ответил о своей продукции в целом. Отдельные названия в письме не перечислены."
+   ],
+   "refs": [
+    {
+     "type": "VeganRussian",
+     "url": "https://veganrussian.ru/wines-vagrus-adygea/"
+    },
+    {
+     "type": "manufacturer",
+     "url": "https://vagrus.ru/assortiment/tproduct/395551542-505247626752-tsitsa-krasnoe-polusladkoe"
+    }
+   ],
+   "evidence_date": "2020-10-21",
+   "reviewed_at": "2026-12-30",
+   "abv": 11
   }
  ]
 }

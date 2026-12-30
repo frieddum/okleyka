@@ -145,6 +145,8 @@
     const add = (map, key, val) => { let a = map.get(key); if (!a) map.set(key, a = []); a.push(val); };
     recs.forEach((r, i) => {
       const fields = [r.name, r.brand, r.producer, [r.country, r.cat].filter(Boolean).join(' ')].map(s => s ? s + ' ' + window.I18N.en(s) : s);
+      // Colloquial Russian search term only. Keep the label and appellation unchanged.
+      if (r.cat === 'Вино' && r.sp) fields[3] += ' игристое шампанское';
       // Russian stores also list these alcohol-free punches as mulled wine.
       if (/glühpunsch/i.test(r.name)) fields[0] += ' глинтвейн глюпунш';
       fields.forEach((f, fi) => {
