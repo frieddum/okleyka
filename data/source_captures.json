@@ -1289,5 +1289,206 @@
       "g-vagrus-tsitsa-sparkling-red-semisweet"
     ],
     "captured_at": "2026-12-30"
+  },
+  {
+    "file": "fizz-belarus-2021-02.webp",
+    "url": "https://veganrussian.ru/cider-fizz/",
+    "cards": [
+      "g-fizz-by-apple",
+      "g-fizz-by-pear",
+      "g-fizz-by-cherry"
+    ],
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "vasileostrovskaya-poire-2023-09.webp",
+    "url": "https://veganrussian.ru/sidr-puare-igristyy-polusuhoy-vasileostrovskaya-pivovarnya/",
+    "cards": [
+      "g-vasileostrovskaya-poire-semidry"
+    ],
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "sh-cider-2021-12.webp",
+    "url": "https://veganrussian.ru/sh-cider/",
+    "cards": [
+      "g-sh-domashniy-dry",
+      "g-sh-domashniy-semidry",
+      "g-sh-domashniy-semisweet",
+      "na-sh-domashniy-zero",
+      "g-sh-stolichny-semisweet"
+    ],
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "zapovednik-2023-05.webp",
+    "url": "https://veganrussian.ru/sidry-zapovednik/",
+    "cards": [
+      "g-zapovednik-abanamat",
+      "g-zapovednik-gypsy-boy-apple-monster",
+      "g-zapovednik-le-shouga",
+      "g-zapovednik-barrel-aged-tempranillo",
+      "g-zapovednik-ancestrale",
+      "g-zapovednik-shlyapa",
+      "g-zapovednik-umeboshi",
+      "g-zapovednik-zombie-light",
+      "g-zapovednik-blueberry-monday",
+      "g-zapovednik-blackcurrant-friday",
+      "g-zapovednik-cherry-shot",
+      "g-zapovednik-lingonapple",
+      "g-zapovednik-ay-lyuli",
+      "g-zapovednik-his-last-dying-wish",
+      "g-zapovednik-placebo",
+      "g-zapovednik-pablo",
+      "g-zapovednik-school-of-seven-bells",
+      "g-zapovednik-igra",
+      "g-zapovednik-revnost",
+      "g-zapovednik-usta",
+      "g-zapovednik-so-strahom",
+      "g-zapovednik-roman",
+      "g-zapovednik-severnoye-leto",
+      "g-zapovednik-top-hat",
+      "g-zapovednik-pet-nat",
+      "g-zapovednik-le-shouga-pet-nat",
+      "g-zapovednik-voronoch-pet-nat",
+      "g-zapovednik-kompromiss",
+      "g-zapovednik-barrel-made",
+      "g-zapovednik-led-i-plamya",
+      "g-zapovednik-le-shouga-barrel-made"
+    ],
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "dalnyaya-dacha-2024-02.webp",
+    "url": "https://veganrussian.ru/sidry-dalnyaya-dacha/",
+    "cards": [
+      "g-dalnyaya-dacha-1",
+      "g-dalnyaya-dacha-2",
+      "g-dalnyaya-dacha-3"
+    ],
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "gravity-project-2023-12.webp",
+    "url": "https://veganrussian.ru/sidr-gravity-project/",
+    "cards": [
+      "g-gravity-project-banana",
+      "g-gravity-project-blueberry",
+      "g-gravity-project-raspberry-mint",
+      "g-gravity-project-mango",
+      "g-gravity-project-grapefruit-rosemary",
+      "g-gravity-project-pineapple-basil",
+      "g-gravity-project-lime-ginger",
+      "g-gravity-project-cranberry",
+      "g-gravity-project-berry-mix",
+      "g-gravity-project-mandarin-banana-mango",
+      "g-gravity-project-korea-1",
+      "g-gravity-project-blackberry",
+      "g-gravity-project-summer",
+      "g-gravity-project-deckard",
+      "g-gravity-project-terroir-east",
+      "g-gravity-project-orange-style",
+      "g-gravity-project-raspberry"
+    ],
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "la-foire-2024-02.webp",
+    "url": "https://veganrussian.ru/sidr-yablochnyy-suhoy-55-assamblyazh-12-lya-fuar-de-nizhniy-novgorod/",
+    "cards": [
+      "g-la-foire-assemblage-12"
+    ],
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "zapovednik-honey-2026-12.webp",
+    "url": "https://zapovednick.com/catalog",
+    "cards": [
+      "g-zapovednik-apple-honey"
+    ],
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "vr-beatly-reply.webp",
+    "cards": [
+      "g-beatly-london-dry"
+    ],
+    "url": "https://veganrussian.ru/dzhin-london-dry-gin-beatly-gin-tulskiy-vinokurennyy-zavod/",
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "vr-gasparini-reply.webp",
+    "cards": [
+      "g-gasparini-limoncello-30"
+    ],
+    "url": "https://veganrussian.ru/liker-limonchello-30-lorenzo-gasparini-limoncello/",
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "vr-saransk-reply.webp",
+    "cards": [
+      "g-saransk-stoparik",
+      "g-saransk-zimnyaya-juniper",
+      "g-saransk-zimnyaya-solod",
+      "g-saransk-zhavoronki",
+      "g-saransk-iney-arctic",
+      "g-saransk-iney-original",
+      "g-saransk-iney-ocean",
+      "g-saransk-samovar",
+      "g-saransk-solodovaya-1873",
+      "g-saransk-vastoma",
+      "g-saransk-saranskaya",
+      "g-saransk-molodye-khleba",
+      "g-saransk-mordovsky"
+    ],
+    "url": "https://veganrussian.ru/produkciya-saranskiy-likero-vodochnyy-zavod/",
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "vr-dziv-reply.webp",
+    "cards": [
+      "g-dziv-derbentskoe-2022",
+      "g-dziv-cab-s-2021",
+      "g-dziv-cab-s-2025",
+      "g-dziv-cab-2021"
+    ],
+    "url": "https://veganrussian.ru/vino-krasnoie-derbentskiy-zavod-igristyh-vin/",
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "vr-uzunov-reply.webp",
+    "cards": [
+      "g-uzunov-bunt-2024",
+      "g-uzunov-bunt-2025",
+      "g-uzunov-mono-krasnostop-2023",
+      "g-uzunov-mono-krasnostop-2024",
+      "g-uzunov-sauvignon-2025",
+      "g-uzunov-rash-reserve-2023",
+      "g-uzunov-rash-2025",
+      "g-uzunov-krasa-2025",
+      "g-uzunov-nrav-2022",
+      "g-uzunov-rash-2024",
+      "g-uzunov-rash-2023",
+      "g-uzunov-glad"
+    ],
+    "url": "https://veganrussian.ru/wines-and-champagnes-uzunov-winery/",
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "vr-chateau-de-talu-reply.webp",
+    "cards": [
+      "g-talu-sauvignon-blanc-reserve-2022",
+      "g-talu-chardonnay-reserve-2024",
+      "g-talu-muscat-2019",
+      "g-talu-cabernet-sauvignon-reserve-2020",
+      "g-talu-cabernet-franc-reserve-2020",
+      "g-talu-merlot-reserve-2020",
+      "g-talu-myriades-merlot-krasnostop-2022",
+      "g-talu-myriades-cabernet-sauvignon-cabernet-franc-2022",
+      "g-talu-more-dva",
+      "g-talu-more-raz"
+    ],
+    "url": "https://veganrussian.ru/wines-chateau-de-talu/",
+    "captured_at": "2026-12-30"
   }
 ]

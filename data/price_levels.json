@@ -21186,7 +21186,7 @@
     "level": 1,
     "scale": "sparkling",
     "volume_ml": 750,
-    "observed_at": "2026-11-18"
+    "observed_at": "2026-12-30"
   },
   "alk-myskhako-35441": {
     "level": 1,
@@ -21216,7 +21216,7 @@
     "level": 1,
     "scale": "wine",
     "volume_ml": 750,
-    "observed_at": "2026-11-18"
+    "observed_at": "2026-12-30"
   },
   "alk-myskhako-43098": {
     "level": 1,
@@ -21228,7 +21228,7 @@
     "level": 1,
     "scale": "wine",
     "volume_ml": 750,
-    "observed_at": "2026-11-18"
+    "observed_at": "2026-12-30"
   },
   "alk-myskhako-53652": {
     "level": 2,
@@ -21318,7 +21318,7 @@
     "level": 1,
     "scale": "wine",
     "volume_ml": 750,
-    "observed_at": "2026-11-18"
+    "observed_at": "2026-12-30"
   },
   "alk-myskhako-76406": {
     "level": 1,
@@ -21327,10 +21327,10 @@
     "observed_at": "2026-11-18"
   },
   "alk-myskhako-76651": {
-    "level": 1,
+    "level": 2,
     "scale": "sparkling",
     "volume_ml": 750,
-    "observed_at": "2026-11-18"
+    "observed_at": "2026-12-30"
   },
   "alk-myskhako-77397": {
     "level": 1,
@@ -21351,10 +21351,10 @@
     "observed_at": "2026-11-18"
   },
   "alk-myskhako-78194": {
-    "level": 1,
+    "level": 2,
     "scale": "sparkling",
     "volume_ml": 750,
-    "observed_at": "2026-11-18"
+    "observed_at": "2026-12-30"
   },
   "alk-myskhako-80778": {
     "level": 1,
@@ -22174,5 +22174,857 @@
     "scale": "sparkling",
     "volume_ml": 750,
     "observed_at": null
+  },
+  "reply-myskhako-64226": {
+    "level": 1,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-myskhako-96606": {
+    "level": 2,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-myskhako-143401": {
+    "level": 2,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-myskhako-96608": {
+    "level": 2,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-myskhako-96604": {
+    "level": 2,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-myskhako-143402": {
+    "level": 2,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-myskhako-96782": {
+    "level": 2,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-myskhako-96778": {
+    "level": 2,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-myskhako-96780": {
+    "level": 2,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-myskhako-144191": {
+    "level": 2,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-myskhako-144192": {
+    "level": 2,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-myskhako-5900": {
+    "level": 2,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-myskhako-140840": {
+    "level": 2,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-myskhako-black-from-black": {
+    "level": 1,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-10-25"
+  },
+  "reply-myskhako-craft-sb-chard": {
+    "level": 1,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-10-25"
+  },
+  "reply-myskhako-craft-cf-caladoc": {
+    "level": 1,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-10-25"
+  },
+  "reply-myskhako-green-cape-blau": {
+    "level": 1,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-10-24"
+  },
+  "reply-myskhako-green-cape-riesling": {
+    "level": 2,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-10-24"
+  },
+  "reply-myskhako-thiol-riesling": {
+    "level": 1,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-10-25"
+  },
+  "reply-myskhako-thiol-sauvignon": {
+    "level": 1,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-10-25"
+  },
+  "reply-myskhako-enzima-shiraz": {
+    "level": 1,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-10-25"
+  },
+  "reply-myskhako-quintessence-semillon": {
+    "level": 2,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-myskhako-craft-rose": {
+    "level": 2,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-10-25"
+  },
+  "reply-myskhako-green-cape-riesling-brut": {
+    "level": 2,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-10-24"
+  },
+  "reply-myskhako-manno-glera": {
+    "level": 2,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-10-25"
+  },
+  "reply-myskhako-enzima-grenache-brut": {
+    "level": 2,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-10-25"
+  },
+  "reply-myskhako-terpen-malvasia": {
+    "level": 2,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-10-25"
+  },
+  "reply-myskhako-gewurztraminer": {
+    "level": 1,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-myskhako-cabernet-franc": {
+    "level": 1,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-myskhako-cuvee-merlot-zinfandel": {
+    "level": 1,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-myskhako-quintessence-aligote": {
+    "level": 1,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-myskhako-rose-from-red": {
+    "level": 1,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-niva-bardeco-cherry-and-chocolate": {
+    "level": 1,
+    "scale": "liqueur",
+    "volume_ml": 500,
+    "observed_at": "2026-12-30"
+  },
+  "reply-niva-bardeco-dubai-chocolate": {
+    "level": 1,
+    "scale": "liqueur",
+    "volume_ml": 500,
+    "observed_at": "2026-12-30"
+  },
+  "reply-niva-bardeco-mango-and-maracuja": {
+    "level": 1,
+    "scale": "liqueur",
+    "volume_ml": 500,
+    "observed_at": "2026-12-30"
+  },
+  "reply-niva-bardeco-creamy": {
+    "level": 1,
+    "scale": "liqueur",
+    "volume_ml": 500,
+    "observed_at": "2026-12-30"
+  },
+  "reply-niva-bardeco-salted-caramel": {
+    "level": 1,
+    "scale": "liqueur",
+    "volume_ml": 500,
+    "observed_at": "2026-12-30"
+  },
+  "reply-niva-coffee-nd": {
+    "level": 2,
+    "scale": "liqueur",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-niva-niva-distillery-aperitivo": {
+    "level": 1,
+    "scale": "aperitif",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-niva-niva-distillery-mint": {
+    "level": 1,
+    "scale": "liqueur",
+    "volume_ml": 500,
+    "observed_at": "2026-12-30"
+  },
+  "reply-niva-niva-distillery-herbal-bitter": {
+    "level": 2,
+    "scale": "liqueur",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-niva-niva-distillery-sambuca": {
+    "level": 2,
+    "scale": "liqueur",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-kkz-kizlyarka-plum": {
+    "level": 2,
+    "scale": "vodka",
+    "volume_ml": 500,
+    "observed_at": "2026-12-30"
+  },
+  "reply-kkz-kizlyarskiy-3": {
+    "level": 1,
+    "scale": "cognac",
+    "volume_ml": 500,
+    "observed_at": "2026-12-30"
+  },
+  "reply-kkz-kizlyar-3": {
+    "level": 1,
+    "scale": "cognac",
+    "volume_ml": 500,
+    "observed_at": "2026-12-30"
+  },
+  "reply-kkz-kazbek-3": {
+    "level": 1,
+    "scale": "cognac",
+    "volume_ml": 500,
+    "observed_at": "2026-12-30"
+  },
+  "reply-kkz-kizlyarskiy-5": {
+    "level": 1,
+    "scale": "cognac",
+    "volume_ml": 500,
+    "observed_at": "2026-12-30"
+  },
+  "reply-kkz-bagration-20": {
+    "level": 4,
+    "scale": "cognac",
+    "volume_ml": 500,
+    "observed_at": "2026-12-30"
+  },
+  "reply-kkz-schnapps-apricot": {
+    "level": 4,
+    "scale": "other",
+    "volume_ml": 500,
+    "observed_at": "2026-12-30"
+  },
+  "reply-kkz-schnapps-apple": {
+    "level": 4,
+    "scale": "other",
+    "volume_ml": 500,
+    "observed_at": "2026-12-30"
+  },
+  "reply-kkz-petr-25": {
+    "level": 4,
+    "scale": "cognac",
+    "volume_ml": 500,
+    "observed_at": "2026-12-30"
+  },
+  "reply-kkz-saradzhev-35": {
+    "level": 5,
+    "scale": "cognac",
+    "volume_ml": 500,
+    "observed_at": "2026-12-30"
+  },
+  "reply-pjk-schlehdorn-2021": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-pjk-hendelberg-kabinett-2023": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-pjk-landgeflecht-2021": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-pjk-lenchen-gg-2022": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-pjk-sankt-nikolaus-gg-2022": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-pjk-quarzit-2023": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-pjk-klosterberg-1g-2022": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-pjk-hendelberg-1g-2022": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-pjk-doosberg-gg-2022": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-pjk-alte-reben-2023": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-pjk-fruehernberg-1g-2022": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-pjk-blanc-de-blancs-sekt-2019": {
+    "level": 5,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-pjk-riesling-sekt-2019": {
+    "level": 5,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "reply-pjk-blanc-de-noirs-sekt-2019": {
+    "level": 5,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "g-vasileostrovskaya-poire-semidry": {
+    "level": 1,
+    "scale": "cider",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30",
+    "estimated_for_ml": 500
+  },
+  "g-dalnyaya-dacha-1": {
+    "level": 2,
+    "scale": "cider",
+    "volume_ml": 500,
+    "observed_at": "2026-12-30"
+  },
+  "g-dalnyaya-dacha-2": {
+    "level": 2,
+    "scale": "cider",
+    "volume_ml": 500,
+    "observed_at": "2026-12-30"
+  },
+  "g-dalnyaya-dacha-3": {
+    "level": 3,
+    "scale": "cider",
+    "volume_ml": 500,
+    "observed_at": "2026-12-30"
+  },
+  "g-la-foire-assemblage-12": {
+    "level": 4,
+    "scale": "cider",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30",
+    "estimated_for_ml": 500
+  },
+  "g-zapovednik-abanamat": {
+    "level": 4,
+    "scale": "cider",
+    "volume_ml": 450,
+    "observed_at": "2026-12-30"
+  },
+  "g-zapovednik-blueberry-monday": {
+    "level": 3,
+    "scale": "cider",
+    "volume_ml": 330,
+    "observed_at": "2026-12-30"
+  },
+  "g-zapovednik-pablo": {
+    "level": 3,
+    "scale": "cider",
+    "volume_ml": 330,
+    "observed_at": "2026-12-30"
+  },
+  "g-zapovednik-school-of-seven-bells": {
+    "level": 4,
+    "scale": "cider",
+    "volume_ml": 330,
+    "observed_at": "2026-12-30"
+  },
+  "g-zapovednik-revnost": {
+    "level": 4,
+    "scale": "cider",
+    "volume_ml": 330,
+    "observed_at": "2026-12-30"
+  },
+  "g-gravity-project-banana": {
+    "level": 4,
+    "scale": "cider",
+    "volume_ml": 500,
+    "observed_at": "2026-12-30"
+  },
+  "na-buket-chuvashii-pennoe": {
+    "level": 1,
+    "scale": "na_beer",
+    "volume_ml": 450,
+    "observed_at": "2026-12-30"
+  },
+  "g-bon-season-apple": {
+    "level": 1,
+    "scale": "cider",
+    "volume_ml": 430,
+    "observed_at": "2026-12-30"
+  },
+  "g-mr-lis-apple": {
+    "level": 1,
+    "scale": "cider",
+    "volume_ml": 430,
+    "observed_at": "2026-12-30"
+  },
+  "na-bud-russia-alcohol-free": {
+    "level": 1,
+    "scale": "na_beer",
+    "volume_ml": 450,
+    "observed_at": "2026-12-30"
+  },
+  "bv-product-7554": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 500,
+    "observed_at": "2026-12-30",
+    "estimated_for_ml": 750
+  },
+  "bv-decanter-87910": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "bv-product-7553": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "bv-product-7535": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "bv-decanter-273645": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "bv-product-7545": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "bv-decanter-266570": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "bv-decanter-265617": {
+    "level": 3,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "bv-product-7534": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "bv-product-7546": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "bv-product-7563": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "bv-product-7548": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "bv-product-7561": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "bv-product-7560": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "bv-decanter-265618": {
+    "level": 3,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "bv-product-7550": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "bv-decanter-248724": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "bv-decanter-273205": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "bv-decanter-273196": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "bv-product-59974": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "bv-product-59996": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "bv-product-59980": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "bv-product-59962": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "bv-product-59992": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "bv-decanter-273656": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 375,
+    "observed_at": "2026-12-30",
+    "estimated_for_ml": 750
+  },
+  "reply-cert-sena": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "g-uzunov-bunt-2024": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "g-uzunov-bunt-2025": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "g-uzunov-mono-krasnostop-2023": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "g-uzunov-mono-krasnostop-2024": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "g-uzunov-sauvignon-2025": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "g-uzunov-rash-reserve-2023": {
+    "level": 5,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "g-uzunov-rash-2025": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "g-uzunov-krasa-2025": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "g-uzunov-nrav-2022": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "g-uzunov-rash-2024": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "g-uzunov-rash-2023": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "g-uzunov-glad": {
+    "level": 4,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "g-talu-sauvignon-blanc-reserve-2022": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "g-talu-chardonnay-reserve-2024": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "g-talu-muscat-2019": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "g-talu-cabernet-sauvignon-reserve-2020": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "g-talu-cabernet-franc-reserve-2020": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "g-talu-merlot-reserve-2020": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "g-talu-myriades-merlot-krasnostop-2022": {
+    "level": 1,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "g-talu-myriades-cabernet-sauvignon-cabernet-franc-2022": {
+    "level": 1,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "g-talu-more-dva": {
+    "level": 1,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": null
+  },
+  "g-talu-more-raz": {
+    "level": 1,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": null
+  },
+  "g-saransk-stoparik": {
+    "level": 1,
+    "scale": "vodka",
+    "volume_ml": 100,
+    "observed_at": "2026-12-30",
+    "estimated_for_ml": 500
+  },
+  "g-saransk-zimnyaya-juniper": {
+    "level": 1,
+    "scale": "vodka",
+    "volume_ml": 500,
+    "observed_at": "2026-12-30"
+  },
+  "g-saransk-zimnyaya-solod": {
+    "level": 2,
+    "scale": "vodka",
+    "volume_ml": 500,
+    "observed_at": null
+  },
+  "g-saransk-zhavoronki": {
+    "level": 1,
+    "scale": "vodka",
+    "volume_ml": 500,
+    "observed_at": "2026-12-30"
+  },
+  "g-saransk-iney-arctic": {
+    "level": 2,
+    "scale": "vodka",
+    "volume_ml": 500,
+    "observed_at": "2026-12-30"
+  },
+  "g-saransk-iney-original": {
+    "level": 2,
+    "scale": "vodka",
+    "volume_ml": 500,
+    "observed_at": "2026-12-30"
+  },
+  "g-saransk-iney-ocean": {
+    "level": 2,
+    "scale": "vodka",
+    "volume_ml": 500,
+    "observed_at": "2026-12-30"
+  },
+  "g-permalko-zerno-ozimaya": {
+    "level": 2,
+    "scale": "vodka",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "g-marani-napareuli": {
+    "level": 4,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "g-marani-rkatsiteli": {
+    "level": 2,
+    "scale": "wine",
+    "volume_ml": 750,
+    "observed_at": "2026-12-30"
+  },
+  "bv-product-311": {
+    "level": 4,
+    "scale": "beer",
+    "volume_ml": 330,
+    "observed_at": "2026-10-24"
+  },
+  "prk-d76dbd400a": {
+    "level": 2,
+    "scale": "vodka",
+    "volume_ml": 250,
+    "observed_at": "2026-10-25",
+    "estimated_for_ml": 500
   }
 }

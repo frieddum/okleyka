@@ -659,6 +659,10 @@
         {
           "network": "Перекрёсток",
           "checked_at": "2026-10-25"
+        },
+        {
+          "network": "Багратион",
+          "checked_at": "2026-12-30"
         }
       ],
       "abv": 40,
@@ -685,6 +689,14 @@
         {
           "network": "Лента",
           "checked_at": "2026-10-25"
+        },
+        {
+          "network": "Багратион",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "WineCantina",
+          "checked_at": "2026-12-30"
         }
       ],
       "abv": 40,
@@ -707,6 +719,10 @@
         {
           "network": "Табрис",
           "checked_at": "2026-10-24"
+        },
+        {
+          "network": "Багратион",
+          "checked_at": "2026-12-30"
         }
       ],
       "abv": 40,
@@ -734,6 +750,10 @@
         {
           "network": "Decanter",
           "checked_at": "2026-10-24"
+        },
+        {
+          "network": "WineCantina",
+          "checked_at": "2026-12-30"
         }
       ],
       "abv": 40,
@@ -780,6 +800,10 @@
         {
           "network": "Табрис",
           "checked_at": "2026-10-24"
+        },
+        {
+          "network": "Багратион",
+          "checked_at": "2026-12-30"
         }
       ],
       "abv": 40,
@@ -1037,6 +1061,10 @@
         {
           "network": "SPAR",
           "checked_at": "2026-10-25"
+        },
+        {
+          "network": "WineCantina",
+          "checked_at": "2026-12-30"
         }
       ],
       "abv": 40,
@@ -1099,6 +1127,10 @@
         {
           "network": "Градусы",
           "checked_at": "2026-10-24"
+        },
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
         }
       ],
       "abv": 40.0,
@@ -2111,7 +2143,7 @@
       "chains": [
         {
           "network": "Decanter",
-          "checked_at": "2026-11-18"
+          "checked_at": "2026-12-30"
         }
       ],
       "retail_optional": true,
@@ -2126,7 +2158,7 @@
       "chains": [
         {
           "network": "Decanter",
-          "checked_at": "2026-11-18"
+          "checked_at": "2026-12-30"
         }
       ],
       "retail_optional": true,
@@ -2195,7 +2227,7 @@
       "chains": [
         {
           "network": "Decanter",
-          "checked_at": "2026-11-18"
+          "checked_at": "2026-12-30"
         }
       ],
       "retail_optional": true,
@@ -2246,7 +2278,7 @@
       "chains": [
         {
           "network": "Decanter",
-          "checked_at": "2026-11-18"
+          "checked_at": "2026-12-30"
         }
       ],
       "retail_optional": true,
@@ -2291,6 +2323,10 @@
         {
           "network": "Виноград",
           "checked_at": "2026-11-18"
+        },
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
         }
       ],
       "retail_optional": true,
@@ -2340,7 +2376,12 @@
       "name": "Bardeco Cherry and Chocolate",
       "category": "Ликёр",
       "reply_id": "niva-milk-2026-11-16",
-      "chains": [],
+      "chains": [
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
+        }
+      ],
       "retail_optional": true,
       "volume_ml": 500,
       "abv": 19.0
@@ -2350,7 +2391,12 @@
       "name": "Bardeco Creamy",
       "category": "Ликёр",
       "reply_id": "niva-milk-2026-11-16",
-      "chains": [],
+      "chains": [
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
+        }
+      ],
       "retail_optional": true,
       "volume_ml": 500,
       "abv": 19.0
@@ -2360,7 +2406,12 @@
       "name": "Bardeco Dubai Chocolate",
       "category": "Ликёр",
       "reply_id": "niva-milk-2026-11-16",
-      "chains": [],
+      "chains": [
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
+        }
+      ],
       "retail_optional": true,
       "volume_ml": 500,
       "abv": 19.0
@@ -2390,7 +2441,12 @@
       "name": "Bardeco Mango and Maracuja",
       "category": "Ликёр",
       "reply_id": "niva-milk-2026-11-16",
-      "chains": [],
+      "chains": [
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
+        }
+      ],
       "retail_optional": true,
       "volume_ml": 500,
       "abv": 19.0
@@ -2400,7 +2456,12 @@
       "name": "Bardeco Salted Caramel",
       "category": "Ликёр",
       "reply_id": "niva-milk-2026-11-16",
-      "chains": [],
+      "chains": [
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
+        }
+      ],
       "retail_optional": true,
       "volume_ml": 500,
       "abv": 19.0
@@ -2485,7 +2546,12 @@
       "name": "Niva Distillery Herbal Bitter",
       "category": "Ликёр",
       "reply_id": "niva-vegan-2026-11-16",
-      "chains": [],
+      "chains": [
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
+        }
+      ],
       "retail_optional": true,
       "volume_ml": 750,
       "abv": 25.0
@@ -2503,6 +2569,10 @@
         {
           "network": "Decanter",
           "checked_at": "2026-11-18"
+        },
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
         }
       ],
       "retail_optional": true,
@@ -2518,6 +2588,10 @@
         {
           "network": "Decanter",
           "checked_at": "2026-11-18"
+        },
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
         }
       ],
       "retail_optional": true,
@@ -2549,7 +2623,12 @@
       "name": "Niva Distillery Aperitivo",
       "category": "Аперитив",
       "reply_id": "niva-vegan-2026-11-16",
-      "chains": [],
+      "chains": [
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
+        }
+      ],
       "retail_optional": true,
       "volume_ml": 750,
       "abv": 12.0
@@ -2583,6 +2662,10 @@
         {
           "network": "Decanter",
           "checked_at": "2026-11-18"
+        },
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
         }
       ],
       "retail_optional": true,
@@ -2593,7 +2676,12 @@
       "name": "Niva Distillery Sambuca",
       "category": "Ликёр",
       "reply_id": "niva-vegan-2026-11-16",
-      "chains": [],
+      "chains": [
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
+        }
+      ],
       "retail_optional": true
     },
     {
@@ -2715,6 +2803,10 @@
         {
           "network": "Decanter",
           "checked_at": "2026-11-18"
+        },
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
         }
       ],
       "retail_optional": true,
@@ -2795,7 +2887,12 @@
       "name": "Niva Distillery Mint",
       "category": "Ликёр",
       "reply_id": "niva-vegan-2026-11-16",
-      "chains": [],
+      "chains": [
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
+        }
+      ],
       "retail_optional": true
     },
     {
@@ -2915,7 +3012,20 @@
       "name": "Seña",
       "category": "Вино",
       "reply_id": "cert-sena-2026-11-16",
-      "chains": [],
+      "chains": [
+        {
+          "network": "Decanter",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "BestWine24",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "WineCantina",
+          "checked_at": "2026-12-30"
+        }
+      ],
       "retail_optional": true,
       "product_scope": [
         "Подтверждённые урожаи: 2020, 2021, 2022, 2023."
@@ -2931,6 +3041,10 @@
         {
           "network": "Decanter",
           "checked_at": "2026-11-18"
+        },
+        {
+          "network": "BestWine24",
+          "checked_at": "2026-12-30"
         }
       ],
       "retail_optional": true,
@@ -3279,7 +3393,12 @@
       "name": "Niva Distillery Coffee",
       "category": "Ликёр",
       "reply_id": "niva-coffee-label",
-      "chains": [],
+      "chains": [
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
+        }
+      ],
       "retail_optional": true,
       "volume_ml": 500,
       "abv": 20
@@ -3618,6 +3737,10 @@
         {
           "network": "Алкотека",
           "checked_at": "2026-11-18"
+        },
+        {
+          "network": "Перекрёсток",
+          "checked_at": "2026-12-30"
         }
       ],
       "volume_ml": 750,
@@ -3698,6 +3821,10 @@
         {
           "network": "Алкотека",
           "checked_at": "2026-11-18"
+        },
+        {
+          "network": "Перекрёсток",
+          "checked_at": "2026-12-30"
         }
       ],
       "volume_ml": 750,
@@ -3730,6 +3857,10 @@
         {
           "network": "Алкотека",
           "checked_at": "2026-11-18"
+        },
+        {
+          "network": "Перекрёсток",
+          "checked_at": "2026-12-30"
         }
       ],
       "volume_ml": 750,
@@ -3968,6 +4099,10 @@
         {
           "network": "Алкотека",
           "checked_at": "2026-11-18"
+        },
+        {
+          "network": "Перекрёсток",
+          "checked_at": "2026-12-30"
         }
       ],
       "volume_ml": 750,
@@ -4000,6 +4135,10 @@
         {
           "network": "Алкотека",
           "checked_at": "2026-11-18"
+        },
+        {
+          "network": "Перекрёсток",
+          "checked_at": "2026-12-30"
         }
       ],
       "volume_ml": 750,
@@ -4064,6 +4203,10 @@
         {
           "network": "Алкотека",
           "checked_at": "2026-11-18"
+        },
+        {
+          "network": "Перекрёсток",
+          "checked_at": "2026-12-30"
         }
       ],
       "volume_ml": 750,
@@ -5236,6 +5379,18 @@
         {
           "network": "BestWine24",
           "checked_at": "2026-12-29"
+        },
+        {
+          "network": "Лента",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "Перекрёсток",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "Ароматный Мир",
+          "checked_at": "2026-12-30"
         }
       ],
       "color": "Белое",
@@ -6279,6 +6434,2131 @@
       "color": "Белое",
       "sugar": "Сладкое",
       "retail_optional": true
+    },
+    {
+      "id": "reply-myskhako-64226",
+      "name": "Мысхако Квинтэссенция Зинфандель, игристое розовое полусухое",
+      "category": "Игристое вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 13.5,
+      "color": "Розовое",
+      "sugar": "Полусухое"
+    },
+    {
+      "id": "reply-myskhako-96606",
+      "name": "Мысхако Рутсток Кобер, розовое брют",
+      "category": "Игристое вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "Перекрёсток",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 13,
+      "color": "Розовое",
+      "sugar": "Брют"
+    },
+    {
+      "id": "reply-myskhako-143401",
+      "name": "Мысхако Рутсток RU 140 Глера, белое брют",
+      "category": "Игристое вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "Перекрёсток",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 13,
+      "color": "Белое",
+      "sugar": "Брют"
+    },
+    {
+      "id": "reply-myskhako-96608",
+      "name": "Мысхако Рутсток Руджери, белое брют",
+      "category": "Игристое вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "Перекрёсток",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 13,
+      "color": "Белое",
+      "sugar": "Брют"
+    },
+    {
+      "id": "reply-myskhako-96604",
+      "name": "Мысхако Рутсток Феркаль, игристое белое полусухое",
+      "category": "Игристое вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "Перекрёсток",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 13,
+      "color": "Белое",
+      "sugar": "Полусухое"
+    },
+    {
+      "id": "reply-myskhako-143402",
+      "name": "Мысхако Рутсток Феркаль Шардоне, белое брют",
+      "category": "Игристое вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "Перекрёсток",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 13,
+      "color": "Белое",
+      "sugar": "Брют"
+    },
+    {
+      "id": "reply-myskhako-96782",
+      "name": "Мысхако Рутсток Кобер Каберне Фран",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "Перекрёсток",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 15,
+      "color": "Красное",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-96778",
+      "name": "Мысхако Рутсток Кобер Марселан",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "Перекрёсток",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 15,
+      "color": "Красное",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-96780",
+      "name": "Мысхако Рутсток Кобер Мерло",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "Перекрёсток",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 14.5,
+      "color": "Красное",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-144191",
+      "name": "Мысхако Рутсток Феркаль Рислинг",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "Перекрёсток",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 13,
+      "color": "Белое",
+      "sugar": "Полусухое"
+    },
+    {
+      "id": "reply-myskhako-144192",
+      "name": "Мысхако Рутсток Рихтер Совиньон Блан",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "Перекрёсток",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 13.5,
+      "color": "Белое",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-5900",
+      "name": "Мысхако Рутсток Руджери Шардоне",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "Перекрёсток",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 14,
+      "color": "Белое",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-140840",
+      "name": "Мысхако Рутсток Феркаль Совиньон Блан",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Алкотека",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "Перекрёсток",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 14,
+      "color": "Белое",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-black-from-black",
+      "name": "Мысхако Чёрное из чёрного",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Красное&Белое",
+          "checked_at": "2026-10-25"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 14.7,
+      "color": "Красное",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-black-from-red",
+      "name": "Мысхако Чёрное из красного",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 14.7,
+      "color": "Красное",
+      "sugar": "Полусухое"
+    },
+    {
+      "id": "reply-myskhako-black-strike",
+      "name": "Мысхако Чёрный удар",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 15.6,
+      "color": "Красное",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-orange-from-white",
+      "name": "Мысхако Оранжевое из белого",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 12.7,
+      "color": "Белое",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-craft-sb-chard",
+      "name": "Мысхако Крафт Совиньон Блан Шардоне",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Лента",
+          "checked_at": "2026-10-25"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 12.0,
+      "color": "Белое",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-craft-cf-caladoc",
+      "name": "Мысхако Крафт Каберне Фран Каладок",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Лента",
+          "checked_at": "2026-10-25"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 13.5,
+      "color": "Красное",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-green-cape-blau",
+      "name": "Мысхако Green Cape Блауфранкиш Малолэктик",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Ароматный Мир",
+          "checked_at": "2026-10-24"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 15.0,
+      "color": "Красное",
+      "sugar": "Полусухое"
+    },
+    {
+      "id": "reply-myskhako-green-cape-riesling",
+      "name": "Мысхако Green Cape Рислинг Сюр Ли",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Ароматный Мир",
+          "checked_at": "2026-10-24"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 12.8,
+      "color": "Белое",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-green-cape-sauvignon",
+      "name": "Мысхако Green Cape Совиньон Блан Сюр Ли",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 12.5,
+      "color": "Белое",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-mode-sauvignon-riesling",
+      "name": "Мысхако Моде Совиньон Блан Рислинг",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 12.2,
+      "color": "Белое",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-mode-merlot-cabernet",
+      "name": "Мысхако Моде Мерло Каберне Совиньон",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 14.0,
+      "color": "Красное",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-thiol-riesling",
+      "name": "Мысхако Рислинг Тиол",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Красное&Белое",
+          "checked_at": "2026-10-25"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 12.0,
+      "color": "Белое",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-thiol-sauvignon",
+      "name": "Мысхако Совиньон Блан Тиол",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Красное&Белое",
+          "checked_at": "2026-10-25"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 12.5,
+      "color": "Белое",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-enzima-grenache",
+      "name": "Мысхако Гренаш Энзима, красное сухое",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 13.0,
+      "color": "Красное",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-enzima-shiraz",
+      "name": "Мысхако Шираз Энзима",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Красное&Белое",
+          "checked_at": "2026-10-25"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 13.0,
+      "color": "Красное",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-terpen-pinot-grigio",
+      "name": "Мысхако Пино Гриджо Терпен",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 12.0,
+      "color": "Белое",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-noble-age-chard-6",
+      "name": "Мысхако Ноубл Эйдж Шардоне, 6 урожаев",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 13.7,
+      "color": "Белое",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-noble-age-merlot-petit-verdot-6",
+      "name": "Мысхако Ноубл Эйдж Мерло Пти Вердо, 6 урожаев",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 14.2,
+      "color": "Красное",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-barista-recioto",
+      "name": "Мысхако Мерло Речото Бариста",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 14.5,
+      "color": "Красное",
+      "sugar": "Сладкое"
+    },
+    {
+      "id": "reply-myskhako-pinot-grigio-blush",
+      "name": "Мысхако Пино Гриджо Блаш",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 12.9,
+      "color": "Розовое",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-blanc-out-sauvignon",
+      "name": "Мысхако Блан Аут Совиньон Блан",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 13.8,
+      "color": "Белое",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-blanc-out-riesling",
+      "name": "Мысхако Блан Аут Рислинг",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 14.0,
+      "color": "Белое",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-black-out-shiraz",
+      "name": "Мысхако Блэк Аут Шираз",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 15.0,
+      "color": "Красное",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-black-out-merlot",
+      "name": "Мысхако Блэк Аут Мерло",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 14.0,
+      "color": "Красное",
+      "sugar": "Сладкое"
+    },
+    {
+      "id": "reply-myskhako-black-out-cabernet",
+      "name": "Мысхако Блэк Аут Каберне Совиньон",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 15.0,
+      "color": "Красное",
+      "sugar": "Полусухое"
+    },
+    {
+      "id": "reply-myskhako-touch-sauvignon",
+      "name": "Мысхако Квинтэссенция Касание Совиньон Блан, белое сухое",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 12.5,
+      "color": "Белое",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-touch-riesling",
+      "name": "Мысхако Квинтэссенция Касание Рислинг",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 12.6,
+      "color": "Белое",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-quintessence-semillon",
+      "name": "Мысхако Квинтэссенция Семильон",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Перекрёсток",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 13.0,
+      "color": "Белое",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-craft-rose",
+      "name": "Мысхако Крафт, розовое брют",
+      "category": "Игристое вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Лента",
+          "checked_at": "2026-10-25"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 12.5,
+      "color": "Розовое",
+      "sugar": "Брют"
+    },
+    {
+      "id": "reply-myskhako-touch-riesling-sekt",
+      "name": "Мысхако Квинтэссенция Касание Рислинг Зект, игристое",
+      "category": "Игристое вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 12.8,
+      "color": "Белое",
+      "sugar": "Брют"
+    },
+    {
+      "id": "reply-myskhako-touch-chard-sur-lie",
+      "name": "Мысхако Квинтэссенция Касание Шардоне Сюр Ли, игристое",
+      "category": "Игристое вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 12.8,
+      "color": "Белое",
+      "sugar": "Брют"
+    },
+    {
+      "id": "reply-myskhako-mode-brut",
+      "name": "Мысхако Моде, белое брют",
+      "category": "Игристое вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 12,
+      "color": "Белое",
+      "sugar": "Брют"
+    },
+    {
+      "id": "reply-myskhako-green-cape-riesling-brut",
+      "name": "Мысхако Green Cape Рислинг Сюр Ли, белое брют",
+      "category": "Игристое вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Ароматный Мир",
+          "checked_at": "2026-10-24"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 12.2,
+      "color": "Белое",
+      "sugar": "Брют"
+    },
+    {
+      "id": "reply-myskhako-green-cape-chard-brut",
+      "name": "Мысхако Green Cape Шардоне, белое брют",
+      "category": "Игристое вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 12.5,
+      "color": "Белое",
+      "sugar": "Брют"
+    },
+    {
+      "id": "reply-myskhako-manno-glera",
+      "name": "Мысхако Глера Манно, белое брют",
+      "category": "Игристое вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Красное&Белое",
+          "checked_at": "2026-10-25"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 12,
+      "color": "Белое",
+      "sugar": "Брют"
+    },
+    {
+      "id": "reply-myskhako-enzima-grenache-brut",
+      "name": "Мысхако Гренаш Энзима, розовое брют",
+      "category": "Игристое вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Красное&Белое",
+          "checked_at": "2026-10-25"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 12,
+      "color": "Розовое",
+      "sugar": "Брют"
+    },
+    {
+      "id": "reply-myskhako-terpen-malvasia",
+      "name": "Мысхако Мальвазия Терпен, белое брют",
+      "category": "Игристое вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Красное&Белое",
+          "checked_at": "2026-10-25"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 11,
+      "color": "Белое",
+      "sugar": "Брют"
+    },
+    {
+      "id": "reply-myskhako-noble-age-chard-brut",
+      "name": "Мысхако Ноубл Эйдж Шардоне, белое брют",
+      "category": "Игристое вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 12.5,
+      "color": "Белое",
+      "sugar": "Брют"
+    },
+    {
+      "id": "reply-myskhako-noble-age-blau-pinot",
+      "name": "Мысхако Ноубл Эйдж Блауфранкиш Пино Нуар, красное игристое",
+      "category": "Игристое вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 12.5,
+      "color": "Красное",
+      "sugar": "Брют"
+    },
+    {
+      "id": "reply-myskhako-gewurztraminer",
+      "name": "Мысхако Гевюрцтраминер",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Перекрёсток",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 13.5,
+      "color": "Белое",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-cabernet-franc",
+      "name": "Мысхако Каберне Фран",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Перекрёсток",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 14.7,
+      "color": "Красное",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-cuvee-merlot-zinfandel",
+      "name": "Мысхако Кюве Мерло Зинфандель",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Перекрёсток",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 12.8,
+      "color": "Розовое",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-quintessence-aligote",
+      "name": "Мысхако Квинтэссенция Алиготе",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Перекрёсток",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 12.8,
+      "color": "Белое",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-myskhako-rose-from-red",
+      "name": "Мысхако Розовое из красного",
+      "category": "Вино",
+      "reply_id": "myskhako-2026-11-05",
+      "chains": [
+        {
+          "network": "Перекрёсток",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 750,
+      "abv": 12.2,
+      "color": "Розовое",
+      "sugar": "Сухое"
+    },
+    {
+      "id": "reply-kkz-schnapps-apricot",
+      "name": "Кизлярский шнапс абрикосовый",
+      "category": "Крепкий алкоголь",
+      "reply_id": "kkz-2026-10-26",
+      "chains": [
+        {
+          "network": "Багратион",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 500,
+      "abv": 40
+    },
+    {
+      "id": "reply-kkz-schnapps-apple",
+      "name": "Кизлярский шнапс яблочный",
+      "category": "Крепкий алкоголь",
+      "reply_id": "kkz-2026-10-26",
+      "chains": [
+        {
+          "network": "Багратион",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 500,
+      "abv": 40
+    },
+    {
+      "id": "reply-kkz-kazbek-3",
+      "name": "Казбек, 3 года",
+      "category": "Коньяк",
+      "reply_id": "kkz-2026-10-26",
+      "chains": [
+        {
+          "network": "WineCantina",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 500,
+      "abv": 40
+    },
+    {
+      "id": "reply-kkz-kazbek-4",
+      "name": "Казбек, 4 года",
+      "category": "Коньяк",
+      "reply_id": "kkz-2026-10-26",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 500,
+      "abv": 40
+    },
+    {
+      "id": "reply-kkz-kazbek-5",
+      "name": "Казбек, 5 лет",
+      "category": "Коньяк",
+      "reply_id": "kkz-2026-10-26",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 500,
+      "abv": 40
+    },
+    {
+      "id": "reply-kkz-lezginka-5",
+      "name": "Лезгинка, 5 лет",
+      "category": "Коньяк",
+      "reply_id": "kkz-2026-10-26",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 500,
+      "abv": 40
+    },
+    {
+      "id": "reply-kkz-friends-10",
+      "name": "Берегите друзей, 10 лет",
+      "category": "Коньяк",
+      "reply_id": "kkz-2026-10-26",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 500,
+      "abv": 40
+    },
+    {
+      "id": "reply-kkz-friends-15",
+      "name": "Берегите друзей, 15 лет",
+      "category": "Коньяк",
+      "reply_id": "kkz-2026-10-26",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 500,
+      "abv": 40
+    },
+    {
+      "id": "reply-kkz-friends-25",
+      "name": "Берегите друзей, 25 лет",
+      "category": "Коньяк",
+      "reply_id": "kkz-2026-10-26",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 500,
+      "abv": 40
+    },
+    {
+      "id": "reply-kkz-friends-30",
+      "name": "Берегите друзей, 30 лет",
+      "category": "Коньяк",
+      "reply_id": "kkz-2026-10-26",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 500,
+      "abv": 40
+    },
+    {
+      "id": "reply-kkz-friends-35",
+      "name": "Берегите друзей, 35 лет",
+      "category": "Коньяк",
+      "reply_id": "kkz-2026-10-26",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 500,
+      "abv": 40
+    },
+    {
+      "id": "reply-kkz-friends-5",
+      "name": "Берегите друзей, 5 лет",
+      "category": "Коньяк",
+      "reply_id": "kkz-2026-10-26",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 500,
+      "abv": 40
+    },
+    {
+      "id": "reply-kkz-friends-3",
+      "name": "Берегите друзей, 3 года",
+      "category": "Коньяк",
+      "reply_id": "kkz-2026-10-26",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 500,
+      "abv": 40
+    },
+    {
+      "id": "reply-kkz-kizlyar-3",
+      "name": "Кизляр, 3 года",
+      "category": "Коньяк",
+      "reply_id": "kkz-2026-10-26",
+      "chains": [
+        {
+          "network": "WineCantina",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 500,
+      "abv": 40
+    },
+    {
+      "id": "reply-kkz-kizlyar-5",
+      "name": "Кизляр, 5 лет",
+      "category": "Коньяк",
+      "reply_id": "kkz-2026-10-26",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 500,
+      "abv": 40
+    },
+    {
+      "id": "reply-kkz-kizlyarskiy-3",
+      "name": "Кизлярский, 3 года",
+      "category": "Коньяк",
+      "reply_id": "kkz-2026-10-26",
+      "chains": [
+        {
+          "network": "WineCantina",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 500,
+      "abv": 40
+    },
+    {
+      "id": "reply-kkz-kizlyarskiy-5",
+      "name": "Кизлярский, 5 лет",
+      "category": "Коньяк",
+      "reply_id": "kkz-2026-10-26",
+      "chains": [
+        {
+          "network": "WineCantina",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "Багратион",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 500,
+      "abv": 40
+    },
+    {
+      "id": "reply-kkz-kizlyarka-plum",
+      "name": "Кизлярка Сливовая",
+      "category": "Водка",
+      "reply_id": "kkz-2026-10-26",
+      "chains": [
+        {
+          "network": "WineCantina",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "Багратион",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 500,
+      "abv": 40
+    },
+    {
+      "id": "reply-kkz-dagestan-12",
+      "name": "Дагестан, 12 лет",
+      "category": "Коньяк",
+      "reply_id": "kkz-2026-10-26",
+      "chains": [],
+      "retail_optional": true,
+      "volume_ml": 500,
+      "abv": 40
+    },
+    {
+      "id": "reply-kkz-bagration-20",
+      "name": "Багратион, 20 лет",
+      "category": "Коньяк",
+      "reply_id": "kkz-2026-10-26",
+      "chains": [
+        {
+          "network": "Багратион",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "WineCantina",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 500,
+      "abv": 40
+    },
+    {
+      "id": "reply-kkz-petr-25",
+      "name": "Пётр Великий, 25 лет",
+      "category": "Коньяк",
+      "reply_id": "kkz-2026-10-26",
+      "chains": [
+        {
+          "network": "Багратион",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "WineCantina",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "volume_ml": 700,
+      "abv": 40
+    },
+    {
+      "id": "reply-kkz-saradzhev-35",
+      "name": "Сараджев, 35 лет",
+      "category": "Коньяк",
+      "reply_id": "kkz-2026-10-26",
+      "chains": [
+        {
+          "network": "Багратион",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "retail_optional": true,
+      "abv": 40,
+      "volume_ml": 500
+    },
+    {
+      "id": "reply-kkz-saradzhev-40",
+      "name": "Сараджев, 40 лет",
+      "category": "Коньяк",
+      "reply_id": "kkz-2026-10-26",
+      "chains": [],
+      "retail_optional": true,
+      "abv": 40,
+      "volume_ml": 700
+    },
+    {
+      "id": "reply-kkz-saradzhev-45",
+      "name": "Сараджев, 45 лет",
+      "category": "Коньяк",
+      "reply_id": "kkz-2026-10-26",
+      "chains": [],
+      "retail_optional": true,
+      "abv": 40,
+      "volume_ml": 700
+    },
+    {
+      "id": "reply-pjk-schlehdorn-2021",
+      "name": "Peter Jakob Kühn Schlehdorn Riesling Trocken 2021",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [
+        {
+          "network": "Decanter",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "BestWine24",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "WineCantina",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "vintage": 2021,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 12,
+      "volume_ml": 750
+    },
+    {
+      "id": "reply-pjk-hendelberg-kabinett-2023",
+      "name": "Peter Jakob Kühn Hallgartener Hendelberg Riesling Kabinett 2023",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [
+        {
+          "network": "Decanter",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "WineCantina",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "BestWine24",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "vintage": 2023,
+      "color": "Белое",
+      "sugar": "Полусладкое",
+      "abv": 10.5,
+      "volume_ml": 750
+    },
+    {
+      "id": "reply-pjk-landgeflecht-2021",
+      "name": "Peter Jakob Kühn Landgeflecht Riesling Trocken 2021",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [
+        {
+          "network": "Decanter",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "BestWine24",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "WineCantina",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "vintage": 2021,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 12,
+      "volume_ml": 750
+    },
+    {
+      "id": "reply-pjk-lenchen-gg-2022",
+      "name": "Peter Jakob Kühn Oestrich Lenchen Riesling Trocken GG 2022",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [
+        {
+          "network": "Decanter",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "WineCantina",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "BestWine24",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "vintage": 2022,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 11.5,
+      "volume_ml": 750
+    },
+    {
+      "id": "reply-pjk-sankt-nikolaus-gg-2022",
+      "name": "Peter Jakob Kühn Sankt Nikolaus Riesling Trocken GG 2022",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [
+        {
+          "network": "Decanter",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "WineCantina",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "BestWine24",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "vintage": 2022,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 11.5,
+      "volume_ml": 750
+    },
+    {
+      "id": "reply-pjk-quarzit-2023",
+      "name": "Peter Jakob Kühn Oestrich Quarzit Riesling Trocken 2023",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [
+        {
+          "network": "Decanter",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "WineCantina",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "BestWine24",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "vintage": 2023,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 12,
+      "volume_ml": 750
+    },
+    {
+      "id": "reply-pjk-klosterberg-1g-2022",
+      "name": "Peter Jakob Kühn Oestricher Klosterberg 1G Riesling Trocken 2022",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [
+        {
+          "network": "Decanter",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "WineCantina",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "BestWine24",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "vintage": 2022,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 11.5,
+      "volume_ml": 750
+    },
+    {
+      "id": "reply-pjk-hendelberg-1g-2022",
+      "name": "Peter Jakob Kühn Hallgartener Hendelberg 1G Riesling Trocken 2022",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [
+        {
+          "network": "Decanter",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "WineCantina",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "BestWine24",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "vintage": 2022,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 11.5,
+      "volume_ml": 750
+    },
+    {
+      "id": "reply-pjk-doosberg-gg-2022",
+      "name": "Peter Jakob Kühn Oestrich Doosberg Riesling Trocken GG 2022",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [
+        {
+          "network": "Decanter",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "WineCantina",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "BestWine24",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "vintage": 2022,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 11.5,
+      "volume_ml": 750
+    },
+    {
+      "id": "reply-pjk-alte-reben-2023",
+      "name": "Peter Jakob Kühn Hallgarten Alte Reben Riesling Trocken 2023",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [
+        {
+          "network": "WineCantina",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "Decanter",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "BestWine24",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "vintage": 2023,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 12.5,
+      "volume_ml": 750
+    },
+    {
+      "id": "reply-pjk-fruehernberg-1g-2022",
+      "name": "Peter Jakob Kühn Hallgartener Frühernberg 1G Spätburgunder Trocken 2022",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [
+        {
+          "network": "WineCantina",
+          "checked_at": "2026-12-30"
+        },
+        {
+          "network": "BestWine24",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "vintage": 2022,
+      "color": "Красное",
+      "sugar": "Сухое",
+      "abv": 13,
+      "volume_ml": 750
+    },
+    {
+      "id": "reply-pjk-blanc-de-blancs-sekt-2019",
+      "name": "Peter Jakob Kühn Blanc de Blancs Sekt Brut Nature 2019",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Игристое вино",
+      "chains": [
+        {
+          "network": "BestWine24",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "vintage": 2019,
+      "color": "Белое",
+      "sugar": "Брют",
+      "abv": 12.5,
+      "volume_ml": 750
+    },
+    {
+      "id": "reply-pjk-riesling-sekt-2019",
+      "name": "Peter Jakob Kühn Riesling Sekt Brut Nature 2019",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Игристое вино",
+      "chains": [
+        {
+          "network": "BestWine24",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "vintage": 2019,
+      "color": "Белое",
+      "sugar": "Брют",
+      "abv": 12.5,
+      "volume_ml": 750
+    },
+    {
+      "id": "reply-pjk-blanc-de-noirs-sekt-2019",
+      "name": "Peter Jakob Kühn Spätburgunder Blanc de Noirs Sekt Brut Nature 2019",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Игристое вино",
+      "chains": [
+        {
+          "network": "BestWine24",
+          "checked_at": "2026-12-30"
+        }
+      ],
+      "vintage": 2019,
+      "color": "Белое",
+      "sugar": "Брют",
+      "abv": 12.5,
+      "volume_ml": 750
+    },
+    {
+      "id": "reply-gaia-optimus",
+      "name": "Gaia Wines Optimus",
+      "reply_id": "gaia-2026-10-30",
+      "category": "Вино",
+      "chains": [],
+      "color": "Красное",
+      "sugar": "Сухое",
+      "retail_optional": true
+    },
+    {
+      "id": "reply-gaia-thalassitis",
+      "name": "Gaia Wines Thalassitis",
+      "reply_id": "gaia-2026-10-30",
+      "category": "Вино",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Сухое",
+      "retail_optional": true
+    },
+    {
+      "id": "reply-gaia-assyrtiko-wild-ferment",
+      "name": "Gaia Wines Assyrtiko by Gaia Wild Ferment",
+      "reply_id": "gaia-2026-10-30",
+      "category": "Вино",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Сухое",
+      "retail_optional": true
+    },
+    {
+      "id": "reply-gaia-nychteri",
+      "name": "Gaia Wines Nychteri by Gaia",
+      "reply_id": "gaia-2026-10-30",
+      "category": "Вино",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Сухое",
+      "retail_optional": true
+    },
+    {
+      "id": "reply-gaia-assyrtiko-clay",
+      "name": "Gaia Wines Assyrtiko Clay",
+      "reply_id": "gaia-2026-10-30",
+      "category": "Вино",
+      "chains": [],
+      "color": "Оранжевое",
+      "sugar": "Сухое",
+      "retail_optional": true
+    },
+    {
+      "id": "reply-gaia-thalassitis-cellar-aged",
+      "name": "Gaia Wines Thalassitis Cellar Aged",
+      "reply_id": "gaia-2026-10-30",
+      "category": "Вино",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Сухое",
+      "retail_optional": true
+    },
+    {
+      "id": "reply-gaia-thalassitis-submerged",
+      "name": "Gaia Wines Thalassitis Submerged",
+      "reply_id": "gaia-2026-10-30",
+      "category": "Вино",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Сухое",
+      "retail_optional": true
+    },
+    {
+      "id": "reply-gaia-vinsanto-20-years",
+      "name": "Gaia Wines Vinsanto 20 Years",
+      "reply_id": "gaia-2026-10-30",
+      "category": "Вино",
+      "chains": [],
+      "color": "Белое",
+      "sugar": "Сладкое",
+      "retail_optional": true
+    },
+    {
+      "id": "reply-pjk-weiss-in-weiss-2025",
+      "name": "Peter Jakob Kühn Weiß in Weiß Rheingau Trocken 2025",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [],
+      "vintage": 2025,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 12,
+      "volume_ml": 750,
+      "retail_optional": true
+    },
+    {
+      "id": "reply-pjk-spaetburgunder-rose-2025",
+      "name": "Peter Jakob Kühn Rheingau Spätburgunder Rosé Trocken 2025",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [],
+      "vintage": 2025,
+      "color": "Розовое",
+      "sugar": "Сухое",
+      "abv": 11,
+      "volume_ml": 750,
+      "retail_optional": true
+    },
+    {
+      "id": "reply-pjk-jacobus-2025",
+      "name": "Peter Jakob Kühn Jacobus Riesling Trocken 2025",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [],
+      "vintage": 2025,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 11.5,
+      "volume_ml": 750,
+      "retail_optional": true
+    },
+    {
+      "id": "reply-pjk-jacobus-2024",
+      "name": "Peter Jakob Kühn Jacobus Riesling Trocken 2024",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [],
+      "vintage": 2024,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 11.5,
+      "volume_ml": 750,
+      "retail_optional": true
+    },
+    {
+      "id": "reply-pjk-alte-reben-2025",
+      "name": "Peter Jakob Kühn Hallgarten Alte Reben Riesling Trocken 2025",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [],
+      "vintage": 2025,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 12,
+      "volume_ml": 750,
+      "retail_optional": true
+    },
+    {
+      "id": "reply-pjk-alte-reben-2024",
+      "name": "Peter Jakob Kühn Hallgarten Alte Reben Riesling Trocken 2024",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [],
+      "vintage": 2024,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 11.5,
+      "volume_ml": 750,
+      "retail_optional": true
+    },
+    {
+      "id": "reply-pjk-quarzit-2025",
+      "name": "Peter Jakob Kühn Oestrich Quarzit Riesling Trocken 2025",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [],
+      "vintage": 2025,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 12,
+      "volume_ml": 750,
+      "retail_optional": true
+    },
+    {
+      "id": "reply-pjk-quarzit-2024",
+      "name": "Peter Jakob Kühn Oestrich Quarzit Riesling Trocken 2024",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [],
+      "vintage": 2024,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 11.5,
+      "volume_ml": 750,
+      "retail_optional": true
+    },
+    {
+      "id": "reply-pjk-klosterberg-1g-2024",
+      "name": "Peter Jakob Kühn Oestricher Klosterberg 1G Riesling Trocken 2024",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [],
+      "vintage": 2024,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 11.5,
+      "volume_ml": 750,
+      "retail_optional": true
+    },
+    {
+      "id": "reply-pjk-klosterberg-1g-2023",
+      "name": "Peter Jakob Kühn Oestricher Klosterberg 1G Riesling Trocken 2023",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [],
+      "vintage": 2023,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 12,
+      "volume_ml": 750,
+      "retail_optional": true
+    },
+    {
+      "id": "reply-pjk-hendelberg-1g-2024",
+      "name": "Peter Jakob Kühn Hallgartener Hendelberg 1G Riesling Trocken 2024",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [],
+      "vintage": 2024,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 11.5,
+      "volume_ml": 750,
+      "retail_optional": true
+    },
+    {
+      "id": "reply-pjk-hendelberg-1g-2023",
+      "name": "Peter Jakob Kühn Hallgartener Hendelberg 1G Riesling Trocken 2023",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [],
+      "vintage": 2023,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 12.5,
+      "volume_ml": 750,
+      "retail_optional": true
+    },
+    {
+      "id": "reply-pjk-baiken-1g-2024",
+      "name": "Peter Jakob Kühn Rauenthaler Baiken 1G Riesling Trocken 2024",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [],
+      "vintage": 2024,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 12,
+      "volume_ml": 750,
+      "retail_optional": true
+    },
+    {
+      "id": "reply-pjk-sankt-nikolaus-gg-2024",
+      "name": "Peter Jakob Kühn Sankt Nikolaus Riesling Trocken GG 2024",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [],
+      "vintage": 2024,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 12,
+      "volume_ml": 750,
+      "retail_optional": true
+    },
+    {
+      "id": "reply-pjk-sankt-nikolaus-gg-2023",
+      "name": "Peter Jakob Kühn Sankt Nikolaus Riesling Trocken GG 2023",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [],
+      "vintage": 2023,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 12,
+      "volume_ml": 750,
+      "retail_optional": true
+    },
+    {
+      "id": "reply-pjk-doosberg-gg-2024",
+      "name": "Peter Jakob Kühn Oestrich Doosberg Riesling Trocken GG 2024",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [],
+      "vintage": 2024,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 12.5,
+      "volume_ml": 750,
+      "retail_optional": true
+    },
+    {
+      "id": "reply-pjk-doosberg-gg-2023",
+      "name": "Peter Jakob Kühn Oestrich Doosberg Riesling Trocken GG 2023",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [],
+      "vintage": 2023,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 11.5,
+      "volume_ml": 750,
+      "retail_optional": true
+    },
+    {
+      "id": "reply-pjk-hendelberg-kabinett-2025",
+      "name": "Peter Jakob Kühn Hallgartener Hendelberg Riesling Kabinett 2025",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [],
+      "vintage": 2025,
+      "color": "Белое",
+      "abv": 9.5,
+      "volume_ml": 750,
+      "retail_optional": true,
+      "product_scope": [
+        "Производитель описывает это вино как fruchtsüß (с фруктовой сладостью)."
+      ]
+    },
+    {
+      "id": "reply-pjk-hendelberg-kabinett-2024",
+      "name": "Peter Jakob Kühn Hallgartener Hendelberg Riesling Kabinett 2024",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [],
+      "vintage": 2024,
+      "color": "Белое",
+      "abv": 10,
+      "volume_ml": 750,
+      "retail_optional": true,
+      "product_scope": [
+        "Производитель описывает это вино как fruchtsüß (с фруктовой сладостью)."
+      ]
+    },
+    {
+      "id": "reply-pjk-lenchen-kabinett-2025",
+      "name": "Peter Jakob Kühn Oestrich Lenchen Riesling Kabinett 2025",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [],
+      "vintage": 2025,
+      "color": "Белое",
+      "abv": 9.5,
+      "volume_ml": 750,
+      "retail_optional": true,
+      "product_scope": [
+        "Производитель описывает это вино как fruchtsüß (с фруктовой сладостью)."
+      ]
+    },
+    {
+      "id": "reply-pjk-lenchen-kabinett-2024",
+      "name": "Peter Jakob Kühn Oestrich Lenchen Riesling Kabinett 2024",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [],
+      "vintage": 2024,
+      "color": "Белое",
+      "abv": 9,
+      "volume_ml": 750,
+      "retail_optional": true,
+      "product_scope": [
+        "Производитель описывает это вино как fruchtsüß (с фруктовой сладостью)."
+      ]
+    },
+    {
+      "id": "reply-pjk-lenchen-spaetlese-2025",
+      "name": "Peter Jakob Kühn Oestrich Lenchen Riesling Spätlese 2025",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [],
+      "vintage": 2025,
+      "color": "Белое",
+      "abv": 8,
+      "volume_ml": 750,
+      "retail_optional": true,
+      "product_scope": [
+        "Производитель описывает это вино как fruchtsüß (с фруктовой сладостью)."
+      ]
+    },
+    {
+      "id": "reply-pjk-baiken-auslese-2025",
+      "name": "Peter Jakob Kühn Rauenthaler Baiken Riesling Auslese 2025",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [],
+      "vintage": 2025,
+      "color": "Белое",
+      "abv": 8.5,
+      "volume_ml": 375,
+      "retail_optional": true,
+      "product_scope": [
+        "Производитель описывает это вино как fruchtsüß (с фруктовой сладостью)."
+      ]
+    },
+    {
+      "id": "reply-pjk-lenchen-auslese-2025",
+      "name": "Peter Jakob Kühn Oestrich Lenchen Riesling Auslese 2025",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [],
+      "vintage": 2025,
+      "color": "Белое",
+      "abv": 8.5,
+      "volume_ml": 375,
+      "retail_optional": true,
+      "product_scope": [
+        "Производитель описывает это вино как fruchtsüß (с фруктовой сладостью)."
+      ]
+    },
+    {
+      "id": "reply-pjk-lenchen-auslese-2018",
+      "name": "Peter Jakob Kühn Oestrich Lenchen Riesling Auslese 2018",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [],
+      "vintage": 2018,
+      "color": "Белое",
+      "abv": 7.5,
+      "volume_ml": 375,
+      "retail_optional": true,
+      "product_scope": [
+        "Производитель описывает это вино как fruchtsüß (с фруктовой сладостью)."
+      ]
+    },
+    {
+      "id": "reply-pjk-fruehernberg-1g-2024",
+      "name": "Peter Jakob Kühn Hallgartener Frühernberg 1G Spätburgunder Trocken 2024",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [],
+      "vintage": 2024,
+      "color": "Красное",
+      "sugar": "Сухое",
+      "abv": 12.5,
+      "volume_ml": 750,
+      "retail_optional": true
+    },
+    {
+      "id": "reply-pjk-blanc-de-blancs-sekt-2020",
+      "name": "Peter Jakob Kühn Blanc de Blancs Sekt Brut Nature 2020",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Игристое вино",
+      "chains": [],
+      "vintage": 2020,
+      "color": "Белое",
+      "sugar": "Брют",
+      "abv": 12,
+      "volume_ml": 750,
+      "retail_optional": true
+    },
+    {
+      "id": "reply-pjk-blanc-de-noirs-sekt-2020",
+      "name": "Peter Jakob Kühn Spätburgunder Blanc de Noirs Sekt Brut Nature 2020",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Игристое вино",
+      "chains": [],
+      "vintage": 2020,
+      "color": "Белое",
+      "sugar": "Брют",
+      "abv": 12,
+      "volume_ml": 750,
+      "retail_optional": true
+    },
+    {
+      "id": "reply-pjk-riesling-sekt-2020",
+      "name": "Peter Jakob Kühn Riesling Sekt Brut 2020",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Игристое вино",
+      "chains": [],
+      "vintage": 2020,
+      "color": "Белое",
+      "sugar": "Брют",
+      "abv": 12,
+      "volume_ml": 750,
+      "retail_optional": true
+    },
+    {
+      "id": "reply-pjk-spaetburgunder-2024",
+      "name": "Peter Jakob Kühn Rheingau Spätburgunder Trocken 2024",
+      "reply_id": "pjk-2026-10-26",
+      "category": "Вино",
+      "chains": [],
+      "vintage": 2024,
+      "color": "Красное",
+      "sugar": "Сухое",
+      "abv": 12.5,
+      "volume_ml": 750,
+      "retail_optional": true
+    },
+    {
+      "id": "bfe-contrada-rivella-barbera-superiore",
+      "name": "Contrada Rivella Barbera d’Asti DOCG Superiore",
+      "reply_id": "bosio-2026-12-28",
+      "category": "Вино",
+      "chains": [],
+      "retail_optional": true,
+      "color": "Красное",
+      "sugar": "Сухое",
+      "product_scope": [
+        "Только вина Contrada Rivella, произведённые Bosio Family Estates. Старые розливы винодельни Renato Sobrino отдельно не подтверждены."
+      ]
+    },
+    {
+      "id": "bfe-contrada-rivella-gavi",
+      "name": "Contrada Rivella Gavi DOCG",
+      "reply_id": "bosio-2026-12-28",
+      "category": "Вино",
+      "chains": [],
+      "retail_optional": true,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "product_scope": [
+        "Только вина Contrada Rivella, произведённые Bosio Family Estates. Старые розливы винодельни Renato Sobrino отдельно не подтверждены."
+      ]
+    },
+    {
+      "id": "bfe-contrada-rivella-nizza",
+      "name": "Contrada Rivella Nizza DOCG",
+      "reply_id": "bosio-2026-12-28",
+      "category": "Вино",
+      "chains": [],
+      "retail_optional": true,
+      "color": "Красное",
+      "sugar": "Сухое",
+      "product_scope": [
+        "Только вина Contrada Rivella, произведённые Bosio Family Estates. Старые розливы винодельни Renato Sobrino отдельно не подтверждены."
+      ]
+    },
+    {
+      "id": "bfe-contrada-rivella-moscato-asti",
+      "name": "Contrada Rivella Moscato d’Asti DOCG",
+      "reply_id": "bosio-2026-12-28",
+      "category": "Игристое вино",
+      "chains": [],
+      "retail_optional": true,
+      "color": "Белое",
+      "sugar": "Сладкое",
+      "product_scope": [
+        "Только вина Contrada Rivella, произведённые Bosio Family Estates. Старые розливы винодельни Renato Sobrino отдельно не подтверждены."
+      ]
+    },
+    {
+      "id": "bfe-contrada-rivella-piemonte-sauvignon",
+      "name": "Contrada Rivella Piemonte DOC Sauvignon",
+      "reply_id": "bosio-2026-12-28",
+      "category": "Вино",
+      "chains": [],
+      "retail_optional": true,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "product_scope": [
+        "Только вина Contrada Rivella, произведённые Bosio Family Estates. Старые розливы винодельни Renato Sobrino отдельно не подтверждены."
+      ]
+    },
+    {
+      "id": "bfe-contrada-rivella-ruche",
+      "name": "Contrada Rivella Ruchè di Castagnole Monferrato DOCG",
+      "reply_id": "bosio-2026-12-28",
+      "category": "Вино",
+      "chains": [],
+      "retail_optional": true,
+      "color": "Красное",
+      "sugar": "Сухое",
+      "product_scope": [
+        "Только вина Contrada Rivella, произведённые Bosio Family Estates. Старые розливы винодельни Renato Sobrino отдельно не подтверждены."
+      ]
+    },
+    {
+      "id": "bfe-contrada-rivella-timorasso",
+      "name": "Contrada Rivella Timorasso DOC Colli Tortonesi",
+      "reply_id": "bosio-2026-12-28",
+      "category": "Вино",
+      "chains": [],
+      "retail_optional": true,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "product_scope": [
+        "Только вина Contrada Rivella, произведённые Bosio Family Estates. Старые розливы винодельни Renato Sobrino отдельно не подтверждены."
+      ]
+    },
+    {
+      "id": "bfe-antico-monastero-barbera-dalba-doc",
+      "name": "Antico Monastero Barbera d’Alba DOC",
+      "reply_id": "bosio-2026-12-28",
+      "category": "Вино",
+      "chains": [],
+      "retail_optional": true,
+      "color": "Красное",
+      "sugar": "Сухое",
+      "abv": 14,
+      "product_scope": [
+        "Проверьте изготовителя на этикетке. Эта карточка относится к вину Bosio Family Estates S.r.l."
+      ]
+    },
+    {
+      "id": "bfe-antico-monastero-langhe-chardonnay-doc",
+      "name": "Antico Monastero Langhe Chardonnay DOC",
+      "reply_id": "bosio-2026-12-28",
+      "category": "Вино",
+      "chains": [],
+      "retail_optional": true,
+      "color": "Белое",
+      "sugar": "Сухое",
+      "abv": 13,
+      "product_scope": [
+        "Проверьте изготовителя на этикетке. Эта карточка относится к вину Bosio Family Estates S.r.l."
+      ]
     }
   ]
 }

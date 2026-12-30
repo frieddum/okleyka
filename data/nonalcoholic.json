@@ -303,5 +303,10 @@
   },
   "na-medozaurus-braggot": {
     "abv_max": 0.5
-  }
+  },
+  "na-sh-domashniy-zero": {},
+  "na-buket-chuvashii-pennoe": {
+    "abv_max": 0.5
+  },
+  "na-bud-russia-alcohol-free": {}
 }

@@ -4654,5 +4654,449 @@
     "expected_name": "Santo Stefano Aperini — плодовый напиток 13,5%",
     "network": "Виноград",
     "checked_at": "2026-12-28"
+  },
+  {
+    "record_id": "4898e14079",
+    "expected_name": "Белое вино игристое Asti сладкое Mondoro 7.5% 750мл",
+    "network": "Ароматный Мир",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "e87d8258df",
+    "expected_name": "Вино игристое Mondoro Rose розовое полусладкое 9.5% 750мл",
+    "network": "Ароматный Мир",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "mt-0e709c9d6a",
+    "expected_name": "Вино игристое Martini Prosecco Просекко белое сухое",
+    "network": "Ароматный Мир",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "cbb5d95cc7",
+    "expected_name": "Вино игристое Cinzano Asti белое сладкое 7% 750мл",
+    "network": "Ароматный Мир",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "prk-c2d71332d8",
+    "expected_name": "Вино Mondoro Rose Secco игристое розовое сухое 11.5%, 750мл",
+    "network": "Ароматный Мир",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "ln-809be05faf",
+    "expected_name": "Виски BALLANTINE'S Файнест Шотландский купажированный, 40-43%",
+    "network": "Ароматный Мир",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "prk-94c0d1503d",
+    "expected_name": "Виски Bushmills Ориджинал купажированный 40%",
+    "network": "Ароматный Мир",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "8d9119b292",
+    "expected_name": "Виски Джемесон Ирландский купажированный 40%",
+    "network": "Ароматный Мир",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "dx-2cbe7963e8",
+    "expected_name": "Джин Barrister Dry Gin 40%",
+    "network": "Ароматный Мир",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "prk-4ba45814cb",
+    "expected_name": "Коньяк Courvoisier VS 40%",
+    "network": "Ароматный Мир",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "dx-61c0c9ba17",
+    "expected_name": "Виски Tullamore Dew Ирландский 40%",
+    "network": "Ароматный Мир",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "prk-09007eb317",
+    "expected_name": "Водка Архангельская северная выдержка 40%",
+    "network": "Ароматный Мир",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "1ca93617f9",
+    "expected_name": "Ликер Becherovka 38% 700мл",
+    "network": "Ароматный Мир",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "prk-838ee946aa",
+    "expected_name": "Водка Царская Золотая 40%",
+    "network": "Ароматный Мир",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "sp-df1224066d",
+    "expected_name": "Ром Выдержанный Гавана Клуб Эспесьяль 37,5% 0,7л",
+    "network": "Ароматный Мир",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "sp-75e2428cdc",
+    "expected_name": "Ром Барсело Дорадо Выдержанный 37,5%",
+    "network": "Ароматный Мир",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "1ff62325c4",
+    "expected_name": "Ликер Cointreau 40%",
+    "network": "Ароматный Мир",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "prk-e3461c2838",
+    "expected_name": "Джин Barrister Blue 40%, 700мл",
+    "network": "Ароматный Мир",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "prk-8c97b043c3",
+    "expected_name": "Ликёр Campari десертный 25%",
+    "network": "Ароматный Мир",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "dx-6008630650",
+    "expected_name": "Джин \"Barrister\" Pink, 40%",
+    "network": "Ароматный Мир",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "prk-87995eb6ba",
+    "expected_name": "Виски Teeling Small Batch ирландский купажированный 46%, 700мл",
+    "network": "Ароматный Мир",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "av-009634",
+    "expected_name": "Malibu",
+    "network": "Ароматный Мир",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "f74a408fa7",
+    "expected_name": "Вино 770 Miles Зинфандель красное сухое 750мл",
+    "network": "Лента",
+    "checked_at": "2026-10-25"
+  },
+  {
+    "record_id": "prk-05a4d03b3c",
+    "expected_name": "Вино игристое Mondoro Brut белое брют 12%, 750мл",
+    "network": "Лента",
+    "checked_at": "2026-10-25"
+  },
+  {
+    "record_id": "rfa-debf541288ef",
+    "expected_name": "Асти Martini Asti",
+    "network": "Лента",
+    "checked_at": "2026-10-25"
+  },
+  {
+    "record_id": "mt-0e709c9d6a",
+    "expected_name": "Вино игристое Martini Prosecco Просекко белое сухое",
+    "network": "Лента",
+    "checked_at": "2026-10-25"
+  },
+  {
+    "record_id": "e87d8258df",
+    "expected_name": "Вино игристое Mondoro Rose розовое полусладкое 9.5% 750мл",
+    "network": "Лента",
+    "checked_at": "2026-10-25"
+  },
+  {
+    "record_id": "prk-6e9f8f7031",
+    "expected_name": "Водка Легенда Кремля 40%, 500мл",
+    "network": "Лента",
+    "checked_at": "2026-10-25"
+  },
+  {
+    "record_id": "prk-6af981f587",
+    "expected_name": "Водка Майкопская 40%",
+    "network": "Лента",
+    "checked_at": "2026-10-25"
+  },
+  {
+    "record_id": "vr3-3450d32450",
+    "expected_name": "Водка Белуга Аллюр",
+    "network": "Лента",
+    "checked_at": "2026-10-25"
+  },
+  {
+    "record_id": "rfa-a855fc0c052e",
+    "expected_name": "Водка Danzka Currant",
+    "network": "Лента",
+    "checked_at": "2026-10-25"
+  },
+  {
+    "record_id": "prk-4f417c67e3",
+    "expected_name": "Водка Царская Оригинальная 40%",
+    "network": "Лента",
+    "checked_at": "2026-10-25"
+  },
+  {
+    "record_id": "prk-838ee946aa",
+    "expected_name": "Водка Царская Золотая 40%",
+    "network": "Лента",
+    "checked_at": "2026-10-25"
+  },
+  {
+    "record_id": "mt-b88bb32692",
+    "expected_name": "Водка Danzka Cranraz, 0.7л",
+    "network": "Лента",
+    "checked_at": "2026-10-25"
+  },
+  {
+    "record_id": "prk-d76dbd400a",
+    "expected_name": "Водка Царская Серебряная 40%, 250мл",
+    "network": "Лента",
+    "checked_at": "2026-10-25"
+  },
+  {
+    "record_id": "rfa-9b2ca5cc680e",
+    "expected_name": "Водка Absolut Citron",
+    "network": "Лента",
+    "checked_at": "2026-10-25"
+  },
+  {
+    "record_id": "rfa-e777a55a2008",
+    "expected_name": "Водка Danzka Citrus",
+    "network": "Лента",
+    "checked_at": "2026-10-25"
+  },
+  {
+    "record_id": "vr3-a8cbf60432",
+    "expected_name": "Водка Danzka Grapefruit",
+    "network": "Лента",
+    "checked_at": "2026-10-25"
+  },
+  {
+    "record_id": "prk-e9931b9760",
+    "expected_name": "Водка Polba 40%, 700мл",
+    "network": "Лента",
+    "checked_at": "2026-10-25"
+  },
+  {
+    "record_id": "prk-2b83a80caa",
+    "expected_name": "Водка Русский Стандарт Платинум 40%, 500мл",
+    "network": "Лента",
+    "checked_at": "2026-10-25"
+  },
+  {
+    "record_id": "prk-c975dfdee4",
+    "expected_name": "Ликёр Mozart Chocolate Cream эмульсионный 17%, 500мл",
+    "network": "Лента",
+    "checked_at": "2026-10-25"
+  },
+  {
+    "record_id": "prk-5d798bf1e6",
+    "expected_name": "Джин Green Baboon, 700мл",
+    "network": "Лента",
+    "checked_at": "2026-10-25"
+  },
+  {
+    "record_id": "vr3-063b75bf02",
+    "expected_name": "Ликер Fruto Strawberry",
+    "network": "Перекрёсток",
+    "checked_at": "2026-10-25"
+  },
+  {
+    "record_id": "9d39016b17",
+    "expected_name": "Ликер десертный Jagermeister Orange 33% 700мл",
+    "network": "Перекрёсток",
+    "checked_at": "2026-10-25"
+  },
+  {
+    "record_id": "ad60e05544",
+    "expected_name": "Напиток спиртной Sarti Rosa 14% 0,7л",
+    "network": "Перекрёсток",
+    "checked_at": "2026-10-25"
+  },
+  {
+    "record_id": "rfa-565f41ed71da",
+    "expected_name": "Вино Barefoot Cabernet Sauvignon",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "rfa-642ddad1f18f",
+    "expected_name": "Вино Barefoot Pinot Grigio",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "rfa-494eef69e308",
+    "expected_name": "Вино Barefoot Chardonnay",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "rfa-15762f847ad0",
+    "expected_name": "Вино Louis Jadot Coteaux Bourguignons Blanc 2015",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "rfa-37d2ed489899",
+    "expected_name": "Вино Petra Alto",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "prk-2f251d4609",
+    "expected_name": "Вино игристое Martini Brut белое сухое 11,5%, 750мл",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "8d9119b292",
+    "expected_name": "Виски Джемесон Ирландский купажированный 40%",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "dx-61c0c9ba17",
+    "expected_name": "Виски Tullamore Dew Ирландский 40%",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "prk-94c0d1503d",
+    "expected_name": "Виски Bushmills Ориджинал купажированный 40%",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "rfa-9cb706e68235",
+    "expected_name": "Виски Wild Turkey 101",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "rfa-ba966d38dfb8",
+    "expected_name": "Виски Elijah Craig Small Batch",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "prk-4ba45814cb",
+    "expected_name": "Коньяк Courvoisier VS 40%",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "ln-57516df6ba",
+    "expected_name": "Ром BARCELO Anejo выдержанный 37,5–40%",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "3025a145f7",
+    "expected_name": "Ром Барсело Гран аньехо выдержанный 40% 700мл",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "sp-75e2428cdc",
+    "expected_name": "Ром Барсело Дорадо Выдержанный 37,5%",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "rfa-939cb21ae409",
+    "expected_name": "Водка REYKA Small Batch",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "prk-838ee946aa",
+    "expected_name": "Водка Царская Золотая 40%",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "prk-f7918617db",
+    "expected_name": "Водка Зелёная марка Кедровая особая 40%",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "prk-09007eb317",
+    "expected_name": "Водка Архангельская северная выдержка 40%",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "prk-7dab44d769",
+    "expected_name": "Водка Балчуг 21 век 40%",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "dx-bbde099d6c",
+    "expected_name": "Водка Пять озер Премиум 40%",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "prk-4f417c67e3",
+    "expected_name": "Водка Царская Оригинальная 40%",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "prk-2b83a80caa",
+    "expected_name": "Водка Русский Стандарт Платинум 40%, 500мл",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "rfa-d910bb02938f",
+    "expected_name": "Водка Crystal Head",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "1ff62325c4",
+    "expected_name": "Ликер Cointreau 40%",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "rfa-c34943345b89",
+    "expected_name": "Ром Brugal Anejo",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "rfa-fffaa7119243",
+    "expected_name": "Ром Mount Gay Eclipse",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "prk-4f417c67e3",
+    "expected_name": "Водка Царская Оригинальная 40%",
+    "network": "Ароматный Мир",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "mt-fc3cd035b7",
+    "expected_name": "Ром Brugal 1888, 0.7л",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
   }
 ]

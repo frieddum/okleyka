@@ -16,10 +16,20 @@ assert sum(i['status']=='vegan' for i in niva)==34
 assert all(i['status']=='nonvegan' for i in ragnaud)
 assert len({i['name'].casefold() for i in alpha+niva+ragnaud+cert})==103
 november = alpha + niva + ragnaud + cert + [i for i in loaded if i['reply_id']=='alliance-2026-11-16']
+# Confirmed retail listings for nonvegan drinks do not change their status.
+niva_listed = set("""
+reply-niva-bardeco-cherry-and-chocolate reply-niva-bardeco-creamy reply-niva-bardeco-dubai-chocolate
+reply-niva-bardeco-mango-and-maracuja reply-niva-bardeco-salted-caramel reply-niva-coffee-nd
+""".split())
+assert {i['id'] for i in november if i['status']=='nonvegan' and i['chains']} == niva_listed
 for item in november:
     rid = item['id']
     assert bool(rows[rid][2]) == (rid in d['price_levels'])
-    if item['status'] == 'nonvegan':
+    if rid in niva_listed:
+        assert item['status'] == 'nonvegan' and rows[rid][1] == 'n'
+        assert {c['network'] for c in item['chains']} == {'Алкотека'}
+        assert rows[rid][2] and d['price_levels'][rid]['level'] in range(1, 6)
+    elif item['status'] == 'nonvegan':
         assert not rows[rid][2]
 assert rows['reply-alpha-sauvignon-blanc'][2] and rows['reply-alliance-scotch-terrier-original'][2]
 assert all(rows[k][1]=='n' for k in ('reply-niva-oasis-coffee','reply-niva-coffee-nd','reply-niva-bisquit-chocolate','reply-niva-bisquit-cream','reply-niva-oasis-maracuja'))

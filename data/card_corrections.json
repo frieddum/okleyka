@@ -516,5 +516,17 @@
     "expected_name": "Angostura Orange Bitters",
     "category": "Ликёр",
     "reason": "Match the Decanter category for the identical 100 ml product."
+  },
+  "g-saransk-mordovsky": {
+    "expected_name": "Бальзам Мордовский",
+    "category": "Бальзам"
+  },
+  "bv-product-15865": {
+    "expected_name": "Fuller's Chiswick Bitter (bottles)",
+    "category": "Пиво"
+  },
+  "bv-product-27537": {
+    "expected_name": "TATRATEA 35% Tea Bitter",
+    "category": "Ликёр"
   }
 }
