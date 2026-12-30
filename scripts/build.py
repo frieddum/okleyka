@@ -23,7 +23,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import privacy_guard  # noqa: E402
 import wine_attrs as wa  # noqa: E402
-from producer_rules import RULES, RULE_ALIASES, color_key  # noqa: E402
+from producer_rules import RULES, RULE_ALIASES, color_key, has_product_reply  # noqa: E402
 import merge_cards  # noqa: E402
 from producer_replies import load_replies  # noqa: E402
 from producer_directory import write_pages  # noqa: E402
@@ -515,7 +515,7 @@ def main():
                     filled_from_other += 1
         company = prods.items[rec[5]] if rec[5] >= 0 else None
         rule = RULES.get(RULE_ALIASES.get(company, company))
-        if not rule:
+        if not rule or has_product_reply(rec[0], company, name, assessments[rec[15]]):
             continue
         status = {"v": "vegan", "n": "nonvegan"}[rec[1]]
         new = status
@@ -583,7 +583,8 @@ def main():
         strength_range = re.search(r'(\d+(?:[.,]\d+)?)\s*[-–—]\s*(\d+(?:[.,]\d+)?)\s*%', rec[3])
         if strength_range:
             rec[11] = '–'.join(x.replace(',', '.') for x in strength_range.groups())
-    records, merged_cards = merge_cards.merge(list(groups.values()), assessments)
+    reviewed_na = json.loads((ROOT / "data/nonalcoholic.json").read_text(encoding="utf-8"))
+    records, merged_cards = merge_cards.merge(list(groups.values()), assessments, nonalcoholic=reviewed_na)
     ids = [r[0] for r in records]
     if len(ids) != len(set(ids)):
         fail("совпадение идентификаторов записей")
@@ -614,7 +615,6 @@ def main():
             rec[13] = max(rec[13] or "", checked)
     verified = records
     # Russian beer cards are allowed only in the reviewed alcohol-free subset.
-    reviewed_na = json.loads((ROOT / "data/nonalcoholic.json").read_text(encoding="utf-8"))
     for rec in verified:
         if rec[8] >= 0 and cats.items[rec[8]] == 'Пиво' and rec[6] >= 0 and countries.items[rec[6]] == 'Россия' and rec[0] not in reviewed_na:
             fail(f"Российское пиво публикуется только в справочнике пивоварен, не отдельной карточкой: {rec[0]}")

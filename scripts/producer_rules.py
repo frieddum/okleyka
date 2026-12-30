@@ -94,3 +94,40 @@ RULES = {
 
 def color_key(color):
     return {"Красное": "red", "Белое": "white", "Розовое": "rose"}.get(color)
+
+
+# Later or more specific producer replies take priority over a general colour or range rule.
+# Match the exact product, producer, decision and dated source together.
+PRODUCT_REPLIES = {
+    'bv-product-46771': ('CVNE (Compañia Vitivinícola del Norte de Españá)', 'CVNE Asúa Crianza', 'vegan', '2018-12', 'https://www.barnivore.com/wine/2128/cvne-compa-ia-vitivin-cola-del-norte-de-espa'),
+    'bv-product-46772': ('CVNE (Compañia Vitivinícola del Norte de Españá)', 'Cune Gran Reserva', 'vegan', '2018-12', 'https://www.barnivore.com/wine/2128/cvne-compa-ia-vitivin-cola-del-norte-de-espa'),
+    'bv-product-7498': ('CVNE (Compañia Vitivinícola del Norte de Españá)', 'Cune Reserva', 'vegan', '2018-12', 'https://www.barnivore.com/wine/2128/cvne-compa-ia-vitivin-cola-del-norte-de-espa'),
+    'bv-product-7503': ('CVNE (Compañia Vitivinícola del Norte de Españá)', 'CVNE Imperial Gran Reserva', 'vegan', '2018-12', 'https://www.barnivore.com/wine/2128/cvne-compa-ia-vitivin-cola-del-norte-de-espa'),
+    'bv-product-7502': ('CVNE (Compañia Vitivinícola del Norte de Españá)', 'CVNE Imperial Reserva', 'vegan', '2018-12', 'https://www.barnivore.com/wine/2128/cvne-compa-ia-vitivin-cola-del-norte-de-espa'),
+    'bv-product-7513': ('CVNE (Compañia Vitivinícola del Norte de Españá)', 'CVNE Pagos de Viña Real', 'vegan', '2018-12', 'https://www.barnivore.com/wine/2128/cvne-compa-ia-vitivin-cola-del-norte-de-espa'),
+    'bv-product-46773': ('CVNE (Compañia Vitivinícola del Norte de Españá)', 'CVNE Real de Asúa', 'vegan', '2018-12', 'https://www.barnivore.com/wine/2128/cvne-compa-ia-vitivin-cola-del-norte-de-espa'),
+    'bv-product-25332': ('Porto Dalva', 'Dalva 10 Years Old Dry White Port', 'nonvegan', '2015-11', 'https://www.barnivore.com/wine/4173/porto-dalva'),
+    'bv-product-25333': ('Porto Dalva', 'Dalva 20 Years Old Dry White Port', 'nonvegan', '2015-11', 'https://www.barnivore.com/wine/4173/porto-dalva'),
+    'bv-product-25334': ('Porto Dalva', 'Dalva 40 Years Old Dry White Port', 'nonvegan', '2015-11', 'https://www.barnivore.com/wine/4173/porto-dalva'),
+    'bv-product-25335': ('Porto Dalva', 'Dalva Colheita Port', 'nonvegan', '2015-11', 'https://www.barnivore.com/wine/4173/porto-dalva'),
+    'bv-product-25328': ('Porto Dalva', 'Dalva Dry White Port', 'nonvegan', '2015-11', 'https://www.barnivore.com/wine/4173/porto-dalva'),
+    'bv-product-25331': ('Porto Dalva', 'Dalva Dry White Reserve Port', 'nonvegan', '2015-11', 'https://www.barnivore.com/wine/4173/porto-dalva'),
+    'bv-product-25336': ('Porto Dalva', 'Dalva Golden White 1952 Port', 'nonvegan', '2015-11', 'https://www.barnivore.com/wine/4173/porto-dalva'),
+    'bv-product-25337': ('Porto Dalva', 'Dalva Golden White 1963 Port', 'nonvegan', '2015-11', 'https://www.barnivore.com/wine/4173/porto-dalva'),
+    'bv-product-25338': ('Porto Dalva', 'Dalva Golden White 1971 Port', 'nonvegan', '2015-11', 'https://www.barnivore.com/wine/4173/porto-dalva'),
+    'bv-product-25329': ('Porto Dalva', 'Dalva Rosé Port', 'nonvegan', '2015-11', 'https://www.barnivore.com/wine/4173/porto-dalva'),
+    'bv-product-25325': ('Porto Dalva', 'Dalva Ruby Port', 'nonvegan', '2015-11', 'https://www.barnivore.com/wine/4173/porto-dalva'),
+    'bv-product-25326': ('Porto Dalva', 'Dalva Ruby Reserve Port', 'nonvegan', '2015-11', 'https://www.barnivore.com/wine/4173/porto-dalva'),
+    'bv-product-25324': ('Porto Dalva', 'Dalva Tawny Port', 'nonvegan', '2015-11', 'https://www.barnivore.com/wine/4173/porto-dalva'),
+    'bv-product-25330': ('Porto Dalva', 'Dalva Tawny Reserve Port', 'nonvegan', '2015-11', 'https://www.barnivore.com/wine/4173/porto-dalva'),
+    'bv-product-25327': ('Porto Dalva', 'Dalva White Port', 'nonvegan', '2015-11', 'https://www.barnivore.com/wine/4173/porto-dalva'),
+    'bv-product-54785': ('Santa Julia Winery', 'Santa Julia Brut Rose', 'vegan', '2020-05', 'https://www.barnivore.com/wine/2099/santa-julia-winery'),
+}
+
+
+def has_product_reply(record_id, producer, name, assessment):
+    reply = PRODUCT_REPLIES.get(record_id)
+    if not reply:
+        return False
+    return (reply[:4] == (producer, name, assessment["status"], assessment.get("evidence_date"))
+            and any(ref.get("url") == reply[4] for ref in assessment.get("refs", [])))

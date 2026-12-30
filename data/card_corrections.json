@@ -503,8 +503,8 @@
   },
   "rfa-7f582cd0e2b9": {
     "expected_name": "Сидр Сидр ALSKA passionfruit and apple",
-    "name": "Сидр ALSKA passionfruit and apple",
-    "reason": "Remove repeated product type from the store title."
+    "exclude": true,
+    "reason": "Указана другая страна производства älska. Нужна проверка завода и состава именно этой версии."
   },
   "rfa-04d20050fa30": {
     "expected_name": "Angostura Orange Bitters",
@@ -528,5 +528,680 @@
   "bv-product-27537": {
     "expected_name": "TATRATEA 35% Tea Bitter",
     "category": "Ликёр"
+  },
+  "rfa-8d82ca3de75d": {
+    "expected_name": "Вино Botter, Cabernet, Veneto IGT",
+    "assessment": {
+      "status": "vegan",
+      "reviewed_at": "2026-12-30",
+      "evidence_date": "2017-07",
+      "evidence_date_precision": "month",
+      "rationale": "Винодельня подтвердила веганский статус вина. Barnivore отдельно указывает эту позицию.",
+      "refs": [
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/wine/408/casa-vinicola-botter-carlo-c-s-p-a"
+        },
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/products/36487-botter-cabernet-igt-veneto"
+        }
+      ],
+      "scope": [
+        "Только указанное вино по ответу на эту дату."
+      ],
+      "identity": null,
+      "caveats": []
+    }
+  },
+  "rfa-70c087c3e72e": {
+    "expected_name": "Вино Botter, Chardonnay, Veneto IGT",
+    "assessment": {
+      "status": "vegan",
+      "reviewed_at": "2026-12-30",
+      "evidence_date": "2017-07",
+      "evidence_date_precision": "month",
+      "rationale": "Винодельня подтвердила веганский статус вина. Barnivore отдельно указывает эту позицию.",
+      "refs": [
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/wine/408/casa-vinicola-botter-carlo-c-s-p-a"
+        },
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/products/36489-botter-chardonnay-igt-veneto"
+        }
+      ],
+      "scope": [
+        "Только указанное вино по ответу на эту дату."
+      ],
+      "identity": null,
+      "caveats": []
+    }
+  },
+  "rfa-4c82efc4f0a3": {
+    "expected_name": "Вино Botter, Merlot, Veneto IGT",
+    "assessment": {
+      "status": "vegan",
+      "reviewed_at": "2026-12-30",
+      "evidence_date": "2017-07",
+      "evidence_date_precision": "month",
+      "rationale": "Винодельня подтвердила веганский статус вина. Barnivore отдельно указывает эту позицию.",
+      "refs": [
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/wine/408/casa-vinicola-botter-carlo-c-s-p-a"
+        },
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/products/36490-botter-merlot-igt-veneto"
+        }
+      ],
+      "scope": [
+        "Только указанное вино по ответу на эту дату."
+      ],
+      "identity": null,
+      "caveats": []
+    }
+  },
+  "rfa-6753f34d8e90": {
+    "expected_name": "Вино Botter, Pinot Grigio, Veneto IGT",
+    "assessment": {
+      "status": "vegan",
+      "reviewed_at": "2026-12-30",
+      "evidence_date": "2017-07",
+      "evidence_date_precision": "month",
+      "rationale": "Винодельня подтвердила веганский статус вина. Barnivore отдельно указывает эту позицию.",
+      "refs": [
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/wine/408/casa-vinicola-botter-carlo-c-s-p-a"
+        },
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/products/36491-botter-pinot-grigio-igt-veneto"
+        }
+      ],
+      "scope": [
+        "Только указанное вино по ответу на эту дату."
+      ],
+      "identity": null,
+      "caveats": []
+    }
+  },
+  "rfa-273ba301683d": {
+    "expected_name": "Шампанское Bollinger Rose",
+    "assessment": {
+      "status": "vegan",
+      "reviewed_at": "2026-12-30",
+      "evidence_date": "2026-12",
+      "evidence_date_precision": "month",
+      "rationale": "В декабре 2026 года Bollinger сообщил, что не использует желатин и рыбий клей для осветления шампанского. Barnivore обновил статус на веганский.",
+      "refs": [
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/wine/2066/bollinger-champagne"
+        },
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/products/7011-bollinger-champagnes"
+        }
+      ],
+      "scope": [
+        "Ответ касается текущего производства. В 2013 году дом сообщал о свином желатине. Дата смены технологии не указана, старые розливы требуют отдельной проверки."
+      ],
+      "identity": null,
+      "caveats": []
+    }
+  },
+  "rfa-1ea98a4ad7f6": {
+    "expected_name": "Шампанское Bollinger Rose Brut, gift box",
+    "assessment": {
+      "status": "vegan",
+      "reviewed_at": "2026-12-30",
+      "evidence_date": "2026-12",
+      "evidence_date_precision": "month",
+      "rationale": "В декабре 2026 года Bollinger сообщил, что не использует желатин и рыбий клей для осветления шампанского. Barnivore обновил статус на веганский.",
+      "refs": [
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/wine/2066/bollinger-champagne"
+        },
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/products/7011-bollinger-champagnes"
+        }
+      ],
+      "scope": [
+        "Ответ касается текущего производства. В 2013 году дом сообщал о свином желатине. Дата смены технологии не указана, старые розливы требуют отдельной проверки."
+      ],
+      "identity": null,
+      "caveats": []
+    }
+  },
+  "rfa-642c57cc264b": {
+    "expected_name": "Шампанское Bollinger Special Cuvee Brut",
+    "assessment": {
+      "status": "vegan",
+      "reviewed_at": "2026-12-30",
+      "evidence_date": "2026-12",
+      "evidence_date_precision": "month",
+      "rationale": "В декабре 2026 года Bollinger сообщил, что не использует желатин и рыбий клей для осветления шампанского. Barnivore обновил статус на веганский.",
+      "refs": [
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/wine/2066/bollinger-champagne"
+        },
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/products/7011-bollinger-champagnes"
+        }
+      ],
+      "scope": [
+        "Ответ касается текущего производства. В 2013 году дом сообщал о свином желатине. Дата смены технологии не указана, старые розливы требуют отдельной проверки."
+      ],
+      "identity": null,
+      "caveats": []
+    }
+  },
+  "rfa-338022e0187c": {
+    "expected_name": "Вино Vina Real, Blanco Fermentado en Barrica",
+    "assessment": {
+      "status": "vegan",
+      "reviewed_at": "2026-12-30",
+      "evidence_date": "2012-02",
+      "evidence_date_precision": "month",
+      "rationale": "CVNE сообщил, что не использует животные компоненты при производстве белых вин. Viña Real Fermentado en Barrica отдельно отмечено на Barnivore.",
+      "refs": [
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/wine/2128/cvne-compa-ia-vitivin-cola-del-norte-de-espa"
+        },
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/products/7511-vi-a-real-fermentado-en-barrica"
+        }
+      ],
+      "scope": [
+        "Только белое Viña Real Fermentado en Barrica."
+      ],
+      "identity": null,
+      "caveats": []
+    }
+  },
+  "rfa-97cd54e29b11": {
+    "expected_name": "Вино Susana Balbo Late Harvest Malbec 2012",
+    "exclude": true,
+    "reason": "Письмо о Crios Malbec не охватывает Susana Balbo Late Harvest 2012."
+  },
+  "rfa-9847a1872780": {
+    "expected_name": "Вино Susana Balbo Late Harvest Torrontes 2012",
+    "exclude": true,
+    "reason": "Письмо о Crios Malbec не охватывает Susana Balbo Late Harvest 2012."
+  },
+  "rfa-098bb4996010": {
+    "expected_name": "Шампанское Gruet Cuvee des 3 Blancs Brut",
+    "exclude": true,
+    "reason": "Французское Champagne Gruet и ответ винодельни Gruet из Нью-Мексико относятся к разным производителям."
+  },
+  "rfa-b3fa729cb3f5": {
+    "expected_name": "Шампанское Gruet Rose Brut",
+    "exclude": true,
+    "reason": "Французское Champagne Gruet и ответ винодельни Gruet из Нью-Мексико относятся к разным производителям."
+  },
+  "rfa-ff22064bb9c1": {
+    "expected_name": "Шампанское Gruet Selection Brut",
+    "exclude": true,
+    "reason": "Французское Champagne Gruet и ответ винодельни Gruet из Нью-Мексико относятся к разным производителям."
+  },
+  "rfa-bed20668e687": {
+    "expected_name": "Коньяк Bowen VS",
+    "exclude": true,
+    "reason": "Ответ о виски Bowen’s Spirits не распространяется на французский коньяк Bowen."
+  },
+  "rfa-bcfd7eac7a97": {
+    "expected_name": "Коньяк Bowen VSOP",
+    "exclude": true,
+    "reason": "Ответ о виски Bowen’s Spirits не распространяется на французский коньяк Bowen."
+  },
+  "rfa-0752f32995e9": {
+    "expected_name": "Коньяк Bowen XO",
+    "exclude": true,
+    "reason": "Ответ о виски Bowen’s Spirits не распространяется на французский коньяк Bowen."
+  },
+  "rfa-0171cd0f9639": {
+    "expected_name": "Виски Bulleit Bourbon Frontier",
+    "exclude": true,
+    "reason": "Bulleit не смог подтвердить веганский статус. Отсутствие подтверждения не доказывает применение животных компонентов."
+  },
+  "rfa-82e9048c6256": {
+    "expected_name": "Виски Bulleit Bourbon Frontier",
+    "exclude": true,
+    "reason": "Bulleit не смог подтвердить веганский статус. Отсутствие подтверждения не доказывает применение животных компонентов."
+  },
+  "ln-5de3f904d7": {
+    "expected_name": "Виски BULLEIT Bourbon Frontier зерновой, 45%",
+    "exclude": true,
+    "reason": "Bulleit не смог подтвердить веганский статус. Отсутствие подтверждения не доказывает применение животных компонентов."
+  },
+  "mt-8635e4a036": {
+    "expected_name": "Виски Bulleit Bourbon Frontier, 0.7л",
+    "exclude": true,
+    "reason": "Bulleit не смог подтвердить веганский статус. Отсутствие подтверждения не доказывает применение животных компонентов."
+  },
+  "rfa-8e5cfd79a10c": {
+    "expected_name": "Виски Bulleit Rye 95 Frontier",
+    "exclude": true,
+    "reason": "Bulleit не смог подтвердить веганский статус. Отсутствие подтверждения не доказывает применение животных компонентов."
+  },
+  "4d11a58689": {
+    "expected_name": "Сидр Strongbow 5% 440мл",
+    "exclude": true,
+    "reason": "Нельзя переносить британский ответ Strongbow Original на бельгийский сидр без уточнения версии."
+  },
+  "prk-8c3e4e2aec": {
+    "expected_name": "Джин Green Baboon Citrus 40%, 700мл",
+    "exclude": true,
+    "reason": "Ответ 2021 года называет джин Green Baboon, но не подтверждает состав конкретного ароматизированного варианта."
+  },
+  "dx-ce0f33c51e": {
+    "expected_name": "Джин Green Baboon Citrus 40% 0,5л",
+    "exclude": true,
+    "reason": "Ответ 2021 года называет джин Green Baboon, но не подтверждает состав конкретного ароматизированного варианта."
+  },
+  "mt-e7cb129400": {
+    "expected_name": "Джин Green Baboon Citrus, 0.7л",
+    "exclude": true,
+    "reason": "Ответ 2021 года называет джин Green Baboon, но не подтверждает состав конкретного ароматизированного варианта."
+  },
+  "prk-d29adc050f": {
+    "expected_name": "Джин Green Baboon Банана 37.5%, 500мл",
+    "exclude": true,
+    "reason": "Ответ 2021 года называет джин Green Baboon, но не подтверждает состав конкретного ароматизированного варианта."
+  },
+  "prk-040833e6d2": {
+    "expected_name": "Джин Green Baboon Пинк 40%, 700мл",
+    "exclude": true,
+    "reason": "Ответ 2021 года называет джин Green Baboon, но не подтверждает состав конкретного ароматизированного варианта."
+  },
+  "ln-929a8e2abd": {
+    "expected_name": "Джин GREEN BABOON Пинк 40%",
+    "exclude": true,
+    "reason": "Ответ 2021 года называет джин Green Baboon, но не подтверждает состав конкретного ароматизированного варианта."
+  },
+  "mt-dff31f456f": {
+    "expected_name": "Джин Green Baboon Pink, 0.7л",
+    "exclude": true,
+    "reason": "Ответ 2021 года называет джин Green Baboon, но не подтверждает состав конкретного ароматизированного варианта."
+  },
+  "b01573e112": {
+    "expected_name": "Джин GREEN BABOON Цитрус 40% 0.7L",
+    "exclude": true,
+    "reason": "Ответ 2021 года называет джин Green Baboon, но не подтверждает состав конкретного ароматизированного варианта."
+  },
+  "ln-0bd7c5f519": {
+    "expected_name": "Джин GREEN BABOON Цитрус 40%",
+    "exclude": true,
+    "reason": "Ответ 2021 года называет джин Green Baboon, но не подтверждает состав конкретного ароматизированного варианта."
+  },
+  "rfa-01277202f1a0": {
+    "expected_name": "Джин Portobello Road Celebrated Butter",
+    "assessment": {
+      "status": "nonvegan",
+      "reviewed_at": "2026-12-30",
+      "evidence_date": "2020-01",
+      "evidence_date_precision": "month",
+      "rationale": "Винокурня сообщает, что Celebrated Butter Gin повторно перегоняют с несолёным сливочным маслом.",
+      "refs": [
+        {
+          "type": "manufacturer",
+          "url": "https://portobelloroaddistillery.com/blogs/news/2019-round-up"
+        }
+      ],
+      "scope": [
+        "Только Portobello Road Celebrated Butter Gin."
+      ],
+      "identity": null,
+      "caveats": []
+    }
+  },
+  "ln-2176eca41d": {
+    "expected_name": "Вино PORTOBELLO Пино Гриджио Делле Венеция сортовое ординарное белое сухое",
+    "exclude": true,
+    "reason": "Итальянское вино Portobello Pinot Grigio ошибочно привязано к ответу британской джиновой компании Leelex."
+  },
+  "rfa-edd412280ad5": {
+    "expected_name": "Matsui Umeshu",
+    "exclude": true,
+    "reason": "Ответ Matsui прямо касается виски. Перенос на Umeshu не обоснован."
+  },
+  "rfa-b04eea0565ed": {
+    "expected_name": "Мескаль Casamigos",
+    "exclude": true,
+    "reason": "Подтверждена текила Casamigos. В тексте ответа нет мескаля."
+  },
+  "f1bd477fc3": {
+    "expected_name": "Вино Tomaiolo Orvieto Classico белое сухое 12.5% 750мл",
+    "exclude": true,
+    "reason": "Ответы Castellani только про Cacciata Chianti Classico Riserva и Nova Fase Sangiovese. Для Tomaiolo Orvieto в источнике нет подтверждения."
+  },
+  "rfa-4066cb266036": {
+    "expected_name": "Вино Banrock Station, Cabernet Sauvignon",
+    "exclude": true,
+    "reason": "В 2021 Hardy’s сообщила о переходе Banrock Station на веганское производство. В 2022 на этикетке подтверждён Sauvignon Blanc, не Cabernet Sauvignon."
+  },
+  "96291b39e7": {
+    "expected_name": "Вино Simonsig Cabernet Sauvignon-Shiraz красное сухое, 0.75л",
+    "exclude": true,
+    "reason": "В 2018 Simonsig планировала перейти на растительную оклейку красных вин с урожая 2018. У этой карточки нет года, для красных нужно подтверждение перехода."
+  },
+  "mt-818d0b7e42": {
+    "expected_name": "Вино Simonsig Cabernet Sauvignon-Shiraz красное сухое, 0.75л",
+    "exclude": true,
+    "reason": "В 2018 Simonsig планировала перейти на растительную оклейку красных вин с урожая 2018. У этой карточки нет года, для красных нужно подтверждение перехода."
+  },
+  "rfa-cb1c85ccfd09": {
+    "expected_name": "Вермут Tosti Vermouth di Torino Taurinorum Superiore",
+    "exclude": true,
+    "reason": "Письмо Tosti описывает один продукт с винной основой из Венето. В каталоге Barnivore у позиции Vegan, но в самом ответе нет упоминания этой линейки. Перенос на Asti и вермут требует отдельного подтверждения."
+  },
+  "c02611f9db": {
+    "expected_name": "Белое вино игристое Asti сладкое Tosti 7% 750мл",
+    "exclude": true,
+    "reason": "Письмо Tosti описывает один продукт с винной основой из Венето. В каталоге Barnivore у позиции Vegan, но в самом ответе нет упоминания этой линейки. Перенос на Asti и вермут требует отдельного подтверждения."
+  },
+  "c456f95cee": {
+    "expected_name": "Вино игристое Tosti Asti DOCG белое сладкое, 750мл",
+    "exclude": true,
+    "reason": "Письмо Tosti описывает один продукт с винной основой из Венето. В каталоге Barnivore у позиции Vegan, но в самом ответе нет упоминания этой линейки. Перенос на Asti и вермут требует отдельного подтверждения."
+  },
+  "prk-26977f2e7d": {
+    "expected_name": "Вино игристое Tosti Asti DOCG белое сладкое, 750мл",
+    "exclude": true,
+    "reason": "Письмо Tosti описывает один продукт с винной основой из Венето. В каталоге Barnivore у позиции Vegan, но в самом ответе нет упоминания этой линейки. Перенос на Asti и вермут требует отдельного подтверждения."
+  },
+  "rfa-c17ea7a3ab53": {
+    "expected_name": "Вино Castro Ventosa El Castro De Valtuille Mencia Joven Red Dry",
+    "exclude": true,
+    "reason": "Источником указан американский импортёр Boutique Wine Collection. В его списке общая серия Castro Ventosa, точная экспортная версия для России не установлена."
+  },
+  "rfa-d39057bbd81f": {
+    "expected_name": "Вино Jean-Marc Brocard Petit Chablis",
+    "exclude": true,
+    "reason": "В декабре 2020 для Petit Chablis подтверждён урожай 2019. В карточке урожай не указан. Привязка только к точному урожаю"
+  },
+  "rfa-ed0f1d02b653": {
+    "expected_name": "Игристое вино Covides, Ferriol Brut, Cava DO",
+    "assessment": {
+      "status": "vegan",
+      "reviewed_at": "2026-12-30",
+      "evidence_date": "2024-01",
+      "evidence_date_precision": "month",
+      "rationale": "Импортёр Olé & Obrigado включил Ferriol Cava Brut в список веганских вин.",
+      "refs": [
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/wine/9488/ole-obrigado-wine-spirits"
+        }
+      ],
+      "scope": [
+        "Только Ferriol Cava Brut из списка импортёра."
+      ],
+      "identity": null,
+      "caveats": []
+    },
+    "producer": "Covides"
+  },
+  "rfa-e07eefd55f1b": {
+    "expected_name": "Пиво Adnams Ghost Ship",
+    "exclude": true,
+    "reason": "Для алкогольного Ghost Ship различается технология для бочек и бутылок. В прежней записи нет нужного уточнения."
+  },
+  "rfa-9127cb4cf271": {
+    "expected_name": "Сидр Alska Nordic Berries Cider",
+    "exclude": true,
+    "reason": "Указана другая страна производства älska. Нужна проверка завода и состава именно этой версии."
+  },
+  "070ccfb523": {
+    "expected_name": "Сидр Alska фруктовый Клубника-лайм 4% 440мл",
+    "exclude": true,
+    "reason": "Указана другая страна производства älska. Нужна проверка завода и состава именно этой версии."
+  },
+  "b6ccc292a3": {
+    "expected_name": "Сидр Alska фруктовый Лесные ягоды 4% 440мл",
+    "exclude": true,
+    "reason": "Указана другая страна производства älska. Нужна проверка завода и состава именно этой версии."
+  },
+  "ln-b5d78f1f0d": {
+    "expected_name": "Сидр ALSKA фруктовый со вкусом клубники и лайма 4,0%",
+    "exclude": true,
+    "reason": "Указана другая страна производства älska. Нужна проверка завода и состава именно этой версии."
+  },
+  "ln-706747f214": {
+    "expected_name": "Сидр ALSKA фруктовый со вкусом лесных ягод 4,0%",
+    "exclude": true,
+    "reason": "Указана другая страна производства älska. Нужна проверка завода и состава именно этой версии."
+  },
+  "ln-d0a8a22912": {
+    "expected_name": "Сидр фруктовый ALSKA со вкусом яблока и маракуйи 4%",
+    "exclude": true,
+    "reason": "Указана другая страна производства älska. Нужна проверка завода и состава именно этой версии."
+  },
+  "rfa-d0ada068fcb7": {
+    "expected_name": "Пиво Peroni Nastro Azzurro",
+    "producer": "Asahi UK Ltd",
+    "assessment": {
+      "status": "vegan",
+      "reviewed_at": "2026-10-24",
+      "evidence_date": "2023-12",
+      "evidence_date_precision": null,
+      "rationale": "Письмо Asahi прямо расширяет подтверждение на всё пиво, сваренное на Birra Peroni, а не только проданное в UK. РФ сообщает Италию.",
+      "scope": [
+        "Peroni Nastro Azzurro из Италии; письмо Peroni 2026 лишь сообщает об отсутствии сертификата и не заявляет животные ингредиенты."
+      ],
+      "identity": "Точный SKU не подтверждён; ограничения идентичности и применимости приведены в основании и исключениях.",
+      "packaging": "Упаковка отдельно не проверена.",
+      "caveats": [
+        "Вывод по сохранённому тексту производителя на указанную дату; не гарантия текущей рецептуры, всех будущих партий или exact-SKU/EAN. Плашка Barnivore не использована.",
+        "Дата относится к историческому подтверждению; отсутствие свежего письма не означает сохранения либо изменения рецептуры.",
+        "Отсутствие сертификации в обновлении 2026-07 не является доказательством невеганского состава. Последнее содержательное подтверждение пригодности процесса датировано 2023-12."
+      ],
+      "refs": [
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/beer/1503/asahi-uk-ltd"
+        },
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/beer/716/peroni-brewery"
+        }
+      ]
+    }
+  },
+  "prk-b09791b152": {
+    "expected_name": "Водка Grey Goose 40%, 700мл",
+    "producer": "Grey Goose Vodka",
+    "country": "Франция"
+  },
+  "bv-product-51788": {
+    "expected_name": "Adnams Southwold Bitter (cask, cans, bottle)",
+    "category": "Пиво"
+  },
+  "bv-product-51768": {
+    "expected_name": "Adnams Southwold Bitter (keg)",
+    "category": "Пиво"
+  },
+  "bv-product-66053": {
+    "expected_name": "Scrappy's Bitters 10th Anniversary Blend",
+    "category": "Крепкий алкоголь"
+  },
+  "bv-product-9013": {
+    "expected_name": "Scrappy's Bitters Aromatic Bitters",
+    "category": "Крепкий алкоголь"
+  },
+  "bv-product-66052": {
+    "expected_name": "Scrappy's Bitters Black Lemon Bitters",
+    "category": "Крепкий алкоголь"
+  },
+  "bv-product-9009": {
+    "expected_name": "Scrappy's Bitters Cardamom Bitters",
+    "category": "Крепкий алкоголь"
+  },
+  "bv-product-9010": {
+    "expected_name": "Scrappy's Bitters Celery Bitters",
+    "category": "Крепкий алкоголь"
+  },
+  "bv-product-66049": {
+    "expected_name": "Scrappy's Bitters Fire Tincture",
+    "category": "Крепкий алкоголь"
+  },
+  "bv-product-9012": {
+    "expected_name": "Scrappy's Bitters Lime Bitters",
+    "category": "Крепкий алкоголь"
+  },
+  "bv-product-66056": {
+    "expected_name": "Scrappy's Bitters Northwest Alpine",
+    "category": "Крепкий алкоголь"
+  },
+  "bv-product-9008": {
+    "expected_name": "Scrappy's Bitters Orange Bitters",
+    "category": "Крепкий алкоголь"
+  },
+  "bv-product-66051": {
+    "expected_name": "Scrappy's Bitters Orleans Bitters",
+    "category": "Крепкий алкоголь"
+  },
+  "bv-product-66054": {
+    "expected_name": "Scrappy's Bitters Polite Amor",
+    "category": "Крепкий алкоголь"
+  },
+  "bv-product-66050": {
+    "expected_name": "Scrappy's Bitters Seville Orange Bitters",
+    "category": "Крепкий алкоголь"
+  },
+  "bv-product-66055": {
+    "expected_name": "Scrappy's Bitters Spice Plantation",
+    "category": "Крепкий алкоголь"
+  },
+  "bv-product-8147": {
+    "expected_name": "The Bitter Truth Apricot Liqueur",
+    "category": "Ликёр"
+  },
+  "bv-product-8149": {
+    "expected_name": "The Bitter Truth Elderflower Liqueur",
+    "category": "Ликёр"
+  },
+  "bv-product-8153": {
+    "expected_name": "The Bitter Truth Pink Gin",
+    "category": "Джин"
+  },
+  "bv-product-40167": {
+    "expected_name": "Guinness Extra Stout",
+    "assessment": {
+      "status": "vegan",
+      "reviewed_at": "2026-12-30",
+      "evidence_date": "2022-01",
+      "evidence_date_precision": "month",
+      "rationale": "По ответу пивоварни и перечню Barnivore этот сорт подходит веганам.",
+      "scope": [
+        "Ответ относится к указанной пивоварне. Выпуски по лицензии в других странах проверяются отдельно.",
+        "Также под названием Guinness Original XX. Подтверждение относится к ирландскому производству."
+      ],
+      "identity": null,
+      "packaging": null,
+      "caveats": [],
+      "refs": [
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/beer/26/guinness"
+        },
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/products/40167-guinness-extra-stout"
+        },
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/products/52519-guinness-original-xx"
+        }
+      ]
+    }
+  },
+  "rfa-265b16b2beb0": {
+    "expected_name": "Вино Le Petit Haut Lafitte, Pessac-Leognan, AOC",
+    "assessment": {
+      "status": "vegan",
+      "reviewed_at": "2026-12-30",
+      "evidence_date": "2025-05",
+      "evidence_date_precision": "month",
+      "rationale": "Винодельня подтвердила веганский статус вина. Barnivore отдельно указывает эту позицию.",
+      "refs": [
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/wine/9876/ch-teau-smith-haut-lafitte"
+        },
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/products/68197-le-petit-smith-haut-lafitte-rouge"
+        }
+      ],
+      "scope": [
+        "Только красное Le Petit Haut Lafitte."
+      ],
+      "identity": null,
+      "caveats": []
+    }
+  },
+  "mt-56c730d4b7": {
+    "expected_name": "Ликер Mozart White Chocolate, 0.5л",
+    "producer": "Mozart Liqueur"
+  },
+  "26614bf180": {
+    "expected_name": "Ликер Моцарт Chocolate White 15% 500мл",
+    "producer": "Mozart Liqueur"
+  },
+  "088a65cc01": {
+    "expected_name": "Ликер Моцарт Белый шоколад клубника 15% 500мл",
+    "producer": "Mozart Liqueur"
+  },
+  "prk-7abeb22a96": {
+    "expected_name": "Ликёр Mozart Уайт Чоколат Крем Стробери 15%, 500мл",
+    "producer": "Mozart Liqueur"
+  },
+  "rfa-7933095c2af2": {
+    "expected_name": "Mozart White Chocolate Cream Strawberry",
+    "producer": "Mozart Liqueur"
+  },
+  "mt-4c3a4097b9": {
+    "expected_name": "Ликер Mozart Chocolate Cream, 0.5л",
+    "producer": "Mozart Liqueur"
+  },
+  "prk-c975dfdee4": {
+    "expected_name": "Ликёр Mozart Chocolate Cream эмульсионный 17%, 500мл",
+    "producer": "Mozart Liqueur"
+  },
+  "rfa-5fedd8fe07be": {
+    "expected_name": "Шампанское Bollinger Special Cuvee",
+    "assessment": {
+      "status": "vegan",
+      "reviewed_at": "2026-12-30",
+      "evidence_date": "2026-12",
+      "evidence_date_precision": "month",
+      "rationale": "В декабре 2026 года Bollinger сообщил, что не использует желатин и рыбий клей для осветления шампанского. Barnivore обновил статус на веганский.",
+      "refs": [
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/wine/2066/bollinger-champagne"
+        },
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/products/7011-bollinger-champagnes"
+        }
+      ],
+      "scope": [
+        "Ответ касается текущего производства. В 2013 году дом сообщал о свином желатине. Дата смены технологии не указана, старые розливы требуют отдельной проверки."
+      ],
+      "identity": null,
+      "caveats": []
+    }
   }
 }

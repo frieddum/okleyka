@@ -18,7 +18,14 @@ network = meta['networks'].index('Азбука вкуса')
 av = {rid: r for rid, r in rows.items() if network in r[2]}
 new = read('data/azbuka_additions.json')['items']
 vlabel_av = {item['id'] for item in read('data/vlabel_additions.json')['items'] if any(chain['network'] == 'Азбука вкуса' for chain in item['chains'])}
-assert len(set(av) - vlabel_av) == 324 and len(new) == 124
+# Three ciders have no evidence for the retail market in question.
+# Both Paulaner records already had AV. The two Singha package entries share one AV link.
+on_hold = {'4d11a58689', 'rfa-7f582cd0e2b9', 'b6ccc292a3'}
+assert not on_hold.intersection(rows)
+assert all(read('data/card_corrections.json')[k].get('exclude') for k in on_hold)
+assert data['aliases']['rfa-d64356480df2'] == '0079a10ca9' and '0079a10ca9' in av
+assert data['aliases']['rfa-59caa49a4fed'] == 'ln-ec5e0f735a' and 'ln-ec5e0f735a' in av
+assert len(set(av) - vlabel_av) == 320 and len(new) == 124
 assert vlabel_av <= set(av)
 # Every AV wine, including linked pre-existing cards, has complete attributes.
 for row in av.values():

@@ -21,6 +21,17 @@ all_ids=set(rows)|{r[0] for r in archive['records']}
 aliases=data['aliases']
 direct_ids={i['id'] for i in read('data/producer_replies.json')['items']}
 assert len(rows)==len(data['records'])
+# Strength is sometimes missing on the regular listing. It must not swallow a zero variant.
+for regular, low in [('bv-product-59784','bv-product-56739'), ('mt-52cade7100','7eacf7fe73')]:
+    assert regular in rows and low in rows
+    assert regular not in data['nonalcoholic'] and low in data['nonalcoholic']
+assert data['price_levels']['mt-52cade7100']['scale'] == 'beer'
+assert data['price_levels']['7eacf7fe73']['scale'] == 'na_beer'
+for alias in ('9bbb8913e6','prk-e4d8feeb6f','rfa-0b54e6394a1b','rfa-356c2cb017c0','kb-3cd5530858','sp-9829351b67'):
+    assert aliases[alias]=='c7c5c81e44'
+assert rows['rfa-01277202f1a0'][1] == rows['g-henhouse-10th-anniversary-oyster-stout'][1] == 'n'
+for k, status, date in [('bv-product-7502','v','2018-12'),('bv-product-25327','n','2015-11'),('bv-product-54785','v','2020-05')]:
+    assert rows[k][1] == status and data['assessments'][rows[k][15]]['evidence_date'] == date
 for old,new in aliases.items():
     assert old not in rows and new in all_ids and new not in aliases
 for r in rows.values():

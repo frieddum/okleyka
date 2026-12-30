@@ -216,12 +216,6 @@
     "checked_at": "2026-10-26"
   },
   {
-    "record_id": "4d11a58689",
-    "expected_name": "Сидр Strongbow 5% 440мл",
-    "network": "Азбука вкуса",
-    "checked_at": "2026-10-26"
-  },
-  {
     "record_id": "5b99079af3",
     "expected_name": "Пиво Битбургер светлое фильтрованное непастеризованное 4.8% 500мл",
     "network": "Азбука вкуса",
@@ -272,12 +266,6 @@
   {
     "record_id": "b19fda8d40",
     "expected_name": "Пиво Weihenstephaner Hefeweissbier светлое нефильтрованное 5.4% 500мл",
-    "network": "Азбука вкуса",
-    "checked_at": "2026-10-26"
-  },
-  {
-    "record_id": "b6ccc292a3",
-    "expected_name": "Сидр Alska фруктовый Лесные ягоды 4% 440мл",
     "network": "Азбука вкуса",
     "checked_at": "2026-10-26"
   },
@@ -890,12 +878,6 @@
   {
     "record_id": "rfa-78f3b00f87f4",
     "expected_name": "Пиво Hofbräu Münchner Weisse",
-    "network": "Азбука вкуса",
-    "checked_at": "2026-10-26"
-  },
-  {
-    "record_id": "rfa-7f582cd0e2b9",
-    "expected_name": "Сидр ALSKA passionfruit and apple",
     "network": "Азбука вкуса",
     "checked_at": "2026-10-26"
   },
@@ -1800,12 +1782,6 @@
     "checked_at": "2026-10-29"
   },
   {
-    "record_id": "prk-040833e6d2",
-    "expected_name": "Джин Green Baboon Пинк 40%, 700мл",
-    "network": "МАГНУМ-Винотека",
-    "checked_at": "2026-10-29"
-  },
-  {
     "record_id": "prk-09007eb317",
     "expected_name": "Водка Архангельская северная выдержка 40%",
     "network": "МАГНУМ-Винотека",
@@ -1874,12 +1850,6 @@
   {
     "record_id": "prk-83fc2ab8b6",
     "expected_name": "Виски Glenfiddich 12-летний шотландский односолодовый 40%",
-    "network": "МАГНУМ-Винотека",
-    "checked_at": "2026-10-29"
-  },
-  {
-    "record_id": "prk-8c3e4e2aec",
-    "expected_name": "Джин Green Baboon Citrus 40%",
     "network": "МАГНУМ-Винотека",
     "checked_at": "2026-10-29"
   },
@@ -2024,12 +1994,6 @@
   {
     "record_id": "reply-tat-kupava-myagkaya",
     "expected_name": "Купава Мягкая",
-    "network": "МАГНУМ-Винотека",
-    "checked_at": "2026-10-29"
-  },
-  {
-    "record_id": "rfa-0752f32995e9",
-    "expected_name": "Коньяк Bowen XO",
     "network": "МАГНУМ-Винотека",
     "checked_at": "2026-10-29"
   },
@@ -2466,18 +2430,6 @@
     "checked_at": "2026-10-29"
   },
   {
-    "record_id": "rfa-bcfd7eac7a97",
-    "expected_name": "Коньяк Bowen VSOP",
-    "network": "МАГНУМ-Винотека",
-    "checked_at": "2026-10-29"
-  },
-  {
-    "record_id": "rfa-bed20668e687",
-    "expected_name": "Коньяк Bowen VS",
-    "network": "МАГНУМ-Винотека",
-    "checked_at": "2026-10-29"
-  },
-  {
     "record_id": "rfa-c349617f63ab",
     "expected_name": "Виски Caol Ila, 12 летней выдержки",
     "network": "МАГНУМ-Винотека",
@@ -2792,12 +2744,6 @@
   {
     "record_id": "94bc4d3fb1",
     "expected_name": "Вино Torres San Valentin белое полусухое 11% 750мл",
-    "network": "МАГНУМ-Винотека",
-    "checked_at": "2026-10-29"
-  },
-  {
-    "record_id": "c02611f9db",
-    "expected_name": "Белое вино игристое Asti сладкое Tosti 7% 750мл",
     "network": "МАГНУМ-Винотека",
     "checked_at": "2026-10-29"
   },
@@ -5096,6 +5042,72 @@
   {
     "record_id": "mt-fc3cd035b7",
     "expected_name": "Ром Brugal 1888, 0.7л",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "vr3-400fe2e358",
+    "expected_name": "Ром Bacardi Reserva 8 years",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "rfa-003ad978e43c",
+    "expected_name": "Виски The Hakushu 12 Years Old",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "rfa-b1b892543e18",
+    "expected_name": "Виски The Hakushu 18 Years Old",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "prk-7472e24cc0",
+    "expected_name": "Виски Dewar's Special Reserve 12 лет 40%, 700мл",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "8a681c71b7",
+    "expected_name": "Виски Dewars шотландский купажированный Дюарс 15 лет 40% 750мл",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "2d6f00137e",
+    "expected_name": "Виски Dewars French Smooth 8 лет 40% 700мл",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "kb-24c367f972",
+    "expected_name": "Виски Дюарс Португиз Смуз купажированный 8 лет 40%, 700мл",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "av-232768",
+    "expected_name": "Jack Daniel's Gentleman Jack Rare Tennessee",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "av-233352",
+    "expected_name": "Jack Daniel's Tennessee Single Barrel",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "av-262702",
+    "expected_name": "Balvenie Speyside Single Malt Caribbean Cask 14 YO",
+    "network": "Decanter",
+    "checked_at": "2026-12-30"
+  },
+  {
+    "record_id": "kb-8a00f1e860",
+    "expected_name": "Напиток спиртной Текила Патрон Репосадо 40%, 750мл",
     "network": "Decanter",
     "checked_at": "2026-12-30"
   }

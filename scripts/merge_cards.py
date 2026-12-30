@@ -106,7 +106,7 @@ def company_key(rec, assessments):
     return rec[5] if rec[5] is not None and rec[5] >= 0 else None
 
 
-def merge(records, assessments, threshold=0.82):
+def merge(records, assessments, threshold=0.82, nonalcoholic=()):
     """records: список записей формата verified.json. Возвращает (новый список, сколько объединено)."""
     LOG.clear()
     ALIASES.clear()
@@ -120,7 +120,7 @@ def merge(records, assessments, threshold=0.82):
         style = ()
         if re.search(r'\b(?:cider|сидр)\b', r[3], re.I):
             style = tuple(sorted(set(re.findall(r'\b(?:dry|sweet|medium|brut)\b', r[3].lower()))))
-        buckets[(ck, r[8], r[1], r[12], r[16], r[17], style)].append(i)
+        buckets[(ck, r[0] in nonalcoholic, r[8], r[1], r[12], r[16], r[17], style)].append(i)
     parent = list(range(len(records)))
     strengths = [{v for v in (strength(r),) if v is not None} for r in records]
 
