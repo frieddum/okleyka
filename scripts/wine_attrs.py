@@ -6,7 +6,7 @@
 """
 import re
 
-ROSE = r"розов\w*|розе|rosé|rose|rosato|rosado|pink|blush|ramato|white zinfandel|chiaretto|cerasuolo|clairet|ros[eé] de"
+ROSE = r"розов\w*|розе|\bros[ée]a?\b|rosato|rosado|pink|blush|ramato|white zinfandel|chiaretto|cerasuolo|clairet|\bros[eé] de\b"
 ORANGE = r"оранж\w*|orange wine|vin orange|ramato"
 RED = r"красн\w*|кр\.|rosso|rouge|tinto|negre|\bred\b|rot\b|blauer|noir\b"
 WHITE = r"бел(?:ое|ый|ая|ые)|бел\.|bianco|blanc\b|blanco|branco|\bwhite\b|weiss\w*|weiß\w*|blanc de blancs"
@@ -33,7 +33,7 @@ SUGAR = [
     ("Брют", r"экстра брют|extra brut|brut nature|брют натюр|pas dos[eé]|dosage z[ée]ro|zero dosage|брют|brut"),
     ("Полусухое", r"полусух\w*|п/сух\w*|semi[- ]?dry|demi[- ]?sec|halbtrocken|abboccato|semi[- ]?seco|off[- ]dry|feinherb"),
     ("Полусладкое", r"полуслад\w*|п/сл\w*|semi[- ]?sweet|semi[- ]?dolce|amabile|semidulce|semi[- ]?doux|moelleux"),
-    ("Сладкое", r"слад(?:кое|кий|кая)|сл\.|\bsweet\b|dolce|\bdoux\b|dulce|s[uü][sß]|dessert|десертн\w*|"
+    ("Сладкое", r"слад(?:кое|кий|кая)|сл\.|\bsweet\b|\bdolce\b|\bdoux\b|dulce|s[uü][sß]|dessert|десертн\w*|"
                 r"late harvest|auslese|beerenauslese|eiswein|ice ?wine|sauternes|сотерн|tokaji asz|moscato d.asti|"
                 r"asti\b|асти\b|passito|vin santo|pedro xim[eé]nez|cream sherry|recioto"),
     ("Сухое", r"сух(?:ое|ой|ая|ие)|сух\.|\bdry\b|\bsec\b|\bsecco\b|\bseco\b|trocken|\bextra dry\b|экстра драй"),

@@ -125,12 +125,6 @@
     "volume_ml": 750,
     "observed_at": "2026-10-26"
   },
-  "rfa-c1fa80f08029": {
-    "level": 3,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
   "rfa-417a1e465d6d": {
     "level": 3,
     "scale": "wine",
@@ -197,12 +191,6 @@
     "volume_ml": 750,
     "observed_at": "2026-10-26"
   },
-  "vr-a02f640c7d": {
-    "level": 4,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
   "prk-2f251d4609": {
     "level": 3,
     "scale": "sparkling",
@@ -215,12 +203,6 @@
     "volume_ml": 750,
     "observed_at": "2026-10-26"
   },
-  "178e858754": {
-    "level": 3,
-    "scale": "sparkling",
-    "volume_ml": 750,
-    "observed_at": "2026-10-24"
-  },
   "rfa-ff2771c02a8c": {
     "level": 5,
     "scale": "sparkling",
@@ -232,12 +214,6 @@
     "scale": "sparkling",
     "volume_ml": 750,
     "observed_at": "2026-10-24"
-  },
-  "rfa-fb02c07a9de8": {
-    "level": 2,
-    "scale": "liqueur",
-    "volume_ml": 700,
-    "observed_at": "2026-10-26"
   },
   "ln-809be05faf": {
     "level": 3,
@@ -1505,12 +1481,6 @@
     "volume_ml": 750,
     "observed_at": "2026-10-26"
   },
-  "rfa-e6efe54fab23": {
-    "level": 4,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
   "rfa-07e0f4ac42e2": {
     "level": 4,
     "scale": "wine",
@@ -1721,12 +1691,6 @@
     "volume_ml": 750,
     "observed_at": "2026-10-26"
   },
-  "rfa-89f7943f8d24": {
-    "level": 5,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
   "rfa-f6ff56d78135": {
     "level": 4,
     "scale": "wine",
@@ -1818,12 +1782,6 @@
     "observed_at": "2026-10-26"
   },
   "rfa-6f362c750aa8": {
-    "level": 5,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-377c8cf4d59b": {
     "level": 5,
     "scale": "wine",
     "volume_ml": 750,
@@ -4283,12 +4241,6 @@
     "volume_ml": 750,
     "observed_at": "2026-10-26"
   },
-  "rfa-45e4ffcce9de": {
-    "level": 5,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
   "rfa-df39541f6775": {
     "level": 4,
     "scale": "wine",
@@ -5021,12 +4973,6 @@
     "volume_ml": 750,
     "observed_at": "2026-10-26"
   },
-  "rfa-9ce3634e41da": {
-    "level": 5,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
   "rfa-0881f5e2a2e1": {
     "level": 5,
     "scale": "wine",
@@ -5447,12 +5393,6 @@
     "volume_ml": 750,
     "observed_at": "2026-10-26"
   },
-  "mt-20284e4386": {
-    "level": 4,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
   "rfa-3888bd385578": {
     "level": 4,
     "scale": "wine",
@@ -5591,48 +5531,6 @@
     "volume_ml": 750,
     "observed_at": "2026-10-26"
   },
-  "rfa-2392c90c41cb": {
-    "level": 5,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-604173769f79": {
-    "level": 5,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-e9200104abcb": {
-    "level": 5,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-d79f312ab447": {
-    "level": 5,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-1d6d3628ea4e": {
-    "level": 5,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-06bd55391a16": {
-    "level": 5,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-2e2d4a582ef7": {
-    "level": 5,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
   "rfa-8ad8b823f587": {
     "level": 5,
     "scale": "wine",
@@ -5640,30 +5538,6 @@
     "observed_at": "2026-10-26"
   },
   "rfa-f6636ab44679": {
-    "level": 5,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-628583f50876": {
-    "level": 5,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-a10510988318": {
-    "level": 5,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-37d9ebc05699": {
-    "level": 5,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-473dde2f2b12": {
     "level": 5,
     "scale": "wine",
     "volume_ml": 750,
@@ -5958,24 +5832,6 @@
     "observed_at": "2026-10-26"
   },
   "rfa-9b55b895d94a": {
-    "level": 4,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-cbc7f2636671": {
-    "level": 4,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-d4618dbf5cf7": {
-    "level": 4,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-80fd39b5b6e6": {
     "level": 4,
     "scale": "wine",
     "volume_ml": 750,
@@ -6425,12 +6281,6 @@
     "volume_ml": 750,
     "observed_at": "2026-10-26"
   },
-  "rfa-1373ed3a13bd": {
-    "level": 5,
-    "scale": "sparkling",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
   "rfa-0e64d9504f9c": {
     "level": 5,
     "scale": "sparkling",
@@ -6763,24 +6613,6 @@
   },
   "rfa-55412d4b6344": {
     "level": 4,
-    "scale": "sparkling",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-31841fb50257": {
-    "level": 5,
-    "scale": "sparkling",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-c34f4a8c2655": {
-    "level": 5,
-    "scale": "sparkling",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-8fa9471ad3d5": {
-    "level": 5,
     "scale": "sparkling",
     "volume_ml": 750,
     "observed_at": "2026-10-26"
@@ -8531,18 +8363,6 @@
     "volume_ml": 700,
     "observed_at": "2026-10-26"
   },
-  "rfa-e74231031cde": {
-    "level": 2,
-    "scale": "sake",
-    "volume_ml": 720,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-75e4289155a1": {
-    "level": 2,
-    "scale": "sake",
-    "volume_ml": 720,
-    "observed_at": "2026-10-26"
-  },
   "rfa-a2fc80d1d162": {
     "level": 5,
     "scale": "sake",
@@ -8575,12 +8395,6 @@
   },
   "rfa-83cbbeee4151": {
     "level": 5,
-    "scale": "sake",
-    "volume_ml": 720,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-a9ee39d2da6f": {
-    "level": 2,
     "scale": "sake",
     "volume_ml": 720,
     "observed_at": "2026-10-26"
@@ -8719,12 +8533,6 @@
   },
   "rfa-bd79df9fdff8": {
     "level": 4,
-    "scale": "sparkling",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-debf541288ef": {
-    "level": 3,
     "scale": "sparkling",
     "volume_ml": 750,
     "observed_at": "2026-10-26"
@@ -9085,12 +8893,6 @@
   },
   "rfa-b6178340a0b2": {
     "level": 4,
-    "scale": "whisky",
-    "volume_ml": 700,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-fcbdac4662cc": {
-    "level": 5,
     "scale": "whisky",
     "volume_ml": 700,
     "observed_at": "2026-10-26"
@@ -9528,12 +9330,6 @@
     "observed_at": "2026-10-26"
   },
   "rfa-c6a80c113776": {
-    "level": 5,
-    "scale": "whisky",
-    "volume_ml": 700,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-d7e7289a6c9a": {
     "level": 5,
     "scale": "whisky",
     "volume_ml": 700,
@@ -10721,18 +10517,6 @@
     "volume_ml": 700,
     "observed_at": "2026-10-26"
   },
-  "rfa-603de85c5256": {
-    "level": 2,
-    "scale": "sake",
-    "volume_ml": 720,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-eb705ab78f4d": {
-    "level": 5,
-    "scale": "sake",
-    "volume_ml": 700,
-    "observed_at": "2026-10-26"
-  },
   "vr-454b7c9500": {
     "level": 5,
     "scale": "vodka",
@@ -11147,30 +10931,6 @@
     "volume_ml": 500,
     "observed_at": "2026-10-26"
   },
-  "rfa-81cf38f722ae": {
-    "level": 5,
-    "scale": "cognac",
-    "volume_ml": 700,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-a140044a7e78": {
-    "level": 5,
-    "scale": "cognac",
-    "volume_ml": 700,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-c5c51b13a21c": {
-    "level": 5,
-    "scale": "cognac",
-    "volume_ml": 700,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-56da8982eea5": {
-    "level": 5,
-    "scale": "cognac",
-    "volume_ml": 700,
-    "observed_at": "2026-10-26"
-  },
   "rfa-dc3c5e3f441e": {
     "level": 3,
     "scale": "cognac",
@@ -11197,12 +10957,6 @@
   },
   "rfa-c53cbf6c8d7a": {
     "level": 5,
-    "scale": "cognac",
-    "volume_ml": 700,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-f5ab73885547": {
-    "level": 4,
     "scale": "cognac",
     "volume_ml": 700,
     "observed_at": "2026-10-26"
@@ -11267,12 +11021,6 @@
     "volume_ml": 750,
     "observed_at": "2026-10-26"
   },
-  "rfa-c349617f63ab": {
-    "level": 4,
-    "scale": "whisky",
-    "volume_ml": 700,
-    "observed_at": "2026-10-26"
-  },
   "rfa-d5914b6a12c4": {
     "level": 2,
     "scale": "whisky",
@@ -11304,12 +11052,6 @@
     "observed_at": "2026-10-26"
   },
   "rfa-421549184449": {
-    "level": 3,
-    "scale": "whisky",
-    "volume_ml": 700,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-b4ff49b0586c": {
     "level": 3,
     "scale": "whisky",
     "volume_ml": 700,
@@ -11833,12 +11575,6 @@
   },
   "rfa-75b0e4a24f73": {
     "level": 3,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
-  "vr-485c8462fd": {
-    "level": 2,
     "scale": "wine",
     "volume_ml": 750,
     "observed_at": "2026-10-26"
@@ -12925,18 +12661,6 @@
   },
   "rfa-9739e93fb4d0": {
     "level": 2,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-fe6ddf0b941c": {
-    "level": 4,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-7d19fac9d847": {
-    "level": 4,
     "scale": "wine",
     "volume_ml": 750,
     "observed_at": "2026-10-26"
@@ -14447,12 +14171,6 @@
     "volume_ml": 500,
     "observed_at": "2026-10-26"
   },
-  "rfa-ef1fec23d1ec": {
-    "level": 4,
-    "scale": "whisky",
-    "volume_ml": 700,
-    "observed_at": "2026-10-26"
-  },
   "rfa-673e016d5e2b": {
     "level": 5,
     "scale": "cognac",
@@ -14475,12 +14193,6 @@
     "level": 4,
     "scale": "whisky",
     "volume_ml": 700,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-1649274ab6c5": {
-    "level": 5,
-    "scale": "rum",
-    "volume_ml": 750,
     "observed_at": "2026-10-26"
   },
   "mt-45176edb49": {
@@ -14639,12 +14351,6 @@
     "volume_ml": 750,
     "observed_at": null
   },
-  "mt-0e709c9d6a": {
-    "level": 3,
-    "scale": "sparkling",
-    "volume_ml": 750,
-    "observed_at": null
-  },
   "mt-e56711164b": {
     "level": 1,
     "scale": "vodka",
@@ -14675,20 +14381,8 @@
     "volume_ml": 700,
     "observed_at": null
   },
-  "ln-bb0375f659": {
-    "level": 3,
-    "scale": "whisky",
-    "volume_ml": 700,
-    "observed_at": null
-  },
   "ln-e1b0241ce5": {
     "level": 3,
-    "scale": "whisky",
-    "volume_ml": 700,
-    "observed_at": null
-  },
-  "ln-bb53ce352e": {
-    "level": 2,
     "scale": "whisky",
     "volume_ml": 700,
     "observed_at": null
@@ -14711,28 +14405,10 @@
     "volume_ml": 700,
     "observed_at": null
   },
-  "f5b5e4edd6": {
-    "level": 1,
-    "scale": "vermouth",
-    "volume_ml": 500,
-    "observed_at": null
-  },
   "ad60e05544": {
     "level": 3,
     "scale": "aperitif",
     "volume_ml": 700,
-    "observed_at": null
-  },
-  "kb-5c58d50382": {
-    "level": 1,
-    "scale": "vermouth",
-    "volume_ml": 500,
-    "observed_at": null
-  },
-  "prk-6c8add548b": {
-    "level": 3,
-    "scale": "aperitif",
-    "volume_ml": 750,
     "observed_at": null
   },
   "ln-edd418726e": {
@@ -14939,45 +14615,15 @@
     "volume_ml": 750,
     "observed_at": null
   },
-  "d6bf0e3cbd": {
-    "level": 2,
-    "scale": "vermouth",
-    "volume_ml": 1000,
-    "observed_at": null
-  },
-  "b838e86ee9": {
-    "level": 3,
-    "scale": "wine",
-    "volume_ml": 1000,
-    "observed_at": null
-  },
-  "dbea97f4d6": {
-    "level": 3,
-    "scale": "wine",
-    "volume_ml": 1000,
-    "observed_at": null
-  },
   "5b83c83ed9": {
     "level": 2,
     "scale": "vermouth",
     "volume_ml": 1000,
     "observed_at": null
   },
-  "cbbcd6e21a": {
-    "level": 3,
-    "scale": "aperitif",
-    "volume_ml": 750,
-    "observed_at": null
-  },
   "edaaf3f5e2": {
     "level": 3,
     "scale": "brandy",
-    "volume_ml": 700,
-    "observed_at": null
-  },
-  "688546878b": {
-    "level": 3,
-    "scale": "whisky",
     "volume_ml": 700,
     "observed_at": null
   },
@@ -14995,12 +14641,6 @@
   },
   "3400b359f8": {
     "level": 3,
-    "scale": "whisky",
-    "volume_ml": 700,
-    "observed_at": null
-  },
-  "447acb3ace": {
-    "level": 2,
     "scale": "whisky",
     "volume_ml": 700,
     "observed_at": null
@@ -15045,12 +14685,6 @@
     "level": 4,
     "scale": "liqueur",
     "volume_ml": 500,
-    "observed_at": null
-  },
-  "ccbc6516fd": {
-    "level": 4,
-    "scale": "liqueur",
-    "volume_ml": 1000,
     "observed_at": null
   },
   "ea43b1c775": {
@@ -15155,12 +14789,6 @@
     "volume_ml": 330,
     "observed_at": null
   },
-  "sp-883f5cd772": {
-    "level": 1,
-    "scale": "vermouth",
-    "volume_ml": 500,
-    "observed_at": null
-  },
   "177ea687a1": {
     "level": 1,
     "scale": "vermouth",
@@ -15180,12 +14808,6 @@
     "observed_at": null
   },
   "rfa-f724530fa66f": {
-    "level": 4,
-    "scale": "whisky",
-    "volume_ml": 700,
-    "observed_at": null
-  },
-  "sp-1e623e0b02": {
     "level": 4,
     "scale": "whisky",
     "volume_ml": 700,
@@ -15215,12 +14837,6 @@
     "volume_ml": 500,
     "observed_at": null
   },
-  "rfa-22832182e9eb": {
-    "level": 3,
-    "scale": "beer",
-    "volume_ml": 500,
-    "observed_at": null
-  },
   "rfa-537c0e0edc05": {
     "level": 3,
     "scale": "sparkling",
@@ -15231,12 +14847,6 @@
     "level": 2,
     "scale": "vermouth",
     "volume_ml": 1000,
-    "observed_at": null
-  },
-  "rfa-c18f41a5e93a": {
-    "level": 1,
-    "scale": "vermouth",
-    "volume_ml": 500,
     "observed_at": null
   },
   "prk-a0b84735fc": {
@@ -15258,12 +14868,6 @@
     "observed_at": null
   },
   "prk-6897f8b3b6": {
-    "level": 2,
-    "scale": "whisky",
-    "volume_ml": 700,
-    "observed_at": null
-  },
-  "prk-efe1f431e7": {
     "level": 2,
     "scale": "whisky",
     "volume_ml": 700,
@@ -15305,12 +14909,6 @@
     "volume_ml": 700,
     "observed_at": null
   },
-  "prk-4257bbd4f6": {
-    "level": 2,
-    "scale": "liqueur",
-    "volume_ml": 750,
-    "observed_at": null
-  },
   "kb-7b2f1916b0": {
     "level": 3,
     "scale": "aperitif",
@@ -15327,24 +14925,6 @@
     "level": 1,
     "scale": "vermouth",
     "volume_ml": 500,
-    "observed_at": null
-  },
-  "dx-ce1099bd87": {
-    "level": 1,
-    "scale": "vermouth",
-    "volume_ml": 500,
-    "observed_at": null
-  },
-  "vr-7e17c9c75f": {
-    "level": 3,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": null
-  },
-  "vr-d0d96c6240": {
-    "level": 3,
-    "scale": "wine",
-    "volume_ml": 750,
     "observed_at": null
   },
   "vr3-4cdad6891f": {
@@ -15419,12 +14999,6 @@
     "volume_ml": 750,
     "observed_at": null
   },
-  "kb-8501a01106": {
-    "level": 1,
-    "scale": "vermouth",
-    "volume_ml": 500,
-    "observed_at": null
-  },
   "kb-bc896a20fe": {
     "level": 1,
     "scale": "sparkling",
@@ -15480,12 +15054,6 @@
     "observed_at": null
   },
   "kb-b7990f0378": {
-    "level": 3,
-    "scale": "whisky",
-    "volume_ml": 700,
-    "observed_at": null
-  },
-  "sp-3bbcf90446": {
     "level": 3,
     "scale": "whisky",
     "volume_ml": 700,
@@ -15565,12 +15133,6 @@
   },
   "dx-45c5063698": {
     "level": 2,
-    "scale": "whisky",
-    "volume_ml": 700,
-    "observed_at": null
-  },
-  "prk-05b47069cc": {
-    "level": 4,
     "scale": "whisky",
     "volume_ml": 700,
     "observed_at": null
@@ -15803,24 +15365,6 @@
     "volume_ml": 360,
     "observed_at": "2026-10-26"
   },
-  "4898e14079": {
-    "level": 3,
-    "scale": "sparkling",
-    "volume_ml": 750,
-    "observed_at": null
-  },
-  "f659ffa333": {
-    "level": 3,
-    "scale": "sparkling",
-    "volume_ml": 750,
-    "observed_at": null
-  },
-  "cbb5d95cc7": {
-    "level": 3,
-    "scale": "sparkling",
-    "volume_ml": 750,
-    "observed_at": null
-  },
   "a334e1cc25": {
     "level": 4,
     "scale": "whisky",
@@ -15831,18 +15375,6 @@
     "level": 3,
     "scale": "liqueur",
     "volume_ml": 500,
-    "observed_at": null
-  },
-  "rfa-e7acedf1dad0": {
-    "level": 4,
-    "scale": "sparkling",
-    "volume_ml": 750,
-    "observed_at": null
-  },
-  "rfa-d5c532a69cfc": {
-    "level": 3,
-    "scale": "whisky",
-    "volume_ml": 700,
     "observed_at": null
   },
   "rfa-4057ad8890e5": {
@@ -15863,12 +15395,6 @@
     "volume_ml": 500,
     "observed_at": null
   },
-  "prk-17e23b9040": {
-    "level": 3,
-    "scale": "cognac",
-    "volume_ml": 700,
-    "observed_at": null
-  },
   "vr-76a30262eb": {
     "level": 3,
     "scale": "gin",
@@ -15884,12 +15410,6 @@
   "vr-ca5cedb934": {
     "level": 2,
     "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": null
-  },
-  "kb-cc5b8dd713": {
-    "level": 5,
-    "scale": "sparkling",
     "volume_ml": 750,
     "observed_at": null
   },
@@ -15915,12 +15435,6 @@
     "level": 3,
     "scale": "sparkling",
     "volume_ml": 750,
-    "observed_at": null
-  },
-  "sp-98a3f3bccb": {
-    "level": 4,
-    "scale": "vodka",
-    "volume_ml": 700,
     "observed_at": null
   },
   "mt-c49122d26a": {
@@ -16161,12 +15675,6 @@
     "level": 5,
     "scale": "cognac",
     "volume_ml": 700,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-bac0c1374f65": {
-    "level": 4,
-    "scale": "cognac",
-    "volume_ml": 1000,
     "observed_at": "2026-10-26"
   },
   "rfa-fa57566a9439": {
@@ -16505,12 +16013,6 @@
     "volume_ml": 700,
     "observed_at": null
   },
-  "2d6f00137e": {
-    "level": 3,
-    "scale": "whisky",
-    "volume_ml": 700,
-    "observed_at": "2026-12-30"
-  },
   "a3054bfd5a": {
     "level": 5,
     "scale": "whisky",
@@ -16589,12 +16091,6 @@
     "volume_ml": 750,
     "observed_at": "2026-10-26"
   },
-  "rfa-36f7b3e9feda": {
-    "level": 3,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
   "rfa-c0464cbdfec6": {
     "level": 5,
     "scale": "whisky",
@@ -16643,12 +16139,6 @@
     "volume_ml": 700,
     "observed_at": "2026-10-26"
   },
-  "rfa-6b398a2390a3": {
-    "level": 5,
-    "scale": "brandy",
-    "volume_ml": 700,
-    "observed_at": "2026-10-26"
-  },
   "rfa-d1c9adf2be92": {
     "level": 5,
     "scale": "cognac",
@@ -16656,12 +16146,6 @@
     "observed_at": "2026-10-26"
   },
   "rfa-09dda8b12201": {
-    "level": 3,
-    "scale": "cognac",
-    "volume_ml": 700,
-    "observed_at": "2026-10-26"
-  },
-  "rfa-0553301d1bb7": {
     "level": 3,
     "scale": "cognac",
     "volume_ml": 700,
@@ -16696,12 +16180,6 @@
     "scale": "sparkling",
     "volume_ml": 750,
     "observed_at": null
-  },
-  "rfa-89f25568ebd5": {
-    "level": 5,
-    "scale": "rum",
-    "volume_ml": 700,
-    "observed_at": "2026-10-26"
   },
   "rfa-6c32d41b1c88": {
     "level": 5,
@@ -16763,12 +16241,6 @@
     "volume_ml": 700,
     "observed_at": "2026-10-26"
   },
-  "vr-2495b473d4": {
-    "level": 2,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
   "vr3-a3b5380242": {
     "level": 3,
     "scale": "vodka",
@@ -16803,12 +16275,6 @@
     "level": 2,
     "scale": "wine",
     "volume_ml": 750,
-    "observed_at": "2026-10-26"
-  },
-  "mt-e0f998d8e3": {
-    "level": 5,
-    "scale": "whisky",
-    "volume_ml": 700,
     "observed_at": "2026-10-26"
   },
   "reply-kkz-imperator": {
@@ -17981,25 +17447,7 @@
     "volume_ml": 500.0,
     "observed_at": "2026-10-29"
   },
-  "bv-product-16557": {
-    "level": 4,
-    "scale": "whisky",
-    "volume_ml": 700.0,
-    "observed_at": "2026-10-29"
-  },
-  "bv-product-16558": {
-    "level": 5,
-    "scale": "whisky",
-    "volume_ml": 700.0,
-    "observed_at": "2026-10-29"
-  },
   "bv-product-16559": {
-    "level": 5,
-    "scale": "whisky",
-    "volume_ml": 700.0,
-    "observed_at": "2026-10-29"
-  },
-  "bv-product-16562": {
     "level": 5,
     "scale": "whisky",
     "volume_ml": 700.0,
@@ -18572,13 +18020,6 @@
     "observed_at": "2026-10-29",
     "estimated_for_ml": 700
   },
-  "rfa-fecbb7007638": {
-    "level": 1,
-    "scale": "sake",
-    "volume_ml": 1800,
-    "observed_at": "2026-10-29",
-    "estimated_for_ml": 700
-  },
   "rfa-95c0fdcad6da": {
     "level": 4,
     "scale": "sake",
@@ -18592,12 +18033,6 @@
     "volume_ml": 150,
     "observed_at": "2026-10-29",
     "estimated_for_ml": 700
-  },
-  "rfa-34591f64bfa0": {
-    "level": 2,
-    "scale": "whisky",
-    "volume_ml": 700,
-    "observed_at": "2026-10-29"
   },
   "rfa-2a66820942b6": {
     "level": 3,
@@ -18686,12 +18121,6 @@
   },
   "vr-bfed90412d": {
     "level": 4,
-    "scale": "wine",
-    "volume_ml": 750,
-    "observed_at": "2026-10-29"
-  },
-  "vr-caa8e96e1e": {
-    "level": 2,
     "scale": "wine",
     "volume_ml": 750,
     "observed_at": "2026-10-29"
@@ -18898,31 +18327,22 @@
     "estimated_for_ml": 750
   },
   "prk-c4aa6d45fe": {
-    "level": 3,
+    "level": 1,
     "scale": "sparkling",
     "volume_ml": 250,
-    "observed_at": null,
-    "estimated_for_ml": 750
-  },
-  "prk-4bd2682b4c": {
-    "level": 3,
-    "scale": "sparkling",
-    "volume_ml": 250,
-    "observed_at": null,
-    "estimated_for_ml": 750
+    "observed_at": "2026-10-24"
   },
   "prk-7995baa618": {
-    "level": 5,
-    "scale": "beer",
+    "level": 3,
+    "scale": "whisky",
     "volume_ml": 750,
-    "observed_at": null,
-    "estimated_for_ml": 500
+    "observed_at": null
   },
   "kb-e2d2127e2e": {
     "level": 3,
     "scale": "sparkling",
     "volume_ml": 250,
-    "observed_at": null,
+    "observed_at": "2026-10-24",
     "estimated_for_ml": 750
   },
   "ln-162359fde6": {
@@ -18986,13 +18406,6 @@
   },
   "bca5664047": {
     "level": 5,
-    "scale": "sparkling",
-    "volume_ml": 750,
-    "observed_at": null,
-    "market_estimate": true
-  },
-  "7a2a9f6c64": {
-    "level": 4,
     "scale": "sparkling",
     "volume_ml": 750,
     "observed_at": null,
@@ -19180,32 +18593,12 @@
     "observed_at": null,
     "market_estimate": true
   },
-  "mt-c9d500fb04": {
-    "level": 1,
-    "scale": "wine",
-    "volume_ml": 250,
-    "observed_at": null,
-    "market_estimate": true
-  },
-  "mt-72f533727e": {
-    "level": 1,
-    "scale": "wine",
-    "volume_ml": 250,
-    "observed_at": null,
-    "market_estimate": true
-  },
   "1d3310d5b9": {
     "level": 5,
     "scale": "whisky",
     "volume_ml": 700,
     "observed_at": null,
     "market_estimate": true
-  },
-  "d7a4216c61": {
-    "level": 5,
-    "scale": "whisky",
-    "volume_ml": 750,
-    "observed_at": "2026-11-18"
   },
   "0e50cdecaa": {
     "level": 4,
@@ -19493,19 +18886,11 @@
     "observed_at": null,
     "market_estimate": true
   },
-  "kb-7ddabc84e2": {
+  "kb-9dd7eb2989": {
     "level": 1,
     "scale": "sparkling",
     "volume_ml": 250,
-    "observed_at": null,
-    "market_estimate": true
-  },
-  "kb-9dd7eb2989": {
-    "level": 1,
-    "scale": "vermouth",
-    "volume_ml": 250,
-    "observed_at": null,
-    "market_estimate": true
+    "observed_at": "2026-10-24"
   },
   "kb-cbd2f30901": {
     "level": 2,
@@ -20034,13 +19419,6 @@
     "level": 4,
     "scale": "liqueur",
     "volume_ml": 500,
-    "observed_at": null,
-    "market_estimate": true
-  },
-  "mt-d50637ad91": {
-    "level": 3,
-    "scale": "whisky",
-    "volume_ml": 750,
     "observed_at": null,
     "market_estimate": true
   },
@@ -20675,12 +20053,6 @@
     "observed_at": "2026-11-18"
   },
   "rfa-fd16879d141e": {
-    "level": 5,
-    "scale": "whisky",
-    "volume_ml": 700,
-    "observed_at": "2026-11-18"
-  },
-  "bv-product-16561": {
     "level": 5,
     "scale": "whisky",
     "volume_ml": 700,
@@ -22842,5 +22214,11 @@
     "scale": "beer",
     "volume_ml": 500,
     "observed_at": "2026-12-30"
+  },
+  "rfa-a9b5a6ace082": {
+    "level": 4,
+    "scale": "sparkling",
+    "volume_ml": 750,
+    "observed_at": "2026-10-26"
   }
 }

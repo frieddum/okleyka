@@ -7,7 +7,7 @@ const meta = JSON.parse(fs.readFileSync('_site/data/meta.json', 'utf8'));
 const unpack = source.slice(source.indexOf('  function unpack(arr)'), source.indexOf('  function beerTags(r)'));
 const ingest = source.slice(source.indexOf('    for (const arr of list) {', source.indexOf('  function ingest(list)')), source.indexOf('    RECS.forEach', source.indexOf('  function ingest(list)')));
 function renderScope(nonalc) {
-  const context = {META:meta, PRICE_LEVELS:data.price_levels, NONALCOHOLIC:data.nonalcoholic,
+  const context = {META:meta, LABEL_NAMES:data.label_names, PRICE_LEVELS:data.price_levels, NONALCOHOLIC:data.nonalcoholic,
     NONALCOHOLIC_ONLY_NETWORKS:data.nonalcoholic_only_networks, NONALCOHOLIC_PAGE:nonalc,
     ASSESS:data.assessments, NONE:'none', subtype:()=>'', RECS:[], list:data.records,
     window:{I18N:{lang:'ru'}, formatPriceBand:b=>b ? 'price' : null, splitDrinkName:{attributes:()=>({})}}};

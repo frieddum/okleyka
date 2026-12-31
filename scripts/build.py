@@ -568,6 +568,20 @@ def main():
             rec[8] = cats(correction['category'])
         if 'name' in correction:
             rec[3] = correction['name']
+        if 'volume_ml' in correction:
+            ml = correction['volume_ml']
+            if not isinstance(ml, (float, int)) or not 0 < ml < 100000 or wa.volume_from_name(rec[3]) != ml:
+                fail(f'card_corrections: inconsistent corrected volume {rid}')
+            rec[9], rec[10] = ml, None
+        if 'sparkling' in correction:
+            if type(correction['sparkling']) is not bool:
+                fail(f'card_corrections: invalid sparkling flag {rid}')
+            rec[18] = int(correction['sparkling'])
+        if 'abv' in correction:
+            abv = correction['abv']
+            if not isinstance(abv, (int, float)) or not 0 <= abv <= 100:
+                fail(f'card_corrections: invalid strength {rid}')
+            rec[11] = abv
         if 'producer' in correction:
             rec[5] = prods(correction['producer'])
         if 'country' in correction:
@@ -673,6 +687,13 @@ def main():
         '<section aria-labelledby="count" id="results-col"><div class="section-intro">'
         '<h1>Безалкогольные аналоги</h1></div>')
     (OUT / "nonalcoholic.html").write_text(nonalc_page, encoding="utf-8")
+    # Display changes cannot influence identity, source matching or automatic merges.
+    label_names = {}
+    for row in verified:
+        display = corrections.get(row[0], {}).get('display_name')
+        if display:
+            label_names[row[0]] = row[3]
+            row[3] = display
     visible = set()
     def collect(value):
         if isinstance(value, str) and re.search(r"[А-Яа-яЁё]", value): visible.add(value)
@@ -726,6 +747,8 @@ def main():
                 fail(f"card_merges: conflicting identity {rid}")
             if keep[11] and other[11] and keep[11] != other[11]:
                 fail(f"card_merges: conflicting strength {rid}")
+            if (rid in reviewed_na) != (keep[0] in reviewed_na):
+                fail(f"card_merges: conflicting alcohol sections {rid}")
             keep[2] = list(dict.fromkeys(keep[2] + other[2]))
             keep[13] = max(filter(None, [keep[13], other[13]]), default=None)
             keep[14] += other[14]
@@ -914,6 +937,7 @@ def main():
     current = public_section(active_records)
     past = public_section(archived_records)
     dump("verified.json", {**current, "aliases": aliases,
+                           "label_names": {rid: label for rid, label in label_names.items() if rid in active_ids},
                            "nonalcoholic_only_networks": delivery_only,
                            "nonalcoholic": {rid: a for rid, a in nonalcoholic.items() if rid in active_ids},
                            "price_levels": {rid: band for rid, band in prices.items() if rid not in archived

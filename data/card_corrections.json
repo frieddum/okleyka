@@ -1161,7 +1161,8 @@
   },
   "088a65cc01": {
     "expected_name": "Ликер Моцарт Белый шоколад клубника 15% 500мл",
-    "producer": "Mozart Liqueur"
+    "producer": "Mozart Liqueur",
+    "display_name": "Моцарт Белый шоколад клубника 15%"
   },
   "prk-7abeb22a96": {
     "expected_name": "Ликёр Mozart Уайт Чоколат Крем Стробери 15%, 500мл",
@@ -1203,5 +1204,1450 @@
       "identity": null,
       "caveats": []
     }
+  },
+  "f659ffa333": {
+    "expected_name": "Вино игристое розовое брют Zonin Prosecco Rose 11% 750мл",
+    "exclude": true,
+    "reason": "Ответ Zonin от января 2017 года предшествует первому урожаю Prosecco DOC Rosé в 2020 году. Для розового брют нужна отдельная проверка."
+  },
+  "499a3aaef3": {
+    "expected_name": "Белое вино игристое брют Veuve Clicquot 12% 750мл",
+    "display_name": "Veuve Clicquot Brut 12%"
+  },
+  "rfa-44d0616815e2": {
+    "expected_name": "Вермут белый экстра драй Чинзано Д.Кампари-Милано",
+    "display_name": "Чинзано Экстра Драй"
+  },
+  "rfa-563666687b08": {
+    "expected_name": "Вермут красный сладкий Чинзано россо Д.Кампари-Милано",
+    "display_name": "Чинзано Россо"
+  },
+  "844d5a19cd": {
+    "expected_name": "Вино игристое Zonin Prosecco Brut белое брют 11% 750мл",
+    "display_name": "Zonin Prosecco Brut"
+  },
+  "prk-bee10be0c8": {
+    "expected_name": "Вино игристое Zonin Famiglia Prosecco белое брют Италия, 200мл",
+    "display_name": "Zonin Famiglia Prosecco Brut",
+    "country": "Италия",
+    "producer": "Zonin Family Estates"
+  },
+  "17d7ff03de": {
+    "expected_name": "Белое вино игристое Prosecco брют Zonin 11% 2л",
+    "volume_ml": 200,
+    "name": "Zonin Prosecco Brut 11% 200 мл"
+  },
+  "rfa-604173769f79": {
+    "expected_name": "Вино Vincent Dancer Bourgogne Chardonnay 2022",
+    "exclude": true,
+    "reason": "Ответ американской винодельни Vincent Wine Company из Орегона ошибочно применён к французскому производителю Domaine Vincent Dancer. Совпадает только имя Vincent."
+  },
+  "rfa-2392c90c41cb": {
+    "expected_name": "Вино Vincent Dancer Bourgogne Hautes-Cotes de Beaune 2022",
+    "exclude": true,
+    "reason": "Ответ американской винодельни Vincent Wine Company из Орегона ошибочно применён к французскому производителю Domaine Vincent Dancer. Совпадает только имя Vincent."
+  },
+  "rfa-d79f312ab447": {
+    "expected_name": "Вино Vincent Dauvissat Chablis 2021",
+    "exclude": true,
+    "reason": "Ответ американской винодельни Vincent Wine Company из Орегона ошибочно применён к французскому производителю Domaine Vincent Dauvissat. Совпадает только имя Vincent."
+  },
+  "rfa-1d6d3628ea4e": {
+    "expected_name": "Вино Vincent Dauvissat Chablis Premier Cru Sechet 2020",
+    "exclude": true,
+    "reason": "Ответ американской винодельни Vincent Wine Company из Орегона ошибочно применён к французскому производителю Domaine Vincent Dauvissat. Совпадает только имя Vincent."
+  },
+  "rfa-e9200104abcb": {
+    "expected_name": "Вино Vincent Dauvissat La Forest Chablis Premier Cru 2020",
+    "exclude": true,
+    "reason": "Ответ американской винодельни Vincent Wine Company из Орегона ошибочно применён к французскому производителю Domaine Vincent Dauvissat. Совпадает только имя Vincent."
+  },
+  "rfa-2e2d4a582ef7": {
+    "expected_name": "Вино Vincent Dauvissat Vaillons Chablis Premier Cru 2018",
+    "exclude": true,
+    "reason": "Ответ американской винодельни Vincent Wine Company из Орегона ошибочно применён к французскому производителю Domaine Vincent Dauvissat. Совпадает только имя Vincent."
+  },
+  "rfa-06bd55391a16": {
+    "expected_name": "Вино Vincent Dauvissat Vaillons Chablis Premier Cru 2020",
+    "exclude": true,
+    "reason": "Ответ американской винодельни Vincent Wine Company из Орегона ошибочно применён к французскому производителю Domaine Vincent Dauvissat. Совпадает только имя Vincent."
+  },
+  "rfa-89f7943f8d24": {
+    "expected_name": "Вино Vincent Girardin Cuvee Saint-Vincent Bourgogne Blanc 2022",
+    "exclude": true,
+    "reason": "Ответ американской винодельни Vincent Wine Company из Орегона ошибочно применён к французскому производителю Domaine Vincent Girardin. Совпадает только имя Vincent."
+  },
+  "rfa-377c8cf4d59b": {
+    "expected_name": "Вино Vincent Girardin Les Combettes Puligny-Montrachet Premier Cru 2022",
+    "exclude": true,
+    "reason": "Ответ американской винодельни Vincent Wine Company из Орегона ошибочно применён к французскому производителю Domaine Vincent Girardin. Совпадает только имя Vincent."
+  },
+  "rfa-45e4ffcce9de": {
+    "expected_name": "Вино Vincent Girardin Meursault Premier Cru Les Charmes-Dessus 2021",
+    "exclude": true,
+    "reason": "Ответ американской винодельни Vincent Wine Company из Орегона ошибочно применён к французскому производителю Domaine Vincent Girardin. Совпадает только имя Vincent."
+  },
+  "rfa-8fa9471ad3d5": {
+    "expected_name": "Шампанское Vincent Bliard Eternel Optimisme 2015",
+    "exclude": true,
+    "reason": "Ответ американской винодельни Vincent Wine Company из Орегона ошибочно применён к французскому производителю Champagne Vincent Bliard. Совпадает только имя Vincent."
+  },
+  "rfa-31841fb50257": {
+    "expected_name": "Шампанское Vincent Bliard Sempiternel 2009",
+    "exclude": true,
+    "reason": "Ответ американской винодельни Vincent Wine Company из Орегона ошибочно применён к французскому производителю Champagne Vincent Bliard. Совпадает только имя Vincent."
+  },
+  "rfa-c34f4a8c2655": {
+    "expected_name": "Шампанское Vincent Bliard Sylve 2014",
+    "exclude": true,
+    "reason": "Ответ американской винодельни Vincent Wine Company из Орегона ошибочно применён к французскому производителю Champagne Vincent Bliard. Совпадает только имя Vincent."
+  },
+  "rfa-d4618dbf5cf7": {
+    "expected_name": "Вино Huber & Bleger Eclat du Terroir Pinot Gris 2023",
+    "exclude": true,
+    "reason": "Ответ производителя Huber Vineyard из США ошибочно применён к винам Huber & Bléger из Эльзаса."
+  },
+  "rfa-cbc7f2636671": {
+    "expected_name": "Вино Huber & Bleger Eclat du Terroir Riesling 2023",
+    "exclude": true,
+    "reason": "Ответ производителя Huber Vineyard из США ошибочно применён к винам Huber & Bléger из Эльзаса."
+  },
+  "rfa-80fd39b5b6e6": {
+    "expected_name": "Вино Huber & Bleger Saint-Hippolyte Rouge Pinot Noir d'Alsace 2024",
+    "exclude": true,
+    "reason": "Ответ производителя Huber Vineyard из США ошибочно применён к винам Huber & Bléger из Эльзаса."
+  },
+  "rfa-1373ed3a13bd": {
+    "expected_name": "Игристое вино Huber & Bleger Cremant d'Alsace Brut 2022",
+    "exclude": true,
+    "reason": "Ответ производителя Huber Vineyard из США ошибочно применён к винам Huber & Bléger из Эльзаса."
+  },
+  "rfa-473dde2f2b12": {
+    "expected_name": "Вино Koehler Ruprecht Kallstadter Saumagen Riesling Spatlese 2019",
+    "exclude": true,
+    "reason": "Ответ калифорнийской Koehler Winery не распространяется на немецкое хозяйство Koehler-Ruprecht в Кальштадте."
+  },
+  "rfa-628583f50876": {
+    "expected_name": "Вино Koehler Ruprecht Kallstadter Saumagen Riesling Spatlese 2021",
+    "exclude": true,
+    "reason": "Ответ калифорнийской Koehler Winery не распространяется на немецкое хозяйство Koehler-Ruprecht в Кальштадте."
+  },
+  "rfa-37d9ebc05699": {
+    "expected_name": "Вино Koehler Ruprecht Pinot Noir Spatlese 2019",
+    "exclude": true,
+    "reason": "Ответ калифорнийской Koehler Winery не распространяется на немецкое хозяйство Koehler-Ruprecht в Кальштадте."
+  },
+  "rfa-a10510988318": {
+    "expected_name": "Вино Koehler Ruprecht Pinot Noir Spatlese 2021",
+    "exclude": true,
+    "reason": "Ответ калифорнийской Koehler Winery не распространяется на немецкое хозяйство Koehler-Ruprecht в Кальштадте."
+  },
+  "mt-20284e4386": {
+    "expected_name": "Вино Skywalker Marlborough Sauvignon Blanc белое сухое, 0.75л",
+    "exclude": true,
+    "reason": "Письмо Skywalker Vineyards из США не подтверждает Sauvignon Blanc из Мальборо, Новая Зеландия."
+  },
+  "rfa-c373a48c3969": {
+    "expected_name": "Вино Skywalker Marlborough Sauvignon Blanc",
+    "exclude": true,
+    "reason": "Письмо Skywalker Vineyards из США не подтверждает Sauvignon Blanc из Мальборо, Новая Зеландия."
+  },
+  "rfa-9ce3634e41da": {
+    "expected_name": "Вино Maverick Steiner Shiraz Eden Valley 2011",
+    "exclude": true,
+    "reason": "Ответ канадской Maverick Estate Winery относится к другому производителю. Австралийская Maverick Wines отдельно называет этот винтаж в своём каталоге."
+  },
+  "rfa-603de85c5256": {
+    "expected_name": "Сакэ Ozeki Daiginjo Osakaya Chobei",
+    "exclude": true,
+    "reason": "Американская Ozeki Sake USA сообщила о желатине при осветлении саке, но в ответе нет упоминания японских заводов. Эта версия выпускается в Японии. Требуется ответ японского производителя."
+  },
+  "rfa-75e4289155a1": {
+    "expected_name": "Сакэ Ozeki Honjozo Karatamba",
+    "exclude": true,
+    "reason": "Американская Ozeki Sake USA сообщила о желатине при осветлении саке, но в ответе нет упоминания японских заводов. Эта версия выпускается в Японии. Требуется ответ японского производителя."
+  },
+  "rfa-a9ee39d2da6f": {
+    "expected_name": "Сакэ Ozeki Josen Kinkan",
+    "exclude": true,
+    "reason": "Американская Ozeki Sake USA сообщила о желатине при осветлении саке, но в ответе нет упоминания японских заводов. Эта версия выпускается в Японии. Требуется ответ японского производителя."
+  },
+  "rfa-eb705ab78f4d": {
+    "expected_name": "Сакэ Ozeki Jumanai Daiginjo Judan Jikomi",
+    "exclude": true,
+    "reason": "Американская Ozeki Sake USA сообщила о желатине при осветлении саке, но в ответе нет упоминания японских заводов. Эта версия выпускается в Японии. Требуется ответ японского производителя."
+  },
+  "rfa-fecbb7007638": {
+    "expected_name": "Сакэ Ozeki Saka-Gura Hon-Mirin",
+    "exclude": true,
+    "reason": "Американская Ozeki Sake USA сообщила о желатине при осветлении саке, но в ответе нет упоминания японских заводов. Здесь кулинарный мирин, не саке."
+  },
+  "rfa-e74231031cde": {
+    "expected_name": "Сакэ Ozeki Tokubetsu Jumai Yamadanishiki",
+    "exclude": true,
+    "reason": "Американская Ozeki Sake USA сообщила о желатине при осветлении саке, но в ответе нет упоминания японских заводов. Эта версия выпускается в Японии. Требуется ответ японского производителя."
+  },
+  "prk-4ba45814cb": {
+    "expected_name": "Коньяк Courvoisier VS 40%, 700мл",
+    "country": "Франция"
+  },
+  "prk-3408b289d1": {
+    "expected_name": "Коньяк Courvoisier VSOP 40%, 500мл",
+    "country": "Франция"
+  },
+  "prk-650f649d5d": {
+    "expected_name": "Коньяк Courvoisier XO 40%, 700мл",
+    "country": "Франция"
+  },
+  "rfa-622b31553c90": {
+    "expected_name": "Писко Barsol Primero Quebranta",
+    "country": "Перу"
+  },
+  "rfa-27af3142486c": {
+    "expected_name": "Писко Barsol Selecto Acholado",
+    "country": "Перу"
+  },
+  "rfa-1730025ee0fb": {
+    "expected_name": "Ром Appleton Estate Rare Blend 12 Years",
+    "country": "Ямайка"
+  },
+  "rfa-e8a1e1df2b31": {
+    "expected_name": "Ром Appleton Estate Signature Blend",
+    "country": "Ямайка"
+  },
+  "prk-beadbaedd7": {
+    "expected_name": "Вино игристое Zonin Просекко белое брют 11%, 750мл",
+    "country": "Италия",
+    "producer": "Zonin Family Estates"
+  },
+  "rfa-ad7a70256c73": {
+    "expected_name": "Текила Patron El Cielo",
+    "country": "Мексика"
+  },
+  "rfa-0669c4079ea8": {
+    "expected_name": "Patron XO Cafe Liquor",
+    "country": "Мексика"
+  },
+  "rfa-8fabbc7b9bfe": {
+    "expected_name": "Коньяк Remy Martin Louis XIII Grande Champagne NV",
+    "country": "Франция"
+  },
+  "prk-35cc7c2039": {
+    "expected_name": "Коньяк Remy Martin XO Экселанс 40%, 700мл",
+    "country": "Франция"
+  },
+  "rfa-d58c9b817f4b": {
+    "expected_name": "Ром Chairman’s reserve",
+    "country": "Сент-Люсия"
+  },
+  "rfa-3bb33e790b68": {
+    "expected_name": "Текила Casamigos Anejo",
+    "country": "Мексика"
+  },
+  "rfa-6b03a58423a0": {
+    "expected_name": "Текила Casamigos Blanco",
+    "country": "Мексика"
+  },
+  "rfa-34d8076834b8": {
+    "expected_name": "Текила Casamigos Reposado",
+    "country": "Мексика"
+  },
+  "rfa-b09e6babeaab": {
+    "expected_name": "Виски Brenne French Single Malt 10 Years Old",
+    "country": "Франция"
+  },
+  "rfa-7804f1ed575b": {
+    "expected_name": "Виски Suntory Hibiki Japanese Harmony",
+    "country": "Япония"
+  },
+  "rfa-0b2cce36812d": {
+    "expected_name": "Виски Suntory Toki",
+    "country": "Япония"
+  },
+  "rfa-303ac0ac4823": {
+    "expected_name": "Виски Suntory Yamazaki 12 Years Old",
+    "country": "Япония"
+  },
+  "rfa-91539160625f": {
+    "expected_name": "Вино Trapiche Malbec 2025",
+    "country": "Аргентина"
+  },
+  "rfa-18a0fca06992": {
+    "expected_name": "Вино Trapiche Vineyards Sauvignon Blanc Mendoza 2025",
+    "country": "Аргентина"
+  },
+  "rfa-3aaaea11078e": {
+    "expected_name": "Просекко Santa Margherita Prosecco Superiore Brut",
+    "country": "Италия",
+    "display_name": "Santa Margherita Prosecco Superiore Brut"
+  },
+  "rfa-40e1e1170c4f": {
+    "expected_name": "Просекко Santa Margherita Prosecco Superiore di Cartizze",
+    "country": "Италия"
+  },
+  "prk-6d3aa99859": {
+    "expected_name": "Вино Banfi Principessa Gavia Gavi DOCG белое сухое 12.5%, 750мл",
+    "country": "Италия"
+  },
+  "rfa-67309990261e": {
+    "expected_name": "Вино Produttori di Manduria San Moro Fiano 2022",
+    "country": "Италия"
+  },
+  "rfa-2019b487cb83": {
+    "expected_name": "Вино Produttori di Manduria San Moro Negroamaro 2022",
+    "country": "Италия"
+  },
+  "rfa-f1edfcdcfaff": {
+    "expected_name": "Вино Produttori di Manduria San Moro Primitivo 2021",
+    "country": "Италия"
+  },
+  "rfa-0097ec221b79": {
+    "expected_name": "Вино Produttori di Manduria San Moro Primitivo 2024",
+    "country": "Италия"
+  },
+  "rfa-99fea03bdd07": {
+    "expected_name": "Вино Produttori di Manduria San Moro Primitivo di Manduria 2023",
+    "country": "Италия"
+  },
+  "rfa-acd046ca7ab8": {
+    "expected_name": "Вино Produttori di Manduria San Moro Primitivo Rosato 2022",
+    "country": "Италия"
+  },
+  "rfa-118c8946a51e": {
+    "expected_name": "Вино Santi Ventale Valpolicella Superiore 2021",
+    "country": "Италия"
+  },
+  "rfa-0609b3bac126": {
+    "expected_name": "Вино Duca di Saragnano Alchymia Primitivo",
+    "country": "Италия"
+  },
+  "rfa-ff6daf1c3630": {
+    "expected_name": "Вино Duca di Saragnano Vecciano Rosso Toscano 2021",
+    "country": "Италия"
+  },
+  "rfa-8d64143bedb3": {
+    "expected_name": "Вино Clos Henri Chapel Peak Sauvignon Blanc Marlborough 2024",
+    "country": "Новая Зеландия"
+  },
+  "prk-d039e34a59": {
+    "expected_name": "Виски Aberlour 12-летний шотландский 40%, 700мл",
+    "country": "Шотландия"
+  },
+  "prk-8b2e220964": {
+    "expected_name": "Виски The Glenlivet 12-летний шотландский односолодовый 40%, 700мл",
+    "country": "Шотландия"
+  },
+  "prk-af2ef3d411": {
+    "expected_name": "Виски Chivas Regal 15-летний шотландский купажированный 40%, 700мл",
+    "country": "Шотландия"
+  },
+  "rfa-0a7e66a01cd8": {
+    "expected_name": "Виски Chivas Regal 25 Years Old",
+    "country": "Шотландия"
+  },
+  "rfa-33710f2af89a": {
+    "expected_name": "Виски Chivas Regal Extra 13 Years Old American Rye Casks",
+    "country": "Шотландия"
+  },
+  "rfa-d275deefa54f": {
+    "expected_name": "Виски Chivas Regal Extra 13 Years Old Oloroso Sherry Cask",
+    "country": "Шотландия"
+  },
+  "rfa-3a736939ee70": {
+    "expected_name": "Виски Chivas Regal Extra 13 Years Old Tequila Cask Selection",
+    "country": "Шотландия"
+  },
+  "rfa-3b51f761ff89": {
+    "expected_name": "Виски Chivas Regal Mizunara",
+    "country": "Шотландия"
+  },
+  "rfa-ef1202bbb4d8": {
+    "expected_name": "Виски Chivas Regal Royal Salute 21 The Peated Blend",
+    "country": "Шотландия"
+  },
+  "rfa-f7e2b6e47d5b": {
+    "expected_name": "Виски Chivas Regal Royal Salute 21 Years Harris Reed Blue Edition",
+    "country": "Шотландия"
+  },
+  "rfa-ff452de0c498": {
+    "expected_name": "Виски Chivas Regal Royal Salute 21 Years Miami Polo Edition",
+    "country": "Шотландия"
+  },
+  "rfa-13379b93c005": {
+    "expected_name": "Виски Chivas Regal Royal Salute 21 YO",
+    "country": "Шотландия"
+  },
+  "rfa-3b25fc653af1": {
+    "expected_name": "Виски Chivas Regal Royal Salute 25 Years Old Treasured Blend",
+    "country": "Шотландия"
+  },
+  "rfa-56e6db029437": {
+    "expected_name": "Виски Chivas Regal Royal Salute 62 Gun Salute",
+    "country": "Шотландия"
+  },
+  "prk-f1e7c97587": {
+    "expected_name": "Виски Chivas Regal шотландский купажированный 12 лет, 750мл",
+    "country": "Шотландия"
+  },
+  "rfa-cf141e5c0878": {
+    "expected_name": "Виски Чивас Ригал 12 лет (Шотландия)",
+    "country": "Шотландия"
+  },
+  "prk-f3707ab821": {
+    "expected_name": "Вино игристое La Gioiosa Prosecco DOC Treviso белое брют, 750мл",
+    "producer": "La Gioiosa S.p.A."
+  },
+  "prk-41380ab135": {
+    "expected_name": "Вино игристое La Gioiosa Prosecco DOC Treviso Brut брют белое категория DOC, 375мл",
+    "producer": "La Gioiosa S.p.A."
+  },
+  "prk-6c8add548b": {
+    "expected_name": "Спиртной напиток Aperol 11%, 700мл",
+    "category": "Аперитив",
+    "producer": "Davide Campari-Milano S.p.A.",
+    "country": "Италия",
+    "abv": 11
+  },
+  "prk-4257bbd4f6": {
+    "expected_name": "Ликёр Aperol 11%, 750мл",
+    "category": "Аперитив",
+    "producer": "Davide Campari-Milano S.p.A.",
+    "country": "Италия",
+    "abv": 11
+  },
+  "kb-7b2f1916b0": {
+    "expected_name": "Напиток спиртной Апероль (аперитив) 11%, 750мл",
+    "category": "Аперитив",
+    "producer": "Davide Campari-Milano S.p.A.",
+    "country": "Италия",
+    "abv": 11,
+    "display_name": "Aperol 11%"
+  },
+  "cbbcd6e21a": {
+    "expected_name": "Аперитив Aperol Aperitivo 11% 700мл",
+    "category": "Аперитив",
+    "producer": "Davide Campari-Milano S.p.A.",
+    "country": "Италия",
+    "abv": 11
+  },
+  "ccbc6516fd": {
+    "expected_name": "Ликер Aperol Aperetivo 11% 1л",
+    "category": "Аперитив",
+    "producer": "Davide Campari-Milano S.p.A.",
+    "country": "Италия",
+    "abv": 11
+  },
+  "dbea97f4d6": {
+    "expected_name": "Напиток Cinzano Bianco белый сладкий 15% 1л",
+    "category": "Вермут"
+  },
+  "prk-7995baa618": {
+    "expected_name": "Напиток спиртной Ole Smoky Рут Бир на основе виски с ароматом корневого пива 30%, 750мл",
+    "category": "Висковый напиток",
+    "volume_ml": 750,
+    "abv": 30,
+    "display_name": "Ole Smoky Root Beer Whiskey 30%"
+  },
+  "rfa-a120342f7185": {
+    "expected_name": "Пиво Harbin Ice",
+    "producer": "Harbin Brewery",
+    "assessment": {
+      "status": "vegan",
+      "reviewed_at": "2026-12-31",
+      "evidence_date": "2016-02",
+      "evidence_date_precision": "month",
+      "rationale": "Производитель подтвердил в феврале 2016 года, что в китайском пиве Harbin нет животных ингредиентов и их не используют при производстве и фильтрации.",
+      "scope": [],
+      "caveats": [],
+      "identity": null,
+      "refs": [
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/products/26872-harbin-beer"
+        }
+      ]
+    }
+  },
+  "mt-48c03d691f": {
+    "expected_name": "0,7Л ЛИКЕР ДЕСЕРТНЫЙ JAGERMEISTER WINTER EDITION",
+    "display_name": "Jägermeister Winter Edition"
+  },
+  "reply-alliance-scotch-terrier-aged-5-years": {
+    "expected_name": "Scotch Terrier Aged 5 Years",
+    "display_name": "Scotch Terrier Aged 5 Years"
+  },
+  "bv-product-2204": {
+    "expected_name": "Sparkling Westons Cider",
+    "display_name": "Westons Sparkling Cider"
+  },
+  "bv-product-2203": {
+    "expected_name": "Still Westons Cider",
+    "display_name": "Westons Still Cider"
+  },
+  "1d3310d5b9": {
+    "expected_name": "Виски 12 Special Release Lagavulin 57.3% 700мл",
+    "display_name": "Lagavulin 12 Special Release 57,3%"
+  },
+  "9d0dabf4c7": {
+    "expected_name": "Виски Distillers Edition Caol Ila 43% 700мл",
+    "display_name": "Caol Ila Distillers Edition 43%"
+  },
+  "6336f8c209": {
+    "expected_name": "Виски Distillers Edition Oban 43% 700мл",
+    "display_name": "Oban Distillers Edition 43%"
+  },
+  "rfa-45d5c01f92af": {
+    "expected_name": "Виски Бурбон Four Roses",
+    "display_name": "Four Roses Bourbon"
+  },
+  "prk-87995eb6ba": {
+    "expected_name": "Виски Teeling Small Batch ирландский купажированный 46%, 700мл",
+    "display_name": "Teeling Small Batch 46%"
+  },
+  "kb-bdd375504c": {
+    "expected_name": "Виски Теннесси Джек Дениел`с 40%, 700мл",
+    "display_name": "Jack Daniel’s Tennessee Whiskey 40%"
+  },
+  "g-permalko-organic": {
+    "expected_name": "Водка Organic (Пермалко)",
+    "display_name": "Organic"
+  },
+  "sp-f740e80a09": {
+    "expected_name": "Водка Особая Чистые Росы с Перцем 40% 0,7л",
+    "display_name": "Чистые Росы с перцем 40%"
+  },
+  "mt-069ba2739b": {
+    "expected_name": "Водка Спельта Organic, 0.7л",
+    "display_name": "Спельта Organic"
+  },
+  "vr-e5d051905a": {
+    "expected_name": "Водка Спирт Альфа Пять Озер Омсквинпром",
+    "display_name": "Пять Озёр (спирт «Альфа»)"
+  },
+  "vr-c33dc96359": {
+    "expected_name": "Водка Спирт Альфа Пять Озер премиум Омсквинпром",
+    "display_name": "Пять Озёр Премиум (спирт «Альфа»)"
+  },
+  "vr-595ff2ddb2": {
+    "expected_name": "Водка Спирт Альфа Чистые Росы органик Саранский ЛВЗ",
+    "display_name": "Чистые Росы Органик (спирт «Альфа»)"
+  },
+  "vr3-4cdad6891f": {
+    "expected_name": "Водка Спирт Люкс Белуга трансатлантик рейсинг Мариинск. ЛВЗ",
+    "display_name": "Белуга Трансатлантик Рейсинг (спирт «Люкс»)"
+  },
+  "vr-facfcd41db": {
+    "expected_name": "Водка Спирт Люкс Майкопская Питейный дом",
+    "display_name": "Майкопская (спирт «Люкс»)"
+  },
+  "vr-2435679828": {
+    "expected_name": "Водка Спирт Люкс Пять Озер Омсквинпром",
+    "display_name": "Пять Озёр (спирт «Люкс»)"
+  },
+  "7c707ef74e": {
+    "expected_name": "Ликер крепкий Перечная мята Minttu 40% 500мл",
+    "display_name": "Minttu Peppermint 40%",
+    "abv": 40,
+    "volume_ml": 500
+  },
+  "dx-ab3493092e": {
+    "expected_name": "Напиток спиртной \"Captain Morgan\" Золотой, 35%, 0,5 л",
+    "display_name": "Captain Morgan Золотой 35%"
+  },
+  "ln-63c7e61b1e": {
+    "expected_name": "Напиток спиртной BALLANTINE'S Wild 30%",
+    "display_name": "Ballantine’s Wild 30%"
+  },
+  "ln-d11e029258": {
+    "expected_name": "Напиток спиртной CAPTAIN MORGAN Original Spiced Gold на основе рома 35%",
+    "display_name": "Captain Morgan Original Spiced Gold 35%"
+  },
+  "ln-8d63f210c3": {
+    "expected_name": "Напиток спиртной CAPTAIN MORGAN Sliced Apple на основе рома",
+    "display_name": "Captain Morgan Sliced Apple"
+  },
+  "mt-45176edb49": {
+    "expected_name": "Напиток спиртной Captain Morgan Spiced Gold, 1л",
+    "display_name": "Captain Morgan Spiced Gold"
+  },
+  "prk-ce6595295f": {
+    "expected_name": "Напиток спиртной Dead Man's Fingers на основе рома со вкусом манго 37.5%, 700мл",
+    "display_name": "Dead Man’s Fingers Mango 37,5%"
+  },
+  "mt-ab4f417f28": {
+    "expected_name": "Напиток спиртной Dead Man`s Fingers Pineapple, 0.7л",
+    "display_name": "Dead Man’s Fingers Pineapple"
+  },
+  "ln-3861511dcc": {
+    "expected_name": "Напиток спиртной LEGENDARIO Элексир Де Куба на основе рома 34%",
+    "display_name": "Legendario Elixir de Cuba 34%"
+  },
+  "prk-1abd1f54e8": {
+    "expected_name": "Напиток спиртной Ole Smoky Cinnamon на основе виски с ароматом корицы 35%, 750мл",
+    "display_name": "Ole Smoky Cinnamon 35%"
+  },
+  "prk-0f51bd109e": {
+    "expected_name": "Напиток спиртной Ole Smoky Peach Whiskey на основе виски с ароматом персика 30%, 750мл",
+    "display_name": "Ole Smoky Peach Whiskey 30%"
+  },
+  "prk-b7b3bdedb2": {
+    "expected_name": "Напиток спиртной Ole Smoky Блендед Виски с добавлением виски 40%, 750мл",
+    "display_name": "Ole Smoky Blended Whiskey 40%"
+  },
+  "prk-d5ff75d52a": {
+    "expected_name": "Напиток спиртной Ole Smoky Куки Ду на основе виски с ароматом молочного шоколада 30%, 750мл",
+    "display_name": "Ole Smoky Cookie Dough 30%"
+  },
+  "ad60e05544": {
+    "expected_name": "Напиток спиртной Sarti Rosa 14% 0,7л",
+    "display_name": "Sarti Rosa 14%"
+  },
+  "ln-d0537a521b": {
+    "expected_name": "Напиток спиртной SAUZA Текила Асьенда Голд 40%",
+    "display_name": "Sauza Hacienda Gold 40%"
+  },
+  "ln-7926aa58cf": {
+    "expected_name": "Напиток спиртной YENI RAKI 45%",
+    "display_name": "Yeni Rakı 45%"
+  },
+  "kb-18ad59388f": {
+    "expected_name": "Напиток спиртной Текила Патрон Аньехо 40%, 750мл",
+    "display_name": "Патрон Аньехо 40%"
+  },
+  "kb-8a00f1e860": {
+    "expected_name": "Напиток спиртной Текила Патрон Репосадо 40%, 750мл",
+    "display_name": "Патрон Репосадо 40%"
+  },
+  "13881eba95": {
+    "expected_name": "Пивной напиток Delirium Red темный фильтрованный пастеризованный 7% 330мл",
+    "display_name": "Delirium Red 7%"
+  },
+  "7464ba4537": {
+    "expected_name": "Пивной напиток Mort Subite Kriek Lambic фильтрованный 4% 250мл",
+    "display_name": "Mort Subite Kriek Lambic 4%"
+  },
+  "910783989e": {
+    "expected_name": "Пивной напиток Rodenbach Alexander нефильтрованный 5.6% 330мл",
+    "display_name": "Rodenbach Alexander 5,6%"
+  },
+  "363eb1cbd4": {
+    "expected_name": "Пивной напиток Rodenbach Fruitage нефильтрованный пастеризованный 3.4% 250мл",
+    "display_name": "Rodenbach Fruitage 3,4%"
+  },
+  "rfa-cb0f156d4f84": {
+    "expected_name": "Пиво Сristal",
+    "display_name": "Cristal"
+  },
+  "6cdf2493d1": {
+    "expected_name": "Пиво светлое Estrella Damm 4,6% ж/б 0,5л",
+    "display_name": "Estrella Damm 4,6%"
+  },
+  "821c489589": {
+    "expected_name": "Пиво светлое Hell фильтрованное Benediktiner 5% 500мл",
+    "display_name": "Benediktiner Hell 5%"
+  },
+  "ln-0be74a4c82": {
+    "expected_name": "Пиво темное DUCHESSE DE BOURGOGNE фильтрованное пастеризованное, 6,2%",
+    "display_name": "Duchesse de Bourgogne 6,2%"
+  },
+  "1de280b138": {
+    "expected_name": "Пиво темное FULLERS London pride фильтрованное пастеризованное, 4,7% 0.5L",
+    "display_name": "Fuller’s London Pride 4,7%"
+  },
+  "ln-0fecb5feb0": {
+    "expected_name": "Пиво темное SCHNEIDER Weisse Tap 07 Original Weissb нефильтрованное непастеризованное 5,4%",
+    "display_name": "Schneider Weisse TAP 07 Original 5,4%"
+  },
+  "deda415bde": {
+    "expected_name": "Пиво темное фильтрованное пастеризованное 5.2% Palm 750мл",
+    "display_name": "Palm 5,2%"
+  },
+  "prk-6c1bb1921f": {
+    "expected_name": "Ром Barcelo Аньехо тёмный 37.5%, 700мл",
+    "display_name": "Barceló Añejo 37,5%"
+  },
+  "prk-a1dd80fd49": {
+    "expected_name": "Спиртной напиток Dead Man`s Fingers Passion Fruit Rum на основе рома со вкусом маракуйи 37.5%, 700мл",
+    "display_name": "Dead Man’s Fingers Passion Fruit Rum 37,5%"
+  },
+  "3a0cb808ca": {
+    "expected_name": "Спиртной напиток Jack Daniels Tennessee Apple 35% 700мл",
+    "display_name": "Jack Daniel’s Tennessee Apple 35%"
+  },
+  "d2612fe348": {
+    "expected_name": "Сухой джин Bombay Sapphire 40% 700мл",
+    "display_name": "Bombay Sapphire 40%"
+  },
+  "b2aa1a4d47": {
+    "expected_name": "Тёмное пиво фильтрованное Van Steenberge Monks Café 5.5% 330мл",
+    "display_name": "Van Steenberge Monks Café 5,5%"
+  },
+  "rfa-eb36d5b24143": {
+    "expected_name": "коньяк АБК6 ХО ФЭМИЛИ СЕЛЛАР, Франция",
+    "display_name": "ABK6 XO Family Cellar"
+  },
+  "2d69a96e46": {
+    "expected_name": "Виски Jack Daniel’s Old No.7 Tennessee 40% 1л",
+    "display_name": "Jack Daniel’s Old No. 7 Tennessee Whiskey 40%"
+  },
+  "g-permalko-finka": {
+    "expected_name": "Водка Finka (Пермалко)",
+    "display_name": "Finka"
+  },
+  "g-permalko-finka-wild-cloudberry": {
+    "expected_name": "Водка Finka Дикая морошка (Пермалко)",
+    "display_name": "Finka Дикая морошка"
+  },
+  "g-permalko-gradus": {
+    "expected_name": "Водка GRADUS (Пермалко)",
+    "display_name": "GRADUS"
+  },
+  "g-permalko-gradus-arctic": {
+    "expected_name": "Водка GRADUS Arctic (Пермалко)",
+    "display_name": "GRADUS Arctic"
+  },
+  "g-permalko-gradus-black": {
+    "expected_name": "Водка GRADUS Black (Пермалко)",
+    "display_name": "GRADUS Black"
+  },
+  "g-permalko-gradus-cranberry": {
+    "expected_name": "Водка GRADUS Cranberry (Пермалко)",
+    "display_name": "GRADUS Cranberry"
+  },
+  "g-permalko-gradus-gluten-free": {
+    "expected_name": "Водка GRADUS Gluten Free (Пермалко)",
+    "display_name": "GRADUS Gluten Free"
+  },
+  "g-permalko-gradus-indigo": {
+    "expected_name": "Водка GRADUS Indigo (Пермалко)",
+    "display_name": "GRADUS Indigo"
+  },
+  "g-permalko-gradus-lime": {
+    "expected_name": "Водка GRADUS Lime (Пермалко)",
+    "display_name": "GRADUS Lime"
+  },
+  "g-permalko-gradus-organic": {
+    "expected_name": "Водка GRADUS Organic (Пермалко)",
+    "display_name": "GRADUS Organic"
+  },
+  "g-permalko-romanov": {
+    "expected_name": "Водка ROMANOV (Пермалко)",
+    "display_name": "ROMANOV"
+  },
+  "g-permalko-belaya-rys": {
+    "expected_name": "Водка Белая Рысь (Пермалко)",
+    "display_name": "Белая Рысь"
+  },
+  "g-permalko-blagorodnoye-sobraniye": {
+    "expected_name": "Водка Благородное собрание (Пермалко)",
+    "display_name": "Благородное собрание"
+  },
+  "g-permalko-blagorodnoye-sobraniye-soft": {
+    "expected_name": "Водка Благородное собрание мягкая (Пермалко)",
+    "display_name": "Благородное собрание мягкая"
+  },
+  "g-permalko-veter": {
+    "expected_name": "Водка Ветер (Пермалко)",
+    "display_name": "Ветер"
+  },
+  "g-permalko-gubernskaya": {
+    "expected_name": "Водка Губернская (Пермалко)",
+    "display_name": "Губернская"
+  },
+  "g-permalko-zerno-natural": {
+    "expected_name": "Водка Зерно Натуральная (Пермалко)",
+    "display_name": "Зерно Натуральная"
+  },
+  "g-permalko-zerno-ozimaya": {
+    "expected_name": "Водка Зерно Озимая (Пермалко)",
+    "display_name": "Зерно Озимая"
+  },
+  "g-permalko-zerno-rye": {
+    "expected_name": "Водка Зерно Ржаная (Пермалко)",
+    "display_name": "Зерно Ржаная"
+  },
+  "g-permalko-kaznacheyskaya": {
+    "expected_name": "Водка Казначейская (Пермалко)",
+    "display_name": "Казначейская"
+  },
+  "g-permalko-nochnoy-volk": {
+    "expected_name": "Водка Ночной Волк (Пермалко)",
+    "display_name": "Ночной Волк"
+  },
+  "g-permalko-permskaya": {
+    "expected_name": "Водка Пермская (Пермалко)",
+    "display_name": "Пермская"
+  },
+  "g-permalko-permskaya-alpha": {
+    "expected_name": "Водка Пермская Альфа (Пермалко)",
+    "display_name": "Пермская Альфа"
+  },
+  "g-permalko-permskaya-lux": {
+    "expected_name": "Водка Пермская Люкс (Пермалко)",
+    "display_name": "Пермская Люкс"
+  },
+  "g-permalko-permsky-kray": {
+    "expected_name": "Водка Пермский край (Пермалко)",
+    "display_name": "Пермский край"
+  },
+  "g-permalko-perm-velikaya": {
+    "expected_name": "Водка Пермь Великая (Пермалко)",
+    "display_name": "Пермь Великая"
+  },
+  "g-permalko-russkiy-rezerv-soft": {
+    "expected_name": "Водка Русский Резерв Мягкая (Пермалко)",
+    "display_name": "Русский Резерв Мягкая"
+  },
+  "g-permalko-russkiy-rezerv-premium": {
+    "expected_name": "Водка Русский Резерв Премиум (Пермалко)",
+    "display_name": "Русский Резерв Премиум"
+  },
+  "g-permalko-slavny-ural": {
+    "expected_name": "Водка Славный Урал (Пермалко)",
+    "display_name": "Славный Урал"
+  },
+  "ln-360ee72e6b": {
+    "expected_name": "Пиво светлое BAYREUTHER HELL фильтрованное непастеризованное 4,9%",
+    "display_name": "Bayreuther Hell 4,9%"
+  },
+  "ln-92aefee3b3": {
+    "expected_name": "Пиво светлое BERLINER Geschichte Wheat Beer Blond нефильтрованное пастеризованное неосветленное 5,2%",
+    "display_name": "Berliner Geschichte Wheat Beer Blond 5,2%"
+  },
+  "ln-8e69df7614": {
+    "expected_name": "Пиво светлое BUDWEISER Будвар фильтрованное пастеризованное 5%",
+    "display_name": "Budweiser Budvar 5%"
+  },
+  "ln-dec5bd1bec": {
+    "expected_name": "Пиво светлое HARBIN Premium фильтрованное пастеризованное 5%",
+    "display_name": "Harbin Premium 5%"
+  },
+  "ln-7d91ae774e": {
+    "expected_name": "Пиво светлое KULMBACHER Edelherb premium pils фильтрованное пастеризованное, 4,9%",
+    "display_name": "Kulmbacher Edelherb Premium Pils 4,9%"
+  },
+  "0079a10ca9": {
+    "expected_name": "Пиво светлое PAULANER Munchner hell фильтрованное пастеризованное, 4,9%, ж/б 0.5L",
+    "display_name": "Paulaner Münchner Hell 4,9%"
+  },
+  "ln-0117413584": {
+    "expected_name": "Пиво светлое PAULANER Oktoberfest Bier фильтрованное пастеризованное 6,0%",
+    "display_name": "Paulaner Oktoberfest Bier 6,0%"
+  },
+  "ln-ad5d2aa511": {
+    "expected_name": "Пиво светлое PAULANER Weissbier нефильтрованное пастеризованное 5,5%",
+    "display_name": "Paulaner Weissbier 5,5%"
+  },
+  "ln-941380f9cf": {
+    "expected_name": "Пиво светлое SCHNEIDER Weisse Helle Weisse Weissbier Tap 01 нефильтрованное непастеризованное 4,9%",
+    "display_name": "Schneider Weisse TAP 01 Helle Weisse 4,9%"
+  },
+  "ln-ec9e71be86": {
+    "expected_name": "Пиво светлое SCHNEIDER Шнайдерс Хеллес фильтрованное непастеризованное 4,9%",
+    "display_name": "Schneider’s Helles 4,9%"
+  },
+  "ln-ec5e0f735a": {
+    "expected_name": "Пиво светлое SINGHA фильтрованное пастеризованное 5%",
+    "display_name": "Singha 5%"
+  },
+  "ln-72d7de1adb": {
+    "expected_name": "Пиво светлое WEIHENSTEPHANER Original Helles фильтрованное пастеризованное 5,1%",
+    "display_name": "Weihenstephaner Original Helles 5,1%"
+  },
+  "ln-6a2f37a44e": {
+    "expected_name": "Пиво светлое WESTMALLE Trappist Tripel Бельгийский траппистский эль фильтрованное непастеризованное 9,5%",
+    "display_name": "Westmalle Trappist Tripel 9,5%"
+  },
+  "av-1021565": {
+    "expected_name": "Without Gold, St.Peter's — безалкогольное",
+    "display_name": "St. Peter’s Without Gold — безалкогольное"
+  },
+  "rfa-769e3f783b38": {
+    "expected_name": "Коньяк Reserve Pierre Ferrand",
+    "display_name": "Pierre Ferrand Réserve"
+  },
+  "vr-b008b15c30": {
+    "expected_name": "Ликер Фруко Шульц коко джамбо Ладога Группа",
+    "display_name": "Фруко Шульц Коко Джамбо"
+  },
+  "rfa-c7f47ef34a2f": {
+    "expected_name": "Коньяк Chateau de Montifaud 20 Years Old Petite Champagne",
+    "display_name": "Château de Montifaud Petite Champagne, 20 лет"
+  },
+  "rfa-8ce2f853e35d": {
+    "expected_name": "Коньяк Chateau de Montifaud XO Petite Champagne",
+    "display_name": "Château de Montifaud XO Petite Champagne"
+  },
+  "prk-d9f0141cf7": {
+    "expected_name": "Вино игристое Martini Prosecco DOC Rose розовое сухое 11,5%, 750мл",
+    "display_name": "Martini Prosecco DOC Rosé"
+  },
+  "prk-8cb3c8866c": {
+    "expected_name": "Вино игристое Martini Prosecco DOC белое сухое 11,5%, 187мл",
+    "display_name": "Martini Prosecco DOC"
+  },
+  "177ea687a1": {
+    "expected_name": "Вермут \"Cinzano\" Vermouth Bianco, белый сладкий, 15%, 0,5 л",
+    "display_name": "Cinzano Bianco 15%"
+  },
+  "av-397687": {
+    "expected_name": "6 Sense Syrah Lodi Michael David Winery",
+    "display_name": "6th Sense Syrah Lodi"
+  },
+  "av-427316": {
+    "expected_name": "Vintage Quinta do Vallado",
+    "display_name": "Quinta do Vallado Vintage"
+  },
+  "0690976d5d": {
+    "expected_name": "Белое вино Moscato полусладкое Kwv 12% 750мл",
+    "display_name": "KWV Moscato 12%"
+  },
+  "0dbab68737": {
+    "expected_name": "Белое вино Reservа Совиньон Блан сухое Viu Manent 13% 750мл",
+    "display_name": "Viu Manent Reserva Sauvignon Blanc 13%"
+  },
+  "ddb91521fa": {
+    "expected_name": "Белое вино игристое Prosecco сухое Tosti 11% 750мл",
+    "display_name": "Tosti Prosecco 11%"
+  },
+  "e4099cda8a": {
+    "expected_name": "Белое вино игристое Сlasico брют Codorniu 11% 750мл",
+    "display_name": "Codorníu Clásico Brut 11%"
+  },
+  "4c95cfdd70": {
+    "expected_name": "Белое вино сухое La Moza Matsu 12.5% 750мл",
+    "display_name": "Matsu La Moza 12,5%"
+  },
+  "3994533796": {
+    "expected_name": "Винo Tocornal Sauvignon белое полусладкое 12% 750мл",
+    "display_name": "Tocornal Sauvignon 12%"
+  },
+  "prk-c4aa6d45fe": {
+    "expected_name": "Винный напиток Martini Semi Dolce газированный белый сладкий 8,5%, 250мл",
+    "display_name": "Martini Semi Dolce 8,5%"
+  },
+  "prk-5ac7130827": {
+    "expected_name": "Винный напиток Вермут Martini Rosso 14,4%, 500мл",
+    "display_name": "Martini Rosso 14,4%"
+  },
+  "rfa-a1eecd5f7746": {
+    "expected_name": "Вино White Zinfandel Rose Semi-Sweet",
+    "display_name": "Beringer White Zinfandel"
+  },
+  "rfa-f4e75d7b9598": {
+    "expected_name": "вино безалкогольное ЛЕОПАРДС ЛИП НАТУРА КЛАССИК, белое, сухое, ЮАР",
+    "display_name": "Leopard’s Leap Natura Classic White"
+  },
+  "rfa-2458ab2a801c": {
+    "expected_name": "вино безалкогольное ЛЕОПАРДС ЛИП НАТУРА КЛАССИК, красное, сухое, ЮАР",
+    "display_name": "Leopard’s Leap Natura Classic Red"
+  },
+  "c0bf19e62d": {
+    "expected_name": "Вино белое Вердехо сухое Cuarenta Vendimias 12.5% 750мл",
+    "display_name": "Cuarenta Vendimias Verdejo 12,5%"
+  },
+  "2ebe5144b4": {
+    "expected_name": "Вино белое полусухое Катарратто Пино Гри L'Auratae 12.5% 750мл",
+    "display_name": "L’Auratae Catarratto Pinot Grigio 12,5%"
+  },
+  "b54e59174f": {
+    "expected_name": "Вино белое Совиньон блан сухое Cuarenta Vendimias 13.5% 750мл",
+    "display_name": "Cuarenta Vendimias Sauvignon Blanc 13,5%"
+  },
+  "dx-1f3dc3a5ef": {
+    "expected_name": "ВИНО БРАНКОТТ ИСТЕЙТ ПИНО НУАР КР.СУХ. 0,75Л",
+    "display_name": "Brancott Estate Pinot Noir"
+  },
+  "dx-9190889fc2": {
+    "expected_name": "ВИНО БРАНКОТТ ИСТЕЙТ СОВ.БЛАН БЕЛ.П/СУХ.0,75Л",
+    "display_name": "Brancott Estate Sauvignon Blanc, полусухое"
+  },
+  "rfa-b724df1f197f": {
+    "expected_name": "Вино Вестерн Кейп Умзанзи Розе роз. сух",
+    "display_name": "Умзанзи Розе, Вестерн Кейп"
+  },
+  "rfa-667242dc59f8": {
+    "expected_name": "Вино Вестерн Кейп Умзанзи Шенин Блан бел. сух",
+    "display_name": "Умзанзи Шенин Блан, Вестерн Кейп"
+  },
+  "rfa-6c13366ca7b5": {
+    "expected_name": "Вино Вестерн Кейп Умзанзи Шираз кр. сух",
+    "display_name": "Умзанзи Шираз, Вестерн Кейп"
+  },
+  "rfa-e0cd08b9d97a": {
+    "expected_name": "Вино Винный напиток Sangria Don Simon",
+    "display_name": "Don Simón Sangria"
+  },
+  "prk-cf05fd5b34": {
+    "expected_name": "Вино игристое Moët & Chandon Brut Imperial Champagne AOC белое брют в 12%, 750мл",
+    "display_name": "Moët & Chandon Brut Impérial Champagne 12%"
+  },
+  "rfa-537c0e0edc05": {
+    "expected_name": "Вино игристое белое сладкое Мартини асти Мартини энд Росси",
+    "display_name": "Martini Asti"
+  },
+  "mt-57ddb71c0e": {
+    "expected_name": "Вино игристое Шампань Louis Roederer Collection Champagne белое брют, 0.75л",
+    "display_name": "Louis Roederer Collection Champagne"
+  },
+  "vr-bfed90412d": {
+    "expected_name": "Вино красное п/сл Александроули Хванчкара марани Телавский погреб",
+    "display_name": "Марани Хванчкара Александроули"
+  },
+  "fa1f6c5cb2": {
+    "expected_name": "Вино красное полусухое Неро Давола L'Auratae 13.5% 750мл",
+    "display_name": "L’Auratae Nero d’Avola 13,5%"
+  },
+  "vr-3a578910f8": {
+    "expected_name": "Вино красное сухое стиль №1 Саперави Квеври Кахети марани Телавский погреб",
+    "display_name": "Марани Саперави Квеври Кахети"
+  },
+  "dx-86977c90e5": {
+    "expected_name": "ВИНО КУАТРО РАЙАС ОРГАНИК ВЕРДЕХО БЕЛ.СУХ.0,75Л",
+    "display_name": "Cuatro Rayas Organic Verdejo"
+  },
+  "jo-11cb084429": {
+    "expected_name": "Вино Пино Бьянко Ризерва Форберг Кантина Терлан, белое, сухое, 0.75л",
+    "display_name": "Cantina Terlan Vorberg Pinot Bianco Riserva"
+  },
+  "ln-fb9e5ab6d9": {
+    "expected_name": "Вино ШАТО ДЕ ТАЛЮ Мируар де Талю Мерло Красностоп красное сухое",
+    "display_name": "Мируар де Талю Мерло Красностоп"
+  },
+  "ln-ffceaa786c": {
+    "expected_name": "Вино ШАТО ДЕ ТАЛЮ Российское Кубань Геленджик Южная Вертикаль Каберне Фран красное сухое",
+    "display_name": "Южная Вертикаль Каберне Фран"
+  },
+  "vr3-edeae79ea5": {
+    "expected_name": "Глинтвейн Schmitt Sohne",
+    "display_name": "Schmitt Söhne Glühwein"
+  },
+  "rfa-76e500a4d5a9": {
+    "expected_name": "Игристое вино Franciacorta Brut Cuvee Prestige белое",
+    "display_name": "Ca’ del Bosco Franciacorta Cuvée Prestige Brut"
+  },
+  "rfa-fd83a89ec50b": {
+    "expected_name": "Игристое вино Franciacorta Brut Cuvee Prestige розовое",
+    "display_name": "Ca’ del Bosco Franciacorta Cuvée Prestige Rosé Brut"
+  },
+  "rfa-6b10228bb27c": {
+    "expected_name": "Игристое вино Prosecco Santa Margherita Valdobbiadene Superiore",
+    "display_name": "Santa Margherita Valdobbiadene Prosecco Superiore"
+  },
+  "rfa-c07c175d35e4": {
+    "expected_name": "Кава Vilarnau Brut Reserva Cava",
+    "display_name": "Vilarnau Brut Reserva Cava"
+  },
+  "d2caa2f5f6": {
+    "expected_name": "Красное вино Crianza Риоха сухое выдержанное Faustino 14% 750мл",
+    "display_name": "Faustino Crianza Rioja 14%"
+  },
+  "10ad3b9e32": {
+    "expected_name": "Красное вино Tocornal Мерло полусухое Cono Sur 12% 750мл",
+    "display_name": "Tocornal Merlot 12%"
+  },
+  "19e557136d": {
+    "expected_name": "Красное вино V Reserva Риоха сухое Faustino 14% 750мл",
+    "display_name": "Faustino V Reserva Rioja 14%"
+  },
+  "2d8306a783": {
+    "expected_name": "Красное вино Корвина сухое Masi Campofiorin 13% 750мл",
+    "display_name": "Masi Campofiorin Corvina 13%"
+  },
+  "5d32ade86a": {
+    "expected_name": "Красное вино Монтепульчано Дабруццо полусухое La Piuma 13% 750мл",
+    "display_name": "La Piuma Montepulciano d’Abruzzo 13%"
+  },
+  "fc01441929": {
+    "expected_name": "Красное вино сухое Malbec Le Grand Noir 13% 750мл",
+    "display_name": "Le Grand Noir Malbec 13%"
+  },
+  "5b83c83ed9": {
+    "expected_name": "Напиток Martini Rosso красный сладкий 15% 1л",
+    "display_name": "Martini Rosso 15%"
+  },
+  "prk-5607cc2d62": {
+    "expected_name": "Напиток алкогольный Stormhoek Moscato Rose газированный полусладкий розовый, 750мл",
+    "display_name": "Stormhoek Moscato Rosé"
+  },
+  "rfa-17cfc987543d": {
+    "expected_name": "напиток ароматизированный вермут МАРТИНИ ФИЕРО 1.0, красное, сладкое, Италия",
+    "display_name": "Martini Fiero"
+  },
+  "b838e86ee9": {
+    "expected_name": "Напиток винный Martini Fiero сладкий 1л",
+    "category": "Вермут"
+  },
+  "mt-c9d500fb04": {
+    "expected_name": "Напиток виноградосодержащий Martini Secco белый полусухой, 0.25л",
+    "category": "Игристое вино",
+    "sparkling": true
+  },
+  "mt-72f533727e": {
+    "expected_name": "Напиток виноградосодержащий Martini Semi Dolce белый сладкий, 0.25л",
+    "category": "Игристое вино",
+    "sparkling": true
+  },
+  "kb-9dd7eb2989": {
+    "expected_name": "Напиток виноградосодержащий газированный Мартини Розато розовый полусухой ж/б 10%, 250мл",
+    "display_name": "Martini Rosato 10%",
+    "category": "Игристое вино",
+    "sparkling": true
+  },
+  "kb-e2d2127e2e": {
+    "expected_name": "Напиток виноградосодержащий газированный Мартини Секко белый полусухой ж/б 10%, 250мл",
+    "display_name": "Martini Secco 10%"
+  },
+  "rfa-0e64d9504f9c": {
+    "expected_name": "Франчакорта Ca'Del Bosco Franciacorta Cuvee Prestige Brut Rose 2022",
+    "display_name": "Ca’ del Bosco Franciacorta Cuvée Prestige Brut Rosé 2022"
+  },
+  "vr-fa3edbb015": {
+    "expected_name": "Вино белое сухое стиль №1 Шардоне ЗГУ Уроки французского Шато де Талю",
+    "display_name": "Уроки Французского Шардоне"
+  },
+  "vr-2eacd94ce5": {
+    "expected_name": "Вино белое сухое стиль №2 Совиньон блан ЗГУ Уроки французского Шато де Талю",
+    "display_name": "Уроки Французского Совиньон"
+  },
+  "vr-ca5cedb934": {
+    "expected_name": "Вино красное сухое стиль №3 Каберне Совиньон ЗГУ Уроки французского Шато де Талю",
+    "display_name": "Уроки Французского Каберне Совиньон"
+  },
+  "vr-0354890dd9": {
+    "expected_name": "Вино красное сухое стиль №3 Каберне Фран ЗГУ Уроки французского Шато де Талю",
+    "display_name": "Уроки Французского Каберне Фран"
+  },
+  "vr-97264c5e9a": {
+    "expected_name": "Вино красное сухое стиль №3 Красностоп ЗГУ Уроки французского Шато де Талю",
+    "display_name": "Уроки Французского Красностоп"
+  },
+  "vr-129ebc84c9": {
+    "expected_name": "Вино белое сухое стиль №2 Семильон купаж ЗГУ небо блан де талю Шато де Талю",
+    "display_name": "Шато де Талю Блан"
+  },
+  "vr-9045aa2cb0": {
+    "expected_name": "Вино белое сухое стиль №2 Совиньон блан ЗГУ резерв Шато де Талю",
+    "display_name": "Шато де Талю Совиньон Блан Резерв"
+  },
+  "vr-dde4867f7d": {
+    "expected_name": "Вино белое сухое стиль №3 Шардоне ЗГУ резерв Шато де Талю",
+    "display_name": "Шато де Талю Шардоне Резерв"
+  },
+  "vr-ccd9c4d376": {
+    "expected_name": "Вино белое сухое стиль №5 Мускат ЗГУ небо Шато де Талю",
+    "display_name": "Шато де Талю Мускат"
+  },
+  "vr-2029345c55": {
+    "expected_name": "Вино красное сухое стиль №3 Каберне Совиньон ЗГУ резерв Шато де Талю",
+    "display_name": "Шато де Талю Каберне Совиньон Резерв"
+  },
+  "vr-8dd32f22e3": {
+    "expected_name": "Вино красное сухое стиль №3 Каберне Совиньон ЗГУ Энолог Шато де Талю",
+    "display_name": "Шато де Талю Энолог"
+  },
+  "vr-9c9b0bec2f": {
+    "expected_name": "Вино красное сухое стиль №3 Каберне Совиньон купаж ЗГУ шато де талю Шато де Талю",
+    "display_name": "Шато де Талю Купаж Каберне Совиньон"
+  },
+  "vr-c27b88fad8": {
+    "expected_name": "Вино красное сухое стиль №3 Мерло ЗГУ небо Шато де Талю",
+    "display_name": "Шато де Талю Мерло"
+  },
+  "vr-a04d55e31a": {
+    "expected_name": "Вино красное сухое стиль №3 Мерло Каберне Совиньон ЗГУ шато де талю Шато де Талю",
+    "display_name": "Шато де Талю Мерло Каберне Совиньон"
+  },
+  "vr-5c1d689293": {
+    "expected_name": "Вино красное сухое стиль №3 Сира ЗГУ небо Шато де Талю",
+    "display_name": "Шато де Талю Сира"
+  },
+  "vr-0cc1eaed07": {
+    "expected_name": "Вино красное сухое стиль №4 Красностоп ЗГУ резерв Шато де Талю",
+    "display_name": "Шато де Талю Красностоп Резерв"
+  },
+  "vr-2ef8c53ef3": {
+    "expected_name": "Вино красное сухое стиль №4 Шираз ЗГУ резерв Шато де Талю",
+    "display_name": "Шато де Талю Шираз Резерв"
+  },
+  "vr-77f9d375f4": {
+    "expected_name": "Вино розовое сухое Каберне Совиньон купаж ЗГУ небо Шато де Талю",
+    "display_name": "Шато де Талю Розе"
+  },
+  "sp-992990f6ab": {
+    "expected_name": "Вино Шато Де Талю Резерв Совиньон Блан Б/сух 13-13,1% 0,75л",
+    "display_name": "Шато де Талю Совиньон Блан Резерв 13–13,1%"
+  },
+  "ln-1fbdb7b5d0": {
+    "expected_name": "Вино ШАТО ДЕ ТАЛЮ Российское Клере розовое сухое",
+    "display_name": "Шато де Талю Клере"
+  },
+  "ln-573ea81077": {
+    "expected_name": "Вино ШАТО ДЕ ТАЛЮ Российское Кубань Геленджик Мерло Красностоп красное сухое",
+    "display_name": "Шато де Талю Мерло Красностоп"
+  },
+  "ln-012dae49e0": {
+    "expected_name": "Вино ШАТО ДЕ ТАЛЮ Российское Кубань Геленджик Шардоне Мускат белое сухое",
+    "display_name": "Шато де Талю Шардоне Мускат"
+  },
+  "ln-a2d8282002": {
+    "expected_name": "Вино ШАТО ДЕ ТАЛЮ Российское Руж красное сухое",
+    "display_name": "Шато де Талю Руж"
+  },
+  "av-1002580": {
+    "expected_name": "Мерло Резерв ЗГУ Кубань. Геленджик Chateau de Talu",
+    "display_name": "Шато де Талю Мерло Резерв"
+  },
+  "rfa-fe6ddf0b941c": {
+    "expected_name": "Вино Riesling Wagner Stempel",
+    "exclude": true,
+    "reason": "Вино немецкой винодельни Wagner-Stempel. Ответ Wagner Vineyards из США не относится к этой бутылке."
+  },
+  "rfa-7d19fac9d847": {
+    "expected_name": "Вино Sauvignon Blanc Wagner Stempel",
+    "exclude": true,
+    "reason": "Вино немецкой винодельни Wagner-Stempel. Ответ Wagner Vineyards из США не относится к этой бутылке."
+  },
+  "rfa-6ff21cf25398": {
+    "expected_name": "Вино Bernard-Massard Elbling Grevenmacher White Dry",
+    "country": "Люксембург"
+  },
+  "rfa-93deffa1261c": {
+    "expected_name": "Вино Vina San Juan, Red, La Mancha, Felix Solis Avantis, DO",
+    "country": "Испания"
+  },
+  "rfa-897f2a4d2b4a": {
+    "expected_name": "Вино Warwick Estate The First Lady Cabernet Sauvignon 2024",
+    "country": "ЮАР"
+  },
+  "rfa-d9e6ba068547": {
+    "expected_name": "Вино Warwick Estate The First Lady Sauvignon Blanc 2025",
+    "country": "ЮАР"
+  },
+  "rfa-d98f64918991": {
+    "expected_name": "Вино Warwick Estate White Lady Chardonnay 2021",
+    "country": "ЮАР"
+  },
+  "av-1006685": {
+    "expected_name": "Alsace Riesling Maison Trimbach",
+    "display_name": "Maison Trimbach Riesling Alsace"
+  },
+  "av-1013852": {
+    "expected_name": "Cabernet Franc Reserve ЗГУ Кубань. Геленджик Chateau de Talu",
+    "display_name": "Шато де Талю Каберне Фран Резерв"
+  },
+  "av-397691": {
+    "expected_name": "Chardonnay Lodi Michael David Winery",
+    "display_name": "Michael David Winery Chardonnay Lodi"
+  },
+  "av-1024424": {
+    "expected_name": "Riesling Dry Richter Max Ferd.Richter",
+    "display_name": "Max Ferd. Richter Riesling Dry"
+  },
+  "av-1024425": {
+    "expected_name": "Riesling Trocken GG Brauneberger Juffer-Sonnenuhr Max Ferd.Richter",
+    "display_name": "Max Ferd. Richter Brauneberger Juffer-Sonnenuhr Riesling Trocken GG"
+  },
+  "av-1024426": {
+    "expected_name": "Riesling Trocken GG Uralte Reben Wehlener Sonnenuhr Max Ferd.Richter",
+    "display_name": "Max Ferd. Richter Wehlener Sonnenuhr Uralte Reben Riesling Trocken GG"
+  },
+  "av-420693": {
+    "expected_name": "Sauvignon Blanc Lodi Michael David Winery",
+    "display_name": "Michael David Winery Sauvignon Blanc Lodi"
+  },
+  "rfa-5bed32a25f38": {
+    "expected_name": "Асти Ceretto Moscato d'Asti 2024",
+    "display_name": "Ceretto Moscato d’Asti 2024"
+  },
+  "rfa-a65bb4dcf37c": {
+    "expected_name": "Вино Amarone della Valpolicella Classico Tommasi",
+    "display_name": "Tommasi Amarone della Valpolicella Classico"
+  },
+  "rfa-1545dab411fa": {
+    "expected_name": "Вино Cabernet Sauvignon Barton & Guestier",
+    "display_name": "Barton & Guestier Cabernet Sauvignon"
+  },
+  "rfa-981a853d8eba": {
+    "expected_name": "Вино Cabernet Sauvignon Corvina Veneto Vinaie Selezione di Famiglia",
+    "display_name": "Selezione di Famiglia Vinaie Cabernet Sauvignon Corvina Veneto"
+  },
+  "rfa-a44ddd7a4a20": {
+    "expected_name": "Вино Chianti Cecchi",
+    "display_name": "Cecchi Chianti"
+  },
+  "rfa-f7e3d9eaa4e2": {
+    "expected_name": "Вино Cotes du Rhone AOC Les Dauphins Reserve",
+    "display_name": "Les Dauphins Réserve Côtes du Rhône AOC"
+  },
+  "rfa-5fcf8c2e66e5": {
+    "expected_name": "Вино Cotes du Rhone Belleruche красное сухое",
+    "display_name": "Belleruche Côtes du Rhône"
+  },
+  "rfa-b6443e1e6c7d": {
+    "expected_name": "Вино Cotes du Rhone Parallele 45",
+    "display_name": "Parallèle 45 Côtes du Rhône"
+  },
+  "rfa-cbc9c0520d73": {
+    "expected_name": "Вино Cotes du Rhone Rose",
+    "display_name": "E. Guigal Côtes du Rhône Rosé"
+  },
+  "rfa-9b34dc17f111": {
+    "expected_name": "Вино Malbec Finca La Linda",
+    "display_name": "Finca La Linda Malbec"
+  },
+  "rfa-291498c203df": {
+    "expected_name": "Вино Merlot Barton & Guestier",
+    "display_name": "Barton & Guestier Merlot"
+  },
+  "rfa-e7e6206c48b7": {
+    "expected_name": "Вино Merlot Prato del Faggio",
+    "display_name": "Prato del Faggio Merlot"
+  },
+  "rfa-289cda92e514": {
+    "expected_name": "Вино Merlot Selezione di Famiglia",
+    "display_name": "Selezione di Famiglia Merlot"
+  },
+  "rfa-a9d81b3d9c69": {
+    "expected_name": "Вино Montepulciano d’Abruzzo Riparosso",
+    "display_name": "Riparosso Montepulciano d’Abruzzo"
+  },
+  "rfa-94ce47485469": {
+    "expected_name": "Вино Pinot Blanc Les Princes Abbes",
+    "display_name": "Les Princes Abbés Pinot Blanc"
+  },
+  "rfa-6626e510911e": {
+    "expected_name": "Вино Pinot Grigio Delle Venezie CA` de` ROCCHI",
+    "display_name": "Ca’ de’ Rocchi Pinot Grigio delle Venezie"
+  },
+  "rfa-f1bc3ec6da7d": {
+    "expected_name": "Вино Pinot Grigio Santa Margherita",
+    "display_name": "Santa Margherita Pinot Grigio"
+  },
+  "rfa-8dbded9947ba": {
+    "expected_name": "Вино Pinot Grigio Selezione di Famiglia",
+    "display_name": "Selezione di Famiglia Pinot Grigio"
+  },
+  "rfa-127f98568a82": {
+    "expected_name": "Вино Sauvignon Blanc Thelema",
+    "display_name": "Thelema Sauvignon Blanc"
+  },
+  "rfa-6ef4e0fad552": {
+    "expected_name": "Вино Soave CA` de` ROCCHI",
+    "display_name": "Ca’ de’ Rocchi Soave"
+  },
+  "rfa-1f1b3f378172": {
+    "expected_name": "Вино Viognier Finca La Linda",
+    "display_name": "Finca La Linda Viognier"
+  },
+  "rfa-beec3a266c02": {
+    "expected_name": "Вино игристое Ла Джойоза Просекко Розе Миллезимато роз. брют",
+    "display_name": "Ла Джойоза Просекко Розе Миллезимато Брют"
+  },
+  "rfa-86f23b368f99": {
+    "expected_name": "Вино игристое Ла Джойоза Фризанте бел.брют",
+    "display_name": "Ла Джойоза Фризанте Брют"
+  },
+  "rfa-64dad4d5ab24": {
+    "expected_name": "Игристое вино Asti Il Cascinone",
+    "display_name": "Il Cascinone Asti"
+  },
+  "rfa-8a4cf0f6fa4c": {
+    "expected_name": "Игристое вино Asti Pietro Laudano",
+    "display_name": "Pietro Laudano Asti"
+  },
+  "av-248431": {
+    "expected_name": "Tawny 10 YO Quinta do Vallado",
+    "display_name": "Quinta do Vallado Tawny 10 лет"
+  },
+  "av-427313": {
+    "expected_name": "Tawny 20 YO Quinta do Vallado",
+    "display_name": "Quinta do Vallado Tawny 20 лет"
+  },
+  "av-427314": {
+    "expected_name": "Tawny 30 YO Quinta do Vallado",
+    "display_name": "Quinta do Vallado Tawny 30 лет"
+  },
+  "av-533710": {
+    "expected_name": "Tawny 40 YO Quinta do Vallado",
+    "display_name": "Quinta do Vallado Tawny 40 лет"
+  },
+  "av-533711": {
+    "expected_name": "Tawny 50 YO Quinta do Vallado",
+    "display_name": "Quinta do Vallado Tawny 50 лет"
+  },
+  "rfa-3d71041e077d": {
+    "expected_name": "Асти Abbazia Cuvee Spumante Prosecco",
+    "display_name": "Abbazia Cuvée Spumante Prosecco"
+  },
+  "rfa-a9b5a6ace082": {
+    "expected_name": "Просекко Santa Margherita Prosecco Superiore",
+    "country": "Италия"
+  },
+  "rfa-a8e8af125c10": {
+    "expected_name": "Вино Cabernet Sauvignon Crane Lake Red Semi-Dry",
+    "producer": "Bronco Wine Company",
+    "country": "США",
+    "assessment": {
+      "status": "vegan",
+      "reviewed_at": "2026-12-31",
+      "evidence_date": "2012-10",
+      "evidence_date_precision": "month",
+      "rationale": "В октябре 2012 года Bronco Wine Company подтвердила веганский статус красных вин Crane Lake. Ответ не распространяется на белые вина марки.",
+      "scope": [],
+      "caveats": [],
+      "identity": null,
+      "refs": [
+        {
+          "type": "Barnivore",
+          "url": "https://www.barnivore.com/products/11562-crane-lake-red-wine"
+        }
+      ]
+    },
+    "display_name": "Crane Lake Cabernet Sauvignon, красное полусухое"
+  },
+  "mt-620aa7db36": {
+    "expected_name": "Напиток виноградосодержащий Martini Rosato Dry розовый полусухой, 0.25л",
+    "category": "Игристое вино",
+    "sparkling": true
+  },
+  "dddff41acf": {
+    "expected_name": "Напиток Martini Rosato розовый полусухой 10% 250мл",
+    "category": "Игристое вино",
+    "sparkling": true
+  },
+  "2ecfcc96c7": {
+    "expected_name": "Напиток Martini Secco белый полусухой 10% 250мл",
+    "category": "Игристое вино",
+    "sparkling": true
+  },
+  "b5074f0a82": {
+    "expected_name": "Напиток Martini Semi Dolce белый сладкий 250мл",
+    "category": "Игристое вино",
+    "sparkling": true
+  },
+  "prk-08f21f4119": {
+    "expected_name": "Вермут Martini Fiero красный сладкий 14.9%, 500мл",
+    "display_name": "Martini Fiero 14,9%"
+  },
+  "7b2a9f43b8": {
+    "expected_name": "Вермут Martini Fiero",
+    "display_name": "Martini Fiero 15%"
+  },
+  "prk-2f251d4609": {
+    "expected_name": "Вино игристое Martini Brut белое сухое 11,5%, 750мл",
+    "display_name": "Martini Brut 11,5%"
+  },
+  "vr-65bc0c9faa": {
+    "expected_name": "Вино Апсны",
+    "display_name": "Апсны"
+  },
+  "rfa-61900ac7f89e": {
+    "expected_name": "Вино Brancott Estate Sauvignon Blanc",
+    "display_name": "Brancott Estate Sauvignon Blanc, сухое"
+  },
+  "rfa-f27f2f2efca0": {
+    "expected_name": "Виски Caol Ila Aged 12 Years Old",
+    "display_name": "Caol Ila 12 лет 43%"
   }
 }

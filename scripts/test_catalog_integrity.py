@@ -21,6 +21,35 @@ all_ids=set(rows)|{r[0] for r in archive['records']}
 aliases=data['aliases']
 direct_ids={i['id'] for i in read('data/producer_replies.json')['items']}
 assert len(rows)==len(data['records'])
+from wine_attrs import color_from_name, sugar_from_name
+assert color_from_name('Zonin Prosecco', True)[0] == 'Белое'
+assert color_from_name('Prosecco Rosé', True)[0] == 'Розовое'
+assert color_from_name('Martini Prosecco Rose', True)[0] == 'Розовое'
+assert sugar_from_name("Dolcetto d’Alba") is None
+assert sugar_from_name("Moscato Dolce") == "Сладкое"
+white, pink = aliases['mt-0e709c9d6a'], aliases['dx-7069e5037f']
+assert white != pink and rows[white][16] == 'Белое' and rows[pink][16] == 'Розовое'
+assert rows[aliases['prk-beadbaedd7']][16:18] == ['Белое', 'Брют']
+assert aliases['kb-cc5b8dd713'] == '499a3aaef3'
+assert not any(k in aliases for k in ('7c707ef74e', 'mt-34ece083db', 'ln-d0537a521b', 'rfa-0bc97d077cf9'))
+assert not (set(data.get('label_names', {})) - rows.keys())
+for rid, row in rows.items():
+    label = data.get('label_names', {}).get(rid, row[3])
+    if re.search(r'\b(?:prosecco|просекко)\b', label, re.I) and re.search(r'\b(?:белое|white)\b', label, re.I):
+        assert row[16] != 'Розовое', (rid, label)
+    refs = ' '.join(x['url'] for x in data['assessments'][row[15]]['refs'])
+    for wrong_source, unrelated in [
+        ('wagner-vineyards', r'wagner[- ]stempel'),
+        ('crane-family-vineyards', r'crane lake'),
+        ('vincent-wine-company', r'vincent\s+(?:dancer|dauvissat|girardin|bliard)'),
+        ('huber-vineyard', r'huber\s*(?:&|et)\s*bleger'),
+        ('koehler-winery', r'koehler[- ]ruprecht'),
+        ('maverick-estate-winery', r'steiner.*eden valley'),
+        ('ozeki-sake-usa', r'osakaya|karatamba|yamada nishiki|mirin'),
+        ('zonin-prosecco', r'zonin.*(?:ros[ée]\b|розов)'),
+    ]:
+        assert wrong_source not in refs or not re.search(unrelated, label, re.I), (rid, label)
+
 # Strength is sometimes missing on the regular listing. It must not swallow a zero variant.
 for regular, low in [('bv-product-59784','bv-product-56739'), ('mt-52cade7100','7eacf7fe73')]:
     assert regular in rows and low in rows

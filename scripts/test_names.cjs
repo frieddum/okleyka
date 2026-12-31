@@ -59,3 +59,39 @@ assert.equal(split('шотландский купаж Ballantines Файнест
 assert.deepEqual(split.attributes('5.2% Palm 750мл'), {abv:5.2, volumeMl:750});
 assert.deepEqual(split.attributes('Хеннесси ХО 40% 0,7л'), {abv:40, volumeMl:700});
 assert.equal(split.attributes('Вино 10-12%').abv, null);
+
+// Exercise the exact title pipeline used by both localisations.
+for (const [label, expected] of [
+  ['брют Zonin Prosecco', 'Zonin Prosecco'],
+  ['Вино игристое белое экстра брют Пример', 'Пример'],
+  ['Extra Brut Example', 'Example'],
+  ['Brut Nature Example', 'Example'],
+  ['Whisky Scotch Terrier Aged 5 Years', 'Scotch Terrier Aged 5 Years'],
+  ['Розовое из красного — Мысхако', 'Розовое из красного — Мысхако'],
+  ['Игристое, белое брют — Мысхако', 'Игристое, белое брют — Мысхако'],
+  ['Вино игристое Zonin Prosecco', 'Zonin Prosecco']
+]) assert.equal(split(label).title, expected);
+const translations = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/translations_en.json')));
+const dicts = JSON.parse(fs.readFileSync(path.join(__dirname, '../_site/data/meta.json'))).dicts;
+const winery = [new Set(), new Set()];
+const seenTitle = [new Map(), new Map()];
+const na = JSON.parse(fs.readFileSync(path.join(__dirname, '../_site/data/verified.json'))).nonalcoholic;
+for (const row of rows) {
+  for (const [i, label] of [row[3], translations[row[3]] || row[3]].entries()) {
+    const {title} = split(split.withoutVolume(label));
+    assert.ok(/[\p{L}\d]/u.test(title), row[0] + ' ' + label);
+    assert.doesNotMatch(title, /^(?:(?:экстра|extra)[- ]+)?(?:брют|brut)(?:[\s,.-]|$)|^(?:стиль №|style no\.?\s*\d|Подробнее о |More about )|^\d+(?:[.,]\d+)?\s*%/iu, row[0] + ' ' + label);
+    // Flag visually identical cards for review. Price and retailers do not identify a drink.
+    const normalized = title.normalize('NFC').toLowerCase().replace(/ё/g, 'е').replace(/[^\p{L}\d]/gu, '');
+    const key = JSON.stringify([normalized, row[5], row[8], row[11], row[12], row[16], row[17], row[18], Object.hasOwn(na, row[0])]);
+    assert.ok(!seenTitle[i].has(key), 'Review same title: ' + seenTitle[i].get(key) + ' / ' + row[0] + ' ' + title);
+    seenTitle[i].set(key, row[0]);
+    if (dicts.producers[row[5]] === 'Мысхако') {
+      assert.ok(title.endsWith(i ? ' — Myskhako' : ' — Мысхако'), label);
+      assert.ok(!winery[i].has(title.toLowerCase()), label);
+      winery[i].add(title.toLowerCase());
+    }
+  }
+}
+assert.ok(winery[0].size >= 105 && winery[0].size === winery[1].size);
+assert.ok(winery[0].has('глера манно — мысхако'));

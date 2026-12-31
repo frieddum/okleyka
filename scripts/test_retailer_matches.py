@@ -18,13 +18,17 @@ rows = {r[0]: r for r in data["records"]}
 network = meta["dicts"]["networks"].index("КуулКлевер / ОТДОХНИ")
 direct_ids = {item['id'] for item in read('data/producer_replies.json')['items']}
 
+corrections = read("data/card_corrections.json")
 for match in read("data/retailer_matches.json"):
     rid = match["record_id"]
     row = rows[data.get('aliases', {}).get(rid, rid)]
     # The builder checks the exact original name before merging; exported titles
     # may omit bottle size, while explicit reviewed aliases may use another language.
     if rid not in data.get('aliases', {}):
-        assert skeleton(row[3]) == skeleton(match["expected_name"])
+        name = data.get('label_names', {}).get(rid, row[3])
+        assert skeleton(name) == skeleton(match["expected_name"])
+        if rid in data.get('label_names', {}):
+            assert corrections[rid]['display_name'] == row[3]
     matched_network = meta["dicts"]["networks"].index(match["network"])
     assert matched_network in row[2] and len(row[2]) == len(set(row[2]))
     assert row[1] in ("v", "n")

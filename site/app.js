@@ -145,6 +145,11 @@
     const add = (map, key, val) => { let a = map.get(key); if (!a) map.set(key, a = []); a.push(val); };
     recs.forEach((r, i) => {
       const fields = [r.name, r.brand, r.producer, [r.country, r.cat].filter(Boolean).join(' ')].map(s => s ? s + ' ' + window.I18N.en(s) : s);
+      if (r.label && r.label !== r.name) fields[0] += ' ' + r.label + ' ' + window.I18N.en(r.label);
+      // Preserve label searches when colour or sweetness moved out of the heading.
+      for (const value of [r.color, r.sugar]) {
+        if (value) fields[3] += ' ' + value + ' ' + window.I18N.en(value);
+      }
       // Colloquial Russian search term only. Keep the label and appellation unchanged.
       if (r.cat === 'Вино' && r.sp) fields[3] += ' игристое шампанское';
       // Russian stores also list these alcohol-free punches as mulled wine.
@@ -219,6 +224,7 @@
   }
 
   /* ---------- Данные ---------- */
+  let LABEL_NAMES = {};
   let META = null, RECS = [], BY_ID = new Map(), INDEX = null, ASSESS = [], PRICE_LEVELS = {}, NONALCOHOLIC = {}, NONALCOHOLIC_ONLY_NETWORKS = [];
   const NONALCOHOLIC_PAGE = document.body.dataset.section === 'nonalcoholic';
   let groupTotals = {};
@@ -229,7 +235,8 @@
     const d = META.dicts;
     const at = (list, i) => i < 0 ? null : list[i];
     const networks = arr[2].map(i => d.networks[i]).filter(n => NONALCOHOLIC_PAGE || !NONALCOHOLIC_ONLY_NETWORKS.includes(n));
-    const attributes = window.splitDrinkName.attributes(arr[3]);
+    const label = LABEL_NAMES[arr[0]] || arr[3];
+    const attributes = window.splitDrinkName.attributes(label);
     const volMl = arr[9] ?? attributes.volumeMl;
     const band = PRICE_LEVELS[arr[0]];
     const showEstimate = Object.hasOwn(NONALCOHOLIC, arr[0]) && band?.market_estimate;
@@ -244,11 +251,11 @@
       volMl, volRaw: arr[10], abv: arr[11] ?? attributes.abv,
       vin: arr[12], checked: arr[13], merged: arr[14],
       a: arr[15] >= 0 ? ASSESS[arr[15]] : null, color: arr[16], sugar: arr[17], sp: !!arr[18],
-      sub: subtype(at(d.categories, arr[8]), arr[3]),
+      label, sub: subtype(at(d.categories, arr[8]), label),
     };
   }
   function beerTags(r) {
-    const tags = window.splitDrinkName.beerTags(r.name, r.cat);
+    const tags = window.splitDrinkName.beerTags(r.label, r.cat);
     if (r.nonalcoholic && r.cat === 'Пиво' && !tags.includes('Безалкогольное')) tags.push('Безалкогольное');
     return tags;
   }
@@ -539,7 +546,7 @@
     if (/глинтвейн|mulled wine/i.test(r.name)) f.push(tr('Глинтвейн'));
     f.push(...beerTags(r).map(tr));
     if (r.brand && !r.nameKey.includes(r.brandKey)) f.push(r.brand);
-    if (r.producer) f.push(r.producer);
+    if (r.producer && !r.displayName.endsWith(' — ' + tr(r.producer))) f.push(r.producer);
     if (r.country) f.push(r.country);
     const vol = fmtVolume(r); if (vol) f.push(vol);
     const abv = fmtAbv(r); if (abv) f.push(abv);
@@ -1019,6 +1026,7 @@
       META = await getJSON('data/meta.json');
       const ver = encodeURIComponent(META.snapshot_finished_utc || META.as_of);
       const verified = await getJSON(`data/${state.archive ? 'archive' : 'verified'}.json?v=${ver}`);
+      LABEL_NAMES = verified.label_names || {};
       ASSESS = verified.assessments;
       PRICE_LEVELS = verified.price_levels || {};
       NONALCOHOLIC = verified.nonalcoholic || {};

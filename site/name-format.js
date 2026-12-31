@@ -8,16 +8,18 @@
   }
   function splitName(original) {
     const clean = withoutQuotes(original).trim();
+    // These are reviewed cuvées and base wines, including «Розовое из красного».
+    if (/ — (?:Мысхако|Myskhako)$/iu.test(clean)) return {title: clean, details: ''};
     let rest = clean, parts = [];
     const strength = rest.match(/^\d+(?:[.,]\d+)?\s*%\s+/u);
     if (strength) { parts.push(strength[0].trim()); rest = rest.slice(strength[0].length); }
     const volume = rest.match(/^\d+(?:[.,]\d+)?\s*(?:мл|ml|л|l)(?=\s|$)\s*/iu);
     if (volume) { parts.push(volume[0].trim()); rest = rest.slice(volume[0].length); }
     // These are names, not product-type prefixes.
-    const brandPrefix = /^(?:Wine People|White Horse|White Oak|Port Charlotte|Port Askaig)\b/i;
+    const brandPrefix = /^(?:Scotch Terrier|Wine People|White Horse|White Oak|Port Charlotte|Port Askaig)\b/i;
     if (!brandPrefix.test(rest)) {
-      const ruAdj = '(?:п/сл|п/сух|столовое|крепкий|шотландский|ирландский|купаж|белое|красное|розовое|оранжевое|игристое|сухое|полусухое|сладкое|полусладкое|сладкая|горькая|полусладкая|серебряная|светлое|т[её]мное|пшеничное|нефильтрованное|фильтрованное|непастеризованное|пастеризованное|неосветленное|безалкогольное|крепл[её]ное|десертный|десертное|спиртной|ароматизированный|пивной|органическое|виноградное|виноградосодержащий|купажированный|односолодовый|солодовый|сортовое|выдержанное|выдержанный|газированный|алкогольный|винный)';
-      const adjective = '(?:' + ruAdj + '|silver|organic|flavoured|flavored|spirit|light|filtered|unfiltered|pasteurized|unpasteurized|non-alcoholic|alcohol-free|wheat|blended|single malt|white|red|ros[eé]|orange|sparkling|dry|semi-dry|sweet|semi-sweet|dessert|fortified|aged)';
+      const ruAdj = '(?:экстра[- ]брют|брют[- ]натюр|брют|экстра[- ]драй|п/сл|п/сух|столовое|крепкий|шотландский|ирландский|купаж|белое|красное|розовое|оранжевое|игристое|сухое|полусухое|сладкое|полусладкое|сладкая|горькая|полусладкая|серебряная|светлое|т[её]мное|пшеничное|нефильтрованное|фильтрованное|непастеризованное|пастеризованное|неосветленное|безалкогольное|крепл[её]ное|десертный|десертное|спиртной|ароматизированный|пивной|органическое|виноградное|виноградосодержащий|купажированный|односолодовый|солодовый|сортовое|выдержанное|выдержанный|газированный|алкогольный|винный)';
+      const adjective = '(?:' + ruAdj + '|extra[- ]brut|brut[- ]nature|brut|extra[- ]dry|silver|organic|flavoured|flavored|spirit|light|filtered|unfiltered|pasteurized|unpasteurized|non-alcoholic|alcohol-free|wheat|blended|single malt|white|red|ros[eé]|orange|sparkling|dry|semi-dry|sweet|semi-sweet|dessert|fortified|aged)';
       const kind = '(?:глинтвейн|mulled wine|шампанское|champagne|просекко|prosecco|портвейн|port|херес|sherry|кальвадос|calvados|креман|cremant|соджу|soju|писко|pisco|аперитив|aperitif|винодельня|winery|вино|виски|лик[её]р|ром|водка|джин|коньяк|бренди|текила|вермут|пиво|сидр|сакэ|настойка|бальзам|напиток|wine|whisk[ey]+|liqueur|rum|vodka|gin|cognac|brandy|tequila|vermouth|beer|cider|sake|tincture)';
       const prefix = new RegExp('^(?:' + adjective + '\\s+)*' + kind + '(?:\\s+' + adjective + ')*\\s+', 'iu');
       let match;
@@ -29,12 +31,12 @@
         parts.push(rest.slice(0, length).trim()); rest = rest.slice(length);
       }
       // Some retailer names have already lost their type, leaving an adjective first.
-      const descriptors = rest.match(new RegExp('^(?:(?!золотая\\s)(?:' + ruAdj + '|scottish|scotch)\\s+)+', 'iu'));
-      if (descriptors) { parts.push(descriptors[0].trim()); rest = rest.slice(descriptors[0].length); }
+      const descriptors = rest.match(new RegExp('^(?:(?!золотая\\s)(?:' + ruAdj + '|extra[- ]brut|brut[- ]nature|brut|scottish|scotch)\\s+)+', 'iu'));
+      if (descriptors && !brandPrefix.test(rest)) { parts.push(descriptors[0].trim()); rest = rest.slice(descriptors[0].length); }
     }
     const minttuFlavor = rest.match(/^(?:Перечная мята|Peppermint)\s+(?=Minttu\b)/iu);
     if (minttuFlavor) { parts.push(minttuFlavor[0].trim()); rest = rest.slice(minttuFlavor[0].length); }
-    const metadata = rest.match(/^(?:Подробнее о|More about|Спирт (?:Альфа|Люкс)|(?:Alpha|Lux) alcohol|стиль №?\s*\d+)\s+/iu);
+    const metadata = rest.match(/^(?:Подробнее о|More about|Спирт (?:Альфа|Люкс)|(?:Alpha|Lux) alcohol|style No\.?\s*\d+|стиль №?\s*\d+)\s+/iu);
     if (metadata) { parts.push(metadata[0].trim()); rest = rest.slice(metadata[0].length); }
     if (rest && rest !== clean) {
       const next = splitName(rest);
